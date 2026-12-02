@@ -51,5 +51,9 @@ logged one waypoint at a time.
 | [44](wp44/) | Avirken-Aech | 1,064,606 | 2,064 | C-class, 35+24 slots | Atlas-Fire-ψκ |
 | [45](wp45/) | Aitungri | 1,062,563 | 2,043 | B-class, 37+26 slots | Glass Soul-εδ |
 | [46](wp46/) | Hetian-Sos | 1,060,748 | 1,815 | C-class, 33+22 slots | Burned-M67-C/GG3 |
+| [47](wp47/) | Vuytegra XIV | 1,058,748 | 2,000 | A-class, 39+27 slots | α-Fire |
+| [48](wp48/) | Gujohar | 1,056,808 | 1,940 | C-class, 40+28 slots | Fire-π |
+| [49](wp49/) | Rodupapsk | 1,054,863 | 1,945 | A-class, 38+27 slots | ξ-Glass Soul |
+| [50](wp50/) | Iinals XIV | 1,052,897 | 1,966 | C-class, 36+25 slots | ε-Burned |
 
 Data lives in [`waypoints.json`](waypoints.json).

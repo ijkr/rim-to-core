@@ -1346,5 +1346,121 @@
     "caption": null,
     "posted": false,
     "notes": "Found as Fragment-φ."
+  },
+  {
+    "wp": 47,
+    "system": "Vuytegra XIV",
+    "galaxy": "Euclid",
+    "ly_from_core": 1058748,
+    "jump_ly": 2000,
+    "planet_coords": "+53.36, +134.59",
+    "glyphs": "51EF7274C750",
+    "found": {
+      "class": "A",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "α-Fire",
+      "damage": 432.2,
+      "shield": 202.8,
+      "hyperdrive": 644.3,
+      "manoeuvrability": 479.5
+    },
+    "colours": "Orange and black with grey trim, glowing red nose slash and ring, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ε-Flame."
+  },
+  {
+    "wp": 48,
+    "system": "Gujohar",
+    "galaxy": "Euclid",
+    "ly_from_core": 1056808,
+    "jump_ly": 1940,
+    "planet_coords": "-80.22, -110.08",
+    "glyphs": "20617274874D",
+    "found": {
+      "class": "C",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "Fire-π",
+      "damage": 462.5,
+      "shield": 204.7,
+      "hyperdrive": 658.9,
+      "manoeuvrability": 510.8
+    },
+    "colours": "Teal and yellow with dark grey trim, red-tipped antennae, glowing red nose ring, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Shard-ξτ."
+  },
+  {
+    "wp": 49,
+    "system": "Rodupapsk",
+    "galaxy": "Euclid",
+    "ly_from_core": 1054863,
+    "jump_ly": 1945,
+    "planet_coords": "+15.68, +29.85",
+    "glyphs": "31A872745749",
+    "found": {
+      "class": "A",
+      "slots": "38+27"
+    },
+    "s_class": {
+      "name": "ξ-Glass Soul",
+      "damage": 359.1,
+      "shield": 193.6,
+      "hyperdrive": 657.4,
+      "manoeuvrability": 453.0
+    },
+    "colours": "Black with red wing panels, red-tipped antennae, glowing red nose slash, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Glass Soul-51H/DP2."
+  },
+  {
+    "wp": 50,
+    "system": "Iinals XIV",
+    "galaxy": "Euclid",
+    "ly_from_core": 1052897,
+    "jump_ly": 1966,
+    "planet_coords": "-48.51, -44.32",
+    "glyphs": "210371741746",
+    "found": {
+      "class": "C",
+      "slots": "36+25"
+    },
+    "s_class": {
+      "name": "ε-Burned",
+      "damage": 397.2,
+      "shield": 205.2,
+      "hyperdrive": 634.8,
+      "manoeuvrability": 482.3
+    },
+    "colours": "Mint green and white with black cockpit, red nose slash, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Aeron-12V/R7."
   }
 ]
