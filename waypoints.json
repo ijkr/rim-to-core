@@ -1462,5 +1462,92 @@
     "caption": null,
     "posted": false,
     "notes": "Found as Aeron-12V/R7."
+  },
+  {
+    "wp": 51,
+    "system": "Oukous",
+    "galaxy": "Euclid",
+    "ly_from_core": 1050919,
+    "jump_ly": 1978,
+    "planet_coords": "-14.79, -46.76",
+    "glyphs": "400E7173E742",
+    "found": {
+      "class": "B",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "Blessed-δξ",
+      "damage": 353.0,
+      "shield": 195.3,
+      "hyperdrive": 640.6,
+      "manoeuvrability": 470.8
+    },
+    "colours": "Red and coral-pink with black wings and trim, red-tipped antennae, glowing red nose slash, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ο-Reforged."
+  },
+  {
+    "wp": 52,
+    "system": "Agby",
+    "galaxy": "Euclid",
+    "ly_from_core": 1048936,
+    "jump_ly": 1983,
+    "planet_coords": "-6.50, +71.53",
+    "glyphs": "30957173A73F",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "λ-Remnant",
+      "damage": 378.0,
+      "shield": 205.0,
+      "hyperdrive": 651.5,
+      "manoeuvrability": 464.8
+    },
+    "colours": "Orange and black with white wings, red-tipped antennae, glowing red nose, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Atlas-Fire-θ."
+  },
+  {
+    "wp": 53,
+    "system": "Zivanta-Nadal III",
+    "galaxy": "Euclid",
+    "ly_from_core": 1046928,
+    "jump_ly": 2008,
+    "planet_coords": "-22.07, -171.46",
+    "glyphs": "31517173773B",
+    "found": {
+      "class": "C",
+      "slots": "38+27"
+    },
+    "s_class": {
+      "name": "υ-Purged",
+      "damage": 424.0,
+      "shield": 196.1,
+      "hyperdrive": 641.1,
+      "manoeuvrability": 469.2
+    },
+    "colours": "Orange and white with black cockpit, glowing red nose, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Salvaged-D-N38/32B."
   }
 ]

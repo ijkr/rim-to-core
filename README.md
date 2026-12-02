@@ -55,5 +55,8 @@ logged one waypoint at a time.
 | [48](wp48/) | Gujohar | 1,056,808 | 1,940 | C-class, 40+28 slots | Fire-π |
 | [49](wp49/) | Rodupapsk | 1,054,863 | 1,945 | A-class, 38+27 slots | ξ-Glass Soul |
 | [50](wp50/) | Iinals XIV | 1,052,897 | 1,966 | C-class, 36+25 slots | ε-Burned |
+| [51](wp51/) | Oukous | 1,050,919 | 1,978 | B-class, 39+27 slots | Blessed-δξ |
+| [52](wp52/) | Agby | 1,048,936 | 1,983 | C-class, 32+22 slots | λ-Remnant |
+| [53](wp53/) | Zivanta-Nadal III | 1,046,928 | 2,008 | C-class, 38+27 slots | υ-Purged |
 
 Data lives in [`waypoints.json`](waypoints.json).

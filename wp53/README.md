@@ -1,0 +1,24 @@
+# Waypoint 53: Zivanta-Nadal III
+
+| | |
+|---|---|
+| Galaxy | Euclid |
+| Distance from core | 1,046,928 LY |
+| Jump from previous | 2,008 LY |
+| Planet coordinates | -22.07, -171.46 |
+| Glyphs | 31517173773B |
+| Ship as found | C-class, 38+27 slots |
+| S-class ship | υ-Purged |
+| S-class stats | Damage 424.0 · Shield 196.1 · Hyperdrive 641.1 · Manoeuvrability 469.2 |
+
+> Found as Salvaged-D-N38/32B.
+
+![ground](wp53_ground.jpg)
+
+![flight](wp53_flight.jpg)
+
+![upgrade](wp53_upgrade.jpg)
+
+## Caption
+
+_Not written yet._
