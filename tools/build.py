@@ -50,6 +50,24 @@ SOCIAL_LINKS = (
 KOFI_URL = "https://ko-fi.com/pelicanism"
 TIP_REASON = "Every tip helps me keep hunting Sentinel ships toward the core. A$1 is plenty."
 TIP_EASE = "Optional, takes a few seconds, no sign-up needed."
+# Ship stats page. Colours are each ship's main hull colour, judged from its
+# screenshots; structures group the community part names by visible top shape.
+COLOURS = (
+    ("Orange", "#e8793a"), ("Black", "#6b7080"), ("Green", "#4caf7a"), ("Yellow", "#e9c440"),
+    ("Red", "#d9534f"), ("White", "#e9e6df"), ("Blue", "#4a7fd6"), ("Pink", "#e58fb6"), ("Gray", "#9a9ea8"),
+)
+STRUCTURES = (
+    ("horizontal", "Flat blades", "Horizontal (I-Wing)"),
+    ("x-type", "Swept-back blades", "Vertical X-Type (X-Wing Rear)"),
+    ("folding", "Turbine drums", "Folding (U-Wing)"),
+    ("boxed", "Boxed", "Boxed (Carriage)"),
+    ("upright", "Upright blades", "Vertical H/O-Type (X-Wing)"),
+)
+# Primary-colour shares in the NMS Interceptor Catalog (n=3,000), December 2026.
+CATALOGUE_URL = "https://nmsint.vercel.app/statistics/"
+CATALOGUE_COLOURS = {"Orange": 30.8, "Black": 24.9, "Blue": 11.7, "Yellow": 10.3, "Red": 7.3,
+                     "Green": 6.6, "White": 3.3, "Pink": 4.2, "Gray": 0.9}
+PARTS_GUIDE_URL = "https://hackmd.io/@Nefilm/nms-interceptor-parts-guide"
 SITE_TITLE = "Rim to Core"
 SITE_DESCRIPTION = (
     "A journey from the galactic rim to the core of Euclid in No Man's Sky, "
@@ -154,7 +172,7 @@ def site_page(title, description, root, body):
 <body>
 {body}
 <footer class="footer">
-  <p class="social">Follow the journey: {social_links()} · <a href="{KOFI_URL}" target="_blank" rel="noopener noreferrer" data-placement="footer">Tip on Ko-fi<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  <p class="social"><a href="{root}ships/">Ship stats</a> · Follow the journey: {social_links()} · <a href="{KOFI_URL}" target="_blank" rel="noopener noreferrer" data-placement="footer">Tip on Ko-fi<span class="visually-hidden"> (opens in a new tab)</span></a></p>
   <p>Screenshots from No Man's Sky by Hello Games. A fan project, not affiliated with the studio.</p>
   <p><button class="link-button" id="consent-settings" type="button" hidden>Analytics settings</button></p>
 </footer>
@@ -224,7 +242,8 @@ def index_html(waypoints):
   </section>
   <section aria-labelledby="waypoints-heading">
     <h2 id="waypoints-heading">Waypoints</h2>
-    <p class="legend"><span class="class-change">B &rarr; S</span> means the ship was B-class as found, then upgraded to S-class.</p>
+    <p class="legend"><span class="class-change">B &rarr; S</span> means the ship was B-class as found, then upgraded to S-class.
+      <a class="stats-link" href="ships/">Ship stats: colours and shapes&nbsp;&rarr;</a></p>
     <ol class="cards">
 {cards}
     </ol>
@@ -368,6 +387,122 @@ def waypoint_readme(w):
     return "\n".join(lines)
 
 
+def bar_row(label, count, total, scale, swatch=None, compare=None, note=""):
+    share = count / total * 100
+    dot = f'<span class="swatch" style="background:{swatch}"></span>' if swatch else ""
+    marker = (f'<span class="bar-mark" style="left:{compare / scale * 100:.1f}%"></span>'
+              if compare is not None else "")
+    compare_text = f'<span class="bar-compare">catalogue {compare:.1f}%</span>' if compare is not None else ""
+    fill = f"background:{swatch}" if swatch else ""
+    return f"""<li class="bar-row">
+  <span class="bar-label">{dot}{escape(label)}{note}</span>
+  <span class="bar-track"><span class="bar-fill" style="width:{share / scale * 100:.1f}%;{fill}"></span>{marker}</span>
+  <span class="bar-value"><strong>{count}</strong> · {share:.0f}% {compare_text}</span>
+</li>"""
+
+
+def colour_summary(counts, total):
+    """Plain-English comparison with the catalogue, recomputed on every build."""
+    ranked = sorted(counts, key=counts.get, reverse=True)
+    lead = f"{ranked[0]} and {ranked[1].lower()}"
+    more = [c for c in ranked if counts[c] >= 4 and counts[c] / total * 100 >= 1.75 * CATALOGUE_COLOURS[c]]
+    fewer = [c for c in ranked if total * CATALOGUE_COLOURS[c] / 100 >= 4
+             and counts[c] / total * 100 <= 0.6 * CATALOGUE_COLOURS[c]]
+    text = f"{lead} lead so far."
+    if more:
+        text += f" {more[0]}{''.join(' and ' + c.lower() for c in more[1:])} {'has' if len(more) == 1 else 'have'} turned up more often than the catalogue suggests"
+        text += f", and {' and '.join(fewer).lower()} less." if fewer else "."
+    elif fewer:
+        text += f" {fewer[0]}{''.join(' and ' + c.lower() for c in fewer[1:])} {'has' if len(fewer) == 1 else 'have'} turned up less often than the catalogue suggests."
+    else:
+        text += " Every colour is close to its share of the community catalogue."
+    if more or fewer:
+        text += (f" With {total} ships that may still be chance, and colours are judged by eye:"
+                 " teal can read as green or blue, and white wings can count as a second colour.")
+    return text
+
+
+def ships_html(waypoints):
+    total = len(waypoints)
+    known = [w for w in waypoints if w.get("main_colour")]
+    counts = {name: sum(1 for w in known if w["main_colour"] == name) for name, _ in COLOURS}
+    colour_rows = "\n".join(
+        bar_row(name, counts[name], len(known), 40, swatch, CATALOGUE_COLOURS.get(name))
+        for name, swatch in COLOURS if counts[name] or CATALOGUE_COLOURS.get(name, 0) >= 3
+    )
+    shaped = [w for w in waypoints if w.get("structure")]
+    structure_rows = "\n".join(
+        bar_row(label, sum(1 for w in shaped if w["structure"] == key), len(shaped), 40,
+                note=f' <span class="bar-note">{escape(part)}</span>')
+        for key, label, part in STRUCTURES
+    )
+    classes = {c: sum(1 for w in waypoints if w["found"]["class"] == c) for c in "CBA"}
+    class_rows = "\n".join(
+        bar_row(f"{c}-class", n, total, 60) for c, n in classes.items()
+    )
+    groups = []
+    for name, swatch in COLOURS:
+        ships = [w for w in known if w["main_colour"] == name]
+        if not ships:
+            continue
+        thumbs = "\n".join(
+            f'<li><a href="../{slug_of(w)}/" title="Waypoint {w["wp"]}: {escape(w["s_class"]["name"])}">'
+            f'<img src="../{slug_of(w)}/{slug_of(w)}_thumb.jpg" width="640" height="360" loading="lazy" '
+            f'alt="Waypoint {w["wp"]}: {escape(w["s_class"]["name"])}"></a></li>'
+            for w in ships
+        )
+        groups.append(f'<h3><span class="swatch" style="background:{swatch}"></span>{name} '
+                      f'<span class="group-count">{len(ships)}</span></h3>\n<ul class="thumbs">\n{thumbs}\n</ul>')
+    gallery = "\n".join(groups)
+    description = f"What the {total} Sentinel Interceptors found on the way to the core have in common."
+    body = f"""<main class="page stats-page">
+  <a class="home" href="../">&larr; {SITE_TITLE}</a>
+  <h1>The ships so far</h1>
+  <p class="caption">{total} crashed Sentinel Interceptors, each repaired and upgraded to S-class.
+  Is how they look random, or do some colours and shapes turn up more than they should?</p>
+
+  <section aria-labelledby="colour-heading">
+    <h2 id="colour-heading">Main colour</h2>
+    <p class="section-note">Bars show this journey. The white line marks each colour's share of the
+    <a href="{CATALOGUE_URL}" target="_blank" rel="noopener noreferrer">NMS Interceptor Catalog</a>,
+    3,000 Interceptors logged by the community.</p>
+    <ul class="bars">
+{colour_rows}
+    </ul>
+    <p>{colour_summary(counts, len(known))}</p>
+  </section>
+
+  <section aria-labelledby="shape-heading">
+    <h2 id="shape-heading">Shape</h2>
+    <p class="section-note">Grouped by the most visible structure on top of the ship. Community part names from the
+    <a href="{PARTS_GUIDE_URL}" target="_blank" rel="noopener noreferrer">Interceptor parts guide</a>.</p>
+    <ul class="bars">
+{structure_rows}
+    </ul>
+  </section>
+
+  <section aria-labelledby="class-heading">
+    <h2 id="class-heading">Class as found</h2>
+    <ul class="bars">
+{class_rows}
+    </ul>
+  </section>
+
+  <section aria-labelledby="race-heading">
+    <h2 id="race-heading">Does the system's race matter?</h2>
+    <p>Not known yet. The dominant race of each system wasn't logged for these stops, and the community
+    guide says Interceptor colours are picked at random from a palette of 64. Logging the race at each
+    stop would let this page test it once there are enough ships.</p>
+  </section>
+
+  <section aria-labelledby="gallery-heading">
+    <h2 id="gallery-heading">Every ship, by colour</h2>
+    {gallery}
+  </section>
+</main>"""
+    return site_page(f"Ship stats | {SITE_TITLE}", description, "../", body)
+
+
 def top_readme(waypoints):
     lines = [
         "# Rim to Core", "",
@@ -412,6 +547,8 @@ def main():
         (folder / "index.html").write_text(waypoint_html(w, previous, following))
     (ROOT / "README.md").write_text(top_readme(waypoints))
     (ROOT / "index.html").write_text(index_html(waypoints))
+    (ROOT / "ships").mkdir(exist_ok=True)
+    (ROOT / "ships" / "index.html").write_text(ships_html(waypoints))
     (ROOT / ".nojekyll").touch()
     print(f"{len(rows)} images, {len(waypoints)} waypoints")
 

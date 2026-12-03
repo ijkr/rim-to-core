@@ -26,7 +26,9 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": "Starting point. No scan shot in this batch."
+    "notes": "Starting point. No scan shot in this batch.",
+    "main_colour": "Red",
+    "structure": "horizontal"
   },
   {
     "wp": 2,
@@ -55,7 +57,9 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": "No ground shot: glyphs come from the hangar, so they lead to the system rather than the ship's planet."
+    "notes": "No ground shot: glyphs come from the hangar, so they lead to the system rather than the ship's planet.",
+    "main_colour": "Orange",
+    "structure": "x-type"
   },
   {
     "wp": 3,
@@ -84,7 +88,9 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": null
+    "notes": null,
+    "main_colour": "Black",
+    "structure": "folding"
   },
   {
     "wp": 4,
@@ -113,7 +119,9 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": "S-class stats are whole numbers because the screen clipped the decimals."
+    "notes": "S-class stats are whole numbers because the screen clipped the decimals.",
+    "main_colour": "Green",
+    "structure": "folding"
   },
   {
     "wp": 5,
@@ -142,7 +150,9 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": null
+    "notes": null,
+    "main_colour": "Black",
+    "structure": "x-type"
   },
   {
     "wp": 6,
@@ -171,7 +181,9 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": null
+    "notes": null,
+    "main_colour": "Black",
+    "structure": "folding"
   },
   {
     "wp": 7,
@@ -200,7 +212,9 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": null
+    "notes": null,
+    "main_colour": "Blue",
+    "structure": "x-type"
   },
   {
     "wp": 8,
@@ -229,7 +243,9 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": "Long jump: may mean a skipped stop."
+    "notes": "Long jump: may mean a skipped stop.",
+    "main_colour": "Black",
+    "structure": "folding"
   },
   {
     "wp": 9,
@@ -258,7 +274,9 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": null
+    "notes": null,
+    "main_colour": "Orange",
+    "structure": "x-type"
   },
   {
     "wp": 10,
@@ -287,7 +305,9 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": null
+    "notes": null,
+    "main_colour": "Red",
+    "structure": "x-type"
   },
   {
     "wp": 11,
@@ -316,7 +336,9 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": "Found as Recovered-3-62X."
+    "notes": "Found as Recovered-3-62X.",
+    "main_colour": "Green",
+    "structure": "boxed"
   },
   {
     "wp": 12,
@@ -345,7 +367,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "White",
+    "structure": "x-type"
   },
   {
     "wp": 13,
@@ -374,7 +398,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Black",
+    "structure": "x-type"
   },
   {
     "wp": 14,
@@ -403,7 +429,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Black",
+    "structure": "x-type"
   },
   {
     "wp": 15,
@@ -432,7 +460,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Salvage site: planet Yetriaxin Prime."
+    "notes": "Salvage site: planet Yetriaxin Prime.",
+    "main_colour": "Green",
+    "structure": "upright"
   },
   {
     "wp": 16,
@@ -461,7 +491,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Black",
+    "structure": "boxed"
   },
   {
     "wp": 17,
@@ -490,7 +522,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Blue",
+    "structure": "upright"
   },
   {
     "wp": 18,
@@ -519,7 +553,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Extreme weather salvage site (31.7 Rad protection)."
+    "notes": "Extreme weather salvage site (31.7 Rad protection).",
+    "main_colour": "Orange",
+    "structure": "x-type"
   },
   {
     "wp": 19,
@@ -548,7 +584,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Hot salvage site (94.8 C)."
+    "notes": "Hot salvage site (94.8 C).",
+    "main_colour": "Yellow",
+    "structure": "upright"
   },
   {
     "wp": 20,
@@ -577,7 +615,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Toxic salvage site (67.2 Tox)."
+    "notes": "Toxic salvage site (67.2 Tox).",
+    "main_colour": "Red",
+    "structure": "horizontal"
   },
   {
     "wp": 21,
@@ -606,7 +646,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Yellow",
+    "structure": "horizontal"
   },
   {
     "wp": 22,
@@ -635,7 +677,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "White",
+    "structure": "upright"
   },
   {
     "wp": 23,
@@ -664,7 +708,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Green",
+    "structure": "folding"
   },
   {
     "wp": 24,
@@ -693,7 +739,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Black",
+    "structure": "boxed"
   },
   {
     "wp": 25,
@@ -722,7 +770,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Crimson-W27/67I."
+    "notes": "Found as Crimson-W27/67I.",
+    "main_colour": "Green",
+    "structure": "upright"
   },
   {
     "wp": 26,
@@ -751,7 +801,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Orange",
+    "structure": "horizontal"
   },
   {
     "wp": 27,
@@ -780,7 +832,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Orange",
+    "structure": "boxed"
   },
   {
     "wp": 28,
@@ -809,7 +863,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Black",
+    "structure": "x-type"
   },
   {
     "wp": 29,
@@ -838,7 +894,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Black",
+    "structure": "horizontal"
   },
   {
     "wp": 30,
@@ -867,7 +925,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Orange",
+    "structure": "horizontal"
   },
   {
     "wp": 31,
@@ -896,7 +956,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Yellow",
+    "structure": "x-type"
   },
   {
     "wp": 32,
@@ -925,7 +987,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "Orange",
+    "structure": "horizontal"
   },
   {
     "wp": 33,
@@ -954,7 +1018,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": null
+    "notes": null,
+    "main_colour": "White",
+    "structure": "horizontal"
   },
   {
     "wp": 34,
@@ -983,7 +1049,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as π-Blessed."
+    "notes": "Found as π-Blessed.",
+    "main_colour": "Yellow",
+    "structure": "horizontal"
   },
   {
     "wp": 35,
@@ -1012,7 +1080,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Salvaged-W29-14C."
+    "notes": "Found as Salvaged-W29-14C.",
+    "main_colour": "Yellow",
+    "structure": "boxed"
   },
   {
     "wp": 36,
@@ -1041,7 +1111,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Purged-ψθ."
+    "notes": "Found as Purged-ψθ.",
+    "main_colour": "Black",
+    "structure": "x-type"
   },
   {
     "wp": 37,
@@ -1070,7 +1142,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Blessing-ττ."
+    "notes": "Found as Blessing-ττ.",
+    "main_colour": "Orange",
+    "structure": "horizontal"
   },
   {
     "wp": 38,
@@ -1099,7 +1173,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Fire-ττ."
+    "notes": "Found as Fire-ττ.",
+    "main_colour": "Yellow",
+    "structure": "horizontal"
   },
   {
     "wp": 39,
@@ -1128,7 +1204,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Crimson-φπ."
+    "notes": "Found as Crimson-φπ.",
+    "main_colour": "Blue",
+    "structure": "upright"
   },
   {
     "wp": 40,
@@ -1157,7 +1235,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Reforged-π."
+    "notes": "Found as Reforged-π.",
+    "main_colour": "White",
+    "structure": "horizontal"
   },
   {
     "wp": 41,
@@ -1186,7 +1266,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Reborn-P-5."
+    "notes": "Found as Reborn-P-5.",
+    "main_colour": "Green",
+    "structure": "horizontal"
   },
   {
     "wp": 42,
@@ -1217,7 +1299,9 @@
     "caption": null,
     "posted": false,
     "notes": "Found as Shard-πο.",
-    "highlight": true
+    "highlight": true,
+    "main_colour": "Yellow",
+    "structure": "folding"
   },
   {
     "wp": 43,
@@ -1246,7 +1330,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as θ-Purged."
+    "notes": "Found as θ-Purged.",
+    "main_colour": "Black",
+    "structure": "boxed"
   },
   {
     "wp": 44,
@@ -1275,7 +1361,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Salvaged-X/E72-I60."
+    "notes": "Found as Salvaged-X/E72-I60.",
+    "main_colour": "White",
+    "structure": "x-type"
   },
   {
     "wp": 45,
@@ -1304,7 +1392,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Glass Soul-3G/Z32."
+    "notes": "Found as Glass Soul-3G/Z32.",
+    "main_colour": "Red",
+    "structure": "x-type"
   },
   {
     "wp": 46,
@@ -1345,7 +1435,9 @@
     "supercharged": "4, in a 2×2 block",
     "caption": null,
     "posted": false,
-    "notes": "Found as Fragment-φ."
+    "notes": "Found as Fragment-φ.",
+    "main_colour": "Orange",
+    "structure": "folding"
   },
   {
     "wp": 47,
@@ -1374,7 +1466,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as ε-Flame."
+    "notes": "Found as ε-Flame.",
+    "main_colour": "Orange",
+    "structure": "boxed"
   },
   {
     "wp": 48,
@@ -1403,7 +1497,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Shard-ξτ."
+    "notes": "Found as Shard-ξτ.",
+    "main_colour": "Green",
+    "structure": "horizontal"
   },
   {
     "wp": 49,
@@ -1432,7 +1528,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Glass Soul-51H/DP2."
+    "notes": "Found as Glass Soul-51H/DP2.",
+    "main_colour": "Black",
+    "structure": "x-type"
   },
   {
     "wp": 50,
@@ -1461,7 +1559,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Aeron-12V/R7."
+    "notes": "Found as Aeron-12V/R7.",
+    "main_colour": "Green",
+    "structure": "horizontal"
   },
   {
     "wp": 51,
@@ -1490,7 +1590,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as ο-Reforged."
+    "notes": "Found as ο-Reforged.",
+    "main_colour": "Red",
+    "structure": "horizontal"
   },
   {
     "wp": 52,
@@ -1519,7 +1621,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Atlas-Fire-θ."
+    "notes": "Found as Atlas-Fire-θ.",
+    "main_colour": "Orange",
+    "structure": "horizontal"
   },
   {
     "wp": 53,
@@ -1548,7 +1652,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Salvaged-D-N38/32B."
+    "notes": "Found as Salvaged-D-N38/32B.",
+    "main_colour": "Orange",
+    "structure": "horizontal"
   },
   {
     "wp": 54,
@@ -1577,7 +1683,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Remnant-Y52/T."
+    "notes": "Found as Remnant-Y52/T.",
+    "main_colour": "Green",
+    "structure": "folding"
   },
   {
     "wp": 55,
@@ -1606,7 +1714,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Aeron-N/5."
+    "notes": "Found as Aeron-N/5.",
+    "main_colour": "Red",
+    "structure": "horizontal"
   },
   {
     "wp": 56,
@@ -1635,7 +1745,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Reborn-χο."
+    "notes": "Found as Reborn-χο.",
+    "main_colour": "Black",
+    "structure": "x-type"
   },
   {
     "wp": 57,
@@ -1664,7 +1776,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Flame-κυ."
+    "notes": "Found as Flame-κυ.",
+    "main_colour": "White",
+    "structure": "horizontal"
   },
   {
     "wp": 58,
@@ -1693,7 +1807,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Crimson-χι."
+    "notes": "Found as Crimson-χι.",
+    "main_colour": "Orange",
+    "structure": "horizontal"
   },
   {
     "wp": 59,
@@ -1722,7 +1838,9 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as Reforged-λρ."
+    "notes": "Found as Reforged-λρ.",
+    "main_colour": "Blue",
+    "structure": "upright"
   },
   {
     "wp": 60,
@@ -1751,6 +1869,8 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "Found as π-Blessing."
+    "notes": "Found as π-Blessing.",
+    "main_colour": "Orange",
+    "structure": "boxed"
   }
 ]

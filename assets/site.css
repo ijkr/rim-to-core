@@ -396,3 +396,80 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
 .hero-text { text-shadow: 0 1px 14px rgba(11, 13, 20, 0.6); }
 
 .hero-text .tip-button { text-shadow: none; }
+
+/* Ship stats page */
+.stats-link { display: block; margin-top: 4px; color: var(--accent); font-weight: 600; text-decoration: none; }
+
+.stats-link:hover { text-decoration: underline; }
+
+.stats-page h1 { margin-top: 28px; font-size: clamp(2.2rem, 6vw, 3.75rem); font-weight: 600; }
+
+.stats-page section { max-width: 820px; margin-top: 48px; }
+
+.stats-page h2 { margin-bottom: 8px; font-size: 1.5rem; }
+
+.stats-page h3 { display: flex; align-items: center; gap: 8px; margin: 28px 0 10px; font-size: 1.1rem; }
+
+.section-note { margin: 0 0 16px; color: var(--muted); font-size: 0.9rem; }
+
+.section-note a { color: var(--text); }
+
+.bars { margin: 0 0 16px; padding: 0; list-style: none; }
+
+.bar-row {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr) 11rem;
+  gap: 12px;
+  align-items: center;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+
+.bar-label { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+
+.bar-note { display: block; color: var(--muted); font-size: 0.75rem; font-weight: 400; }
+
+.bar-label:has(.bar-note) { display: block; }
+
+.bar-track { position: relative; height: 12px; border-radius: 6px; background: var(--line); }
+
+.bar-fill { display: block; height: 100%; border-radius: 6px; background: var(--accent); }
+
+.bar-mark { position: absolute; top: -4px; bottom: -4px; width: 2px; margin-left: -1px; background: var(--text); }
+
+.bar-value { color: var(--muted); font-size: 0.9rem; }
+
+.bar-value strong { color: var(--text); }
+
+.bar-compare { display: block; font-size: 0.75rem; }
+
+.swatch {
+  display: inline-block;
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+}
+
+.group-count { color: var(--muted); font-weight: 400; }
+
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.thumbs a { display: block; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+
+.thumbs a:hover { border-color: var(--accent); }
+
+@media (max-width: 600px) {
+  .bar-row { grid-template-columns: 1fr auto; row-gap: 6px; }
+  .bar-track { grid-column: 1 / -1; grid-row: 2; }
+  .bar-value { text-align: right; }
+}
