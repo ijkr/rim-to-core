@@ -67,5 +67,7 @@ logged one waypoint at a time.
 | [60](wp60/) | Ozlovk-Koda | 1,033,024 | 1,998 | C-class, 33+22 slots | Reborn-A-H99 |
 | [61](wp61/) | Tateya II | 1,031,111 | 1,913 | B-class, 38+26 slots | γ-Reborn |
 | [62](wp62/) | Bentlis | 1,029,296 | 1,815 | C-class, 32+22 slots | Burned-στ |
+| [63](wp63/) | Woodst | 1,027,701 | 1,595 | C-class, 33+23 slots | Flame-μπ |
+| [64](wp64/) | Rypolzh-Armii | 1,025,685 | 2,016 | B-class, 37+26 slots | Burned-κ |
 
 Data lives in [`waypoints.json`](waypoints.json).

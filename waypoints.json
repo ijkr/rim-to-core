@@ -1936,5 +1936,69 @@
     "main_colour": "Orange",
     "structure": "upright",
     "supercharged": "4, scattered"
+  },
+  {
+    "wp": 63,
+    "system": "Woodst",
+    "galaxy": "Euclid",
+    "ly_from_core": 1027701,
+    "jump_ly": 1595,
+    "planet_coords": "+60.06, +155.58",
+    "glyphs": "30686E71471A",
+    "found": {
+      "class": "C",
+      "slots": "33+23"
+    },
+    "s_class": {
+      "name": "Flame-μπ",
+      "damage": 397.5,
+      "shield": 199.7,
+      "hyperdrive": 651.9,
+      "manoeuvrability": 470.4
+    },
+    "colours": "Orange with white-silver panels and grey wings, black nose with glowing orange-red ring, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Shard-κ.",
+    "main_colour": "Orange",
+    "structure": "horizontal",
+    "supercharged": "4, scattered"
+  },
+  {
+    "wp": 64,
+    "system": "Rypolzh-Armii",
+    "galaxy": "Euclid",
+    "ly_from_core": 1025685,
+    "jump_ly": 2016,
+    "planet_coords": "+13.59, -43.20",
+    "glyphs": "40A86E710717",
+    "found": {
+      "class": "B",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "Burned-κ",
+      "damage": 365.4,
+      "shield": 202.3,
+      "hyperdrive": 651.0,
+      "manoeuvrability": 484.6
+    },
+    "colours": "Black with grey-silver upper plates and wings, red trim lines, glowing red triangle nose, blue-rimmed rear engine",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Atlas-Fire-φ.",
+    "main_colour": "Black",
+    "structure": "horizontal",
+    "supercharged": "4, scattered"
   }
 ]

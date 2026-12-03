@@ -1,0 +1,24 @@
+# Waypoint 64: Rypolzh-Armii
+
+| | |
+|---|---|
+| Galaxy | Euclid |
+| Distance from core | 1,025,685 LY |
+| Jump from previous | 2,016 LY |
+| Planet coordinates | +13.59, -43.20 |
+| Glyphs | 40A86E710717 |
+| Ship as found | B-class, 37+26 slots |
+| S-class ship | Burned-κ |
+| S-class stats | Damage 365.4 · Shield 202.3 · Hyperdrive 651.0 · Manoeuvrability 484.6 |
+
+> Found as Atlas-Fire-φ.
+
+![ground](wp64_ground.jpg)
+
+![flight](wp64_flight.jpg)
+
+![upgrade](wp64_upgrade.jpg)
+
+## Caption
+
+_Not written yet._
