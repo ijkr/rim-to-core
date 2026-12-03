@@ -1904,5 +1904,37 @@
     "main_colour": "Blue",
     "structure": "folding",
     "supercharged": "4, scattered"
+  },
+  {
+    "wp": 62,
+    "system": "Bentlis",
+    "galaxy": "Euclid",
+    "ly_from_core": 1029296,
+    "jump_ly": 1815,
+    "planet_coords": "-41.52, -33.60",
+    "glyphs": "41066E71771D",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Burned-στ",
+      "damage": 339.7,
+      "shield": 198.8,
+      "hyperdrive": 659.6,
+      "manoeuvrability": 437.5
+    },
+    "colours": "Orange and black with mint-green top plates and grey trim, glowing red nose slash, red eyes, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Aeron-10J-55K.",
+    "main_colour": "Orange",
+    "structure": "upright",
+    "supercharged": "4, scattered"
   }
 ]
