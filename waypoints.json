@@ -1730,11 +1730,11 @@
     "galaxy": "Euclid",
     "ly_from_core": 1033024,
     "jump_ly": 1998,
-    "planet_coords": null,
+    "planet_coords": "-50.79, -91.72",
     "glyphs": "50EE6F71E723",
     "found": {
-      "class": null,
-      "slots": null
+      "class": "C",
+      "slots": "33+22"
     },
     "s_class": {
       "name": "Reborn-A-H99",
@@ -1751,6 +1751,6 @@
     ],
     "caption": null,
     "posted": false,
-    "notes": "No scan at this stop, so the found class, name and coordinates weren't recorded."
+    "notes": "Found as π-Blessing."
   }
 ]

@@ -64,6 +64,6 @@ logged one waypoint at a time.
 | [57](wp57/) | Tosuka-Hiem VII | 1,039,037 | 1,918 | C-class, 33+22 slots | Purged-ζ |
 | [58](wp58/) | Aqenxianq | 1,037,018 | 2,019 | B-class, 38+26 slots | Flame-G57/J68/2 |
 | [59](wp59/) | Safiellec I | 1,035,022 | 1,996 | C-class, 34+23 slots | Burned-ωζ |
-| [60](wp60/) | Ozlovk-Koda | 1,033,024 | 1,998 | – | Reborn-A-H99 |
+| [60](wp60/) | Ozlovk-Koda | 1,033,024 | 1,998 | C-class, 33+22 slots | Reborn-A-H99 |
 
 Data lives in [`waypoints.json`](waypoints.json).
