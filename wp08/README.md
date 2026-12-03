@@ -18,7 +18,3 @@
 ![thrusters](wp08_thrusters.jpg)
 
 ![upgrade](wp08_upgrade.jpg)
-
-## Caption
-
-_Not written yet._

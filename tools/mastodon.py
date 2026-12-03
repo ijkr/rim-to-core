@@ -98,7 +98,8 @@ def api(instance, token, method, path, data=None, files=None, headers=None):
 
 
 def waypoint(n):
-    for w in json.loads((ROOT / "waypoints.json").read_text()):
+    from build import load_waypoints  # same checks, and works out each jump
+    for w in load_waypoints():
         if w["wp"] == n:
             return w
     sys.exit(f"Waypoint {n} is not in waypoints.json")

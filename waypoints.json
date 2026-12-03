@@ -4,7 +4,6 @@
     "system": "Rikalha-Ryuga",
     "galaxy": "Euclid",
     "ly_from_core": 1157445,
-    "jump_ly": null,
     "planet_coords": "-35.73, +141.52",
     "glyphs": "10217F7FF7F9",
     "found": {
@@ -26,7 +25,7 @@
     ],
     "caption": null,
     "posted": true,
-    "notes": "Starting point. No scan shot in this batch.",
+    "notes": "Starting point.",
     "main_colour": "Red",
     "structure": "horizontal"
   },
@@ -35,7 +34,6 @@
     "system": "Ozlovka-Adnyem IX",
     "galaxy": "Euclid",
     "ly_from_core": 1155598,
-    "jump_ly": 1847,
     "planet_coords": "+3.69, -77.95",
     "glyphs": "11AF7F7FC7F6",
     "found": {
@@ -66,7 +64,6 @@
     "system": "Socarsu XIV",
     "galaxy": "Euclid",
     "ly_from_core": 1153642,
-    "jump_ly": 1956,
     "planet_coords": "-22.26, +154.15",
     "glyphs": "40897F7F87F3",
     "found": {
@@ -97,7 +94,6 @@
     "system": "Tachee-Unji VII",
     "galaxy": "Euclid",
     "ly_from_core": 1151262,
-    "jump_ly": 2380,
     "planet_coords": "+7.97, +140.65",
     "glyphs": "51E67F7F47EE",
     "found": {
@@ -128,7 +124,6 @@
     "system": "Ogawar VII",
     "galaxy": "Euclid",
     "ly_from_core": 1149268,
-    "jump_ly": 1994,
     "planet_coords": "+32.04, -1.47",
     "glyphs": "40ED7E7F17EB",
     "found": {
@@ -159,7 +154,6 @@
     "system": "Avressett XIV",
     "galaxy": "Euclid",
     "ly_from_core": 1147284,
-    "jump_ly": 1984,
     "planet_coords": "+16.11, +133.23",
     "glyphs": "51E77E7ED7E7",
     "found": {
@@ -190,7 +184,6 @@
     "system": "Emiess",
     "galaxy": "Euclid",
     "ly_from_core": 1145215,
-    "jump_ly": 2069,
     "planet_coords": "+12.87, +50.39",
     "glyphs": "10AA7E7E97E4",
     "found": {
@@ -221,7 +214,6 @@
     "system": "Dabash-Yuxi",
     "galaxy": "Euclid",
     "ly_from_core": 1141469,
-    "jump_ly": 3746,
     "planet_coords": "+34.54, -81.33",
     "glyphs": "40077D7E27DD",
     "found": {
@@ -252,7 +244,6 @@
     "system": "Besanour",
     "galaxy": "Euclid",
     "ly_from_core": 1139607,
-    "jump_ly": 1862,
     "planet_coords": "+39.13, +36.75",
     "glyphs": "11A57D7DF7DA",
     "found": {
@@ -283,7 +274,6 @@
     "system": "Uchuor-Unbun",
     "galaxy": "Euclid",
     "ly_from_core": 1137740,
-    "jump_ly": 1867,
     "planet_coords": "-37.78, +59.85",
     "glyphs": "30BE7C7DC7D7",
     "found": {
@@ -314,7 +304,6 @@
     "system": "Oetsuna",
     "galaxy": "Euclid",
     "ly_from_core": 1135700,
-    "jump_ly": 2040,
     "planet_coords": "-46.92, +12.73",
     "glyphs": "30457C7D87D3",
     "found": {
@@ -345,7 +334,6 @@
     "system": "Eharas-Zaoyu",
     "galaxy": "Euclid",
     "ly_from_core": 1131694,
-    "jump_ly": 4006,
     "planet_coords": "+42.97, -175.82",
     "glyphs": "500F7C7D07CD",
     "found": {
@@ -376,7 +364,6 @@
     "system": "Daobeih-Renn XVIII",
     "galaxy": "Euclid",
     "ly_from_core": 1129791,
-    "jump_ly": 1903,
     "planet_coords": "-36.21, +74.75",
     "glyphs": "20617C7CD7CA",
     "found": {
@@ -407,7 +394,6 @@
     "system": "Hadencer",
     "galaxy": "Euclid",
     "ly_from_core": 1127798,
-    "jump_ly": 1993,
     "planet_coords": "+30.55, -97.96",
     "glyphs": "50FD7C7C97C7",
     "found": {
@@ -438,7 +424,6 @@
     "system": "Xigazeyn",
     "galaxy": "Euclid",
     "ly_from_core": 1125819,
-    "jump_ly": 1979,
     "planet_coords": "+19.34, +174.13",
     "glyphs": "604C7B7C57C3",
     "found": {
@@ -469,7 +454,6 @@
     "system": "Negport-Murit",
     "galaxy": "Euclid",
     "ly_from_core": 1123769,
-    "jump_ly": 2050,
     "planet_coords": "+45.81, -84.59",
     "glyphs": "40BB7B7C17C0",
     "found": {
@@ -500,7 +484,6 @@
     "system": "Bushceh-Elun",
     "galaxy": "Euclid",
     "ly_from_core": 1121711,
-    "jump_ly": 2058,
     "planet_coords": "+32.86, +72.82",
     "glyphs": "20FF7B7BD7BD",
     "found": {
@@ -531,7 +514,6 @@
     "system": "Nutwick V",
     "galaxy": "Euclid",
     "ly_from_core": 1119848,
-    "jump_ly": 1863,
     "planet_coords": "-53.72, +118.11",
     "glyphs": "12047B7BA7B9",
     "found": {
@@ -562,7 +544,6 @@
     "system": "Alachy-Guc",
     "galaxy": "Euclid",
     "ly_from_core": 1117880,
-    "jump_ly": 1968,
     "planet_coords": "-3.99, +40.37",
     "glyphs": "31B97B7B67B6",
     "found": {
@@ -593,7 +574,6 @@
     "system": "Amotom-Toc",
     "galaxy": "Euclid",
     "ly_from_core": 1115838,
-    "jump_ly": 2042,
     "planet_coords": "+20.93, -117.82",
     "glyphs": "218D7B7B27B3",
     "found": {
@@ -624,7 +604,6 @@
     "system": "Tamman-AMQ V",
     "galaxy": "Euclid",
     "ly_from_core": 1113997,
-    "jump_ly": 1841,
     "planet_coords": "+4.72, +154.19",
     "glyphs": "10A17A7AE7B1",
     "found": {
@@ -655,7 +634,6 @@
     "system": "Egutays",
     "galaxy": "Euclid",
     "ly_from_core": 1111977,
-    "jump_ly": 2020,
     "planet_coords": "-59.62, +19.33",
     "glyphs": "60097A7AB7AD",
     "found": {
@@ -686,7 +664,6 @@
     "system": "Tuvaley VI",
     "galaxy": "Euclid",
     "ly_from_core": 1110138,
-    "jump_ly": 1839,
     "planet_coords": "+23.85, +175.59",
     "glyphs": "407D7A7A77AA",
     "found": {
@@ -717,7 +694,6 @@
     "system": "Imechn-Rafa XVI",
     "galaxy": "Euclid",
     "ly_from_core": 1108168,
-    "jump_ly": 1970,
     "planet_coords": "+19.84, +78.76",
     "glyphs": "41917A7A47A6",
     "found": {
@@ -748,7 +724,6 @@
     "system": "Lucheoka",
     "galaxy": "Euclid",
     "ly_from_core": 1106294,
-    "jump_ly": 1874,
     "planet_coords": "+64.15, -132.97",
     "glyphs": "10D5797A17A3",
     "found": {
@@ -779,7 +754,6 @@
     "system": "Ionart",
     "galaxy": "Euclid",
     "ly_from_core": 1104248,
-    "jump_ly": 2046,
     "planet_coords": "-19.07, -44.78",
     "glyphs": "503B7879D79F",
     "found": {
@@ -810,7 +784,6 @@
     "system": "Eceles VI",
     "galaxy": "Euclid",
     "ly_from_core": 1102428,
-    "jump_ly": 1820,
     "planet_coords": "-46.73, -135.98",
     "glyphs": "60FE7879A79C",
     "found": {
@@ -841,7 +814,6 @@
     "system": "Aniiati-Luoy XIV",
     "galaxy": "Euclid",
     "ly_from_core": 1100385,
-    "jump_ly": 2043,
     "planet_coords": "-31.44, +2.22",
     "glyphs": "21E377796798",
     "found": {
@@ -872,7 +844,6 @@
     "system": "Rehnqu",
     "galaxy": "Euclid",
     "ly_from_core": 1098414,
-    "jump_ly": 1971,
     "planet_coords": "+5.85, +119.50",
     "glyphs": "217F77793795",
     "found": {
@@ -903,7 +874,6 @@
     "system": "Cixing",
     "galaxy": "Euclid",
     "ly_from_core": 1096425,
-    "jump_ly": 1989,
     "planet_coords": "+52.58, +142.04",
     "glyphs": "50947778F792",
     "found": {
@@ -934,7 +904,6 @@
     "system": "Gasgeist XIX",
     "galaxy": "Euclid",
     "ly_from_core": 1094364,
-    "jump_ly": 2061,
     "planet_coords": "-88.32, +90.53",
     "glyphs": "514C7678B78E",
     "found": {
@@ -965,7 +934,6 @@
     "system": "Devidiu",
     "galaxy": "Euclid",
     "ly_from_core": 1092493,
-    "jump_ly": 1871,
     "planet_coords": "+34.19, +13.58",
     "glyphs": "21147678878B",
     "found": {
@@ -996,7 +964,6 @@
     "system": "Tuyrnyan",
     "galaxy": "Euclid",
     "ly_from_core": 1090677,
-    "jump_ly": 1816,
     "planet_coords": "+0.96, +131.90",
     "glyphs": "21E976784788",
     "found": {
@@ -1027,7 +994,6 @@
     "system": "Sopinen",
     "galaxy": "Euclid",
     "ly_from_core": 1088628,
-    "jump_ly": 2049,
     "planet_coords": "+17.36, -57.95",
     "glyphs": "219F75781784",
     "found": {
@@ -1058,7 +1024,6 @@
     "system": "Mobokuch VI",
     "galaxy": "Euclid",
     "ly_from_core": 1086561,
-    "jump_ly": 2067,
     "planet_coords": "+41.46, -164.27",
     "glyphs": "10ED7577D781",
     "found": {
@@ -1089,7 +1054,6 @@
     "system": "Limdali I",
     "galaxy": "Euclid",
     "ly_from_core": 1082658,
-    "jump_ly": 3903,
     "planet_coords": "+28.14, -14.95",
     "glyphs": "10557477677A",
     "found": {
@@ -1120,7 +1084,6 @@
     "system": "Urnhaloc",
     "galaxy": "Euclid",
     "ly_from_core": 1078529,
-    "jump_ly": 4129,
     "planet_coords": "-20.15, +95.81",
     "glyphs": "40E67476F773",
     "found": {
@@ -1151,7 +1114,6 @@
     "system": "Igueli-Sebad XVI",
     "galaxy": "Euclid",
     "ly_from_core": 1076540,
-    "jump_ly": 1989,
     "planet_coords": "-69.50, -145.35",
     "glyphs": "40417476B76F",
     "found": {
@@ -1182,7 +1144,6 @@
     "system": "Ofunami",
     "galaxy": "Euclid",
     "ly_from_core": 1074599,
-    "jump_ly": 1941,
     "planet_coords": "-61.81, -33.25",
     "glyphs": "5B9F7476876C",
     "found": {
@@ -1213,7 +1174,6 @@
     "system": "Sibirs-Aangk",
     "galaxy": "Euclid",
     "ly_from_core": 1072564,
-    "jump_ly": 2035,
     "planet_coords": "+19.94, -5.15",
     "glyphs": "319273764768",
     "found": {
@@ -1244,7 +1204,6 @@
     "system": "Molarf-Seou",
     "galaxy": "Euclid",
     "ly_from_core": 1070659,
-    "jump_ly": 1905,
     "planet_coords": "-42.73, +162.08",
     "glyphs": "6BC973761765",
     "found": {
@@ -1275,7 +1234,6 @@
     "system": "Itabentv",
     "galaxy": "Euclid",
     "ly_from_core": 1068725,
-    "jump_ly": 1934,
     "planet_coords": "-41.42, +1.71",
     "glyphs": "32B17375D761",
     "found": {
@@ -1308,7 +1266,6 @@
     "system": "Eklusko-Xoka",
     "galaxy": "Euclid",
     "ly_from_core": 1066670,
-    "jump_ly": 2055,
     "planet_coords": "-45.00, -90.20",
     "glyphs": "407E7375A75E",
     "found": {
@@ -1339,7 +1296,6 @@
     "system": "Avirken-Aech",
     "galaxy": "Euclid",
     "ly_from_core": 1064606,
-    "jump_ly": 2064,
     "planet_coords": "-4.35, -109.38",
     "glyphs": "603B7375675A",
     "found": {
@@ -1370,7 +1326,6 @@
     "system": "Aitungri",
     "galaxy": "Euclid",
     "ly_from_core": 1062563,
-    "jump_ly": 2043,
     "planet_coords": "-67.11, -98.57",
     "glyphs": "613773752757",
     "found": {
@@ -1401,7 +1356,6 @@
     "system": "Hetian-Sos",
     "galaxy": "Euclid",
     "ly_from_core": 1060748,
-    "jump_ly": 1815,
     "planet_coords": "-37.56, -140.03",
     "glyphs": "204E7274F753",
     "found": {
@@ -1444,7 +1398,6 @@
     "system": "Vuytegra XIV",
     "galaxy": "Euclid",
     "ly_from_core": 1058748,
-    "jump_ly": 2000,
     "planet_coords": "+53.36, +134.59",
     "glyphs": "51EF7274C750",
     "found": {
@@ -1475,7 +1428,6 @@
     "system": "Gujohar",
     "galaxy": "Euclid",
     "ly_from_core": 1056808,
-    "jump_ly": 1940,
     "planet_coords": "-80.22, -110.08",
     "glyphs": "20617274874D",
     "found": {
@@ -1506,7 +1458,6 @@
     "system": "Rodupapsk",
     "galaxy": "Euclid",
     "ly_from_core": 1054863,
-    "jump_ly": 1945,
     "planet_coords": "+15.68, +29.85",
     "glyphs": "31A872745749",
     "found": {
@@ -1537,7 +1488,6 @@
     "system": "Iinals XIV",
     "galaxy": "Euclid",
     "ly_from_core": 1052897,
-    "jump_ly": 1966,
     "planet_coords": "-48.51, -44.32",
     "glyphs": "210371741746",
     "found": {
@@ -1568,7 +1518,6 @@
     "system": "Oukous",
     "galaxy": "Euclid",
     "ly_from_core": 1050919,
-    "jump_ly": 1978,
     "planet_coords": "-14.79, -46.76",
     "glyphs": "400E7173E742",
     "found": {
@@ -1599,7 +1548,6 @@
     "system": "Agby",
     "galaxy": "Euclid",
     "ly_from_core": 1048936,
-    "jump_ly": 1983,
     "planet_coords": "-6.50, +71.53",
     "glyphs": "30957173A73F",
     "found": {
@@ -1630,7 +1578,6 @@
     "system": "Zivanta-Nadal III",
     "galaxy": "Euclid",
     "ly_from_core": 1046928,
-    "jump_ly": 2008,
     "planet_coords": "-22.07, -171.46",
     "glyphs": "31517173773B",
     "found": {
@@ -1661,7 +1608,6 @@
     "system": "Agenessen",
     "galaxy": "Euclid",
     "ly_from_core": 1045012,
-    "jump_ly": 1916,
     "planet_coords": "-9.08, +108.69",
     "glyphs": "203F71733738",
     "found": {
@@ -1692,7 +1638,6 @@
     "system": "Vigars",
     "galaxy": "Euclid",
     "ly_from_core": 1042983,
-    "jump_ly": 2029,
     "planet_coords": "-51.94, +39.69",
     "glyphs": "10947172F735",
     "found": {
@@ -1723,7 +1668,6 @@
     "system": "Lilqvis-Kuwaj II",
     "galaxy": "Euclid",
     "ly_from_core": 1040955,
-    "jump_ly": 2028,
     "planet_coords": "+15.66, +5.86",
     "glyphs": "60547072C731",
     "found": {
@@ -1754,7 +1698,6 @@
     "system": "Tosuka-Hiem VII",
     "galaxy": "Euclid",
     "ly_from_core": 1039037,
-    "jump_ly": 1918,
     "planet_coords": "-30.87, +24.95",
     "glyphs": "409C7072872E",
     "found": {
@@ -1785,7 +1728,6 @@
     "system": "Aqenxianq",
     "galaxy": "Euclid",
     "ly_from_core": 1037018,
-    "jump_ly": 2019,
     "planet_coords": "-58.60, -21.49",
     "glyphs": "21E66F72572A",
     "found": {
@@ -1816,7 +1758,6 @@
     "system": "Safiellec I",
     "galaxy": "Euclid",
     "ly_from_core": 1035022,
-    "jump_ly": 1996,
     "planet_coords": "-36.77, -64.12",
     "glyphs": "10B76F721727",
     "found": {
@@ -1847,7 +1788,6 @@
     "system": "Ozlovk-Koda",
     "galaxy": "Euclid",
     "ly_from_core": 1033024,
-    "jump_ly": 1998,
     "planet_coords": "-50.79, -91.72",
     "glyphs": "50EE6F71E723",
     "found": {
@@ -1878,7 +1818,6 @@
     "system": "Tateya II",
     "galaxy": "Euclid",
     "ly_from_core": 1031111,
-    "jump_ly": 1913,
     "planet_coords": "+41.70, +74.01",
     "glyphs": "11886F71A720",
     "found": {
@@ -1910,7 +1849,6 @@
     "system": "Bentlis",
     "galaxy": "Euclid",
     "ly_from_core": 1029296,
-    "jump_ly": 1815,
     "planet_coords": "-41.52, -33.60",
     "glyphs": "41066E71771D",
     "found": {
@@ -1942,7 +1880,6 @@
     "system": "Woodst",
     "galaxy": "Euclid",
     "ly_from_core": 1027701,
-    "jump_ly": 1595,
     "planet_coords": "+60.06, +155.58",
     "glyphs": "30686E71471A",
     "found": {
@@ -1974,7 +1911,6 @@
     "system": "Rypolzh-Armii",
     "galaxy": "Euclid",
     "ly_from_core": 1025685,
-    "jump_ly": 2016,
     "planet_coords": "+13.59, -43.20",
     "glyphs": "40A86E710717",
     "found": {

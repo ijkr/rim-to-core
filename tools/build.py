@@ -7,16 +7,22 @@ The manifest and originals live outside this repo. Manifest columns:
 original,wp,shot,publish
 
 Images use macOS `sips`. Every output has its metadata stripped.
+
+Each waypoint's jump is worked out from the distances, and its date (for the
+feed) from the commit that first added its page, so neither is typed by hand.
 """
 import argparse
 import csv
 import json
 import subprocess
+import sys
 import tempfile
+from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+SITE = "https://rimtocore.pelicanism.com"
 WIDTH = 1600
 QUALITY = 68
 THUMB_WIDTH = 640
@@ -158,7 +164,72 @@ def tip_button(placement):
     )
 
 
-def site_page(title, description, root, body):
+def load_waypoints():
+    """Read waypoints.json, add each jump, and stop on anything missing or wrong."""
+    waypoints = json.loads((ROOT / "waypoints.json").read_text())
+    colours = {name for name, _ in COLOURS}
+    structures = {key for key, _, _ in STRUCTURES}
+    problems = []
+    for i, w in enumerate(waypoints):
+        where = f"waypoint {w.get('wp', f'#{i + 1}')}"
+        if w.get("wp") != i + 1:
+            problems.append(f"{where}: expected wp {i + 1}")
+        if w.get("main_colour") not in colours:
+            problems.append(f"{where}: main_colour {w.get('main_colour')!r} is not one of {sorted(colours)}")
+        if w.get("structure") not in structures:
+            problems.append(f"{where}: structure {w.get('structure')!r} is not one of {sorted(structures)}")
+        if not w.get("images"):
+            problems.append(f"{where}: no images")
+        elif w.get("hero") and w["hero"] not in w["images"]:
+            problems.append(f"{where}: hero {w['hero']!r} is not in images")
+        unknown = [s for s in w.get("images", []) if s not in SHOT_LABELS]
+        if unknown:
+            problems.append(f"{where}: unknown shots {unknown}")
+        bad_glyphs = set(w.get("glyphs") or "") - set(GLYPH_NAMES)
+        if bad_glyphs:
+            problems.append(f"{where}: bad glyphs {sorted(bad_glyphs)}")
+        previous = waypoints[i - 1] if i else None
+        w["jump_ly"] = previous["ly_from_core"] - w["ly_from_core"] if previous else None
+        if w["jump_ly"] is not None and w["jump_ly"] <= 0:
+            problems.append(f"{where}: further from the core than waypoint {previous['wp']}")
+    if problems:
+        sys.exit("waypoints.json has problems:\n  " + "\n  ".join(problems))
+    return waypoints
+
+
+def check_images(waypoints):
+    missing = [f"{slug_of(w)}/{slug_of(w)}_{shot}.jpg" for w in waypoints for shot in w["images"]
+               if not (ROOT / slug_of(w) / f"{slug_of(w)}_{shot}.jpg").exists()]
+    if missing:
+        sys.exit("Images listed in waypoints.json but not built:\n  " + "\n  ".join(missing))
+
+
+def added_dates(waypoints):
+    """When each waypoint's page was first committed; now for ones not yet committed."""
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    dates = {}
+    for w in waypoints:
+        out = subprocess.run(
+            ["git", "log", "--diff-filter=A", "--format=%aI", "--", f"{slug_of(w)}/index.html"],
+            cwd=ROOT, capture_output=True, text=True).stdout.split()
+        dates[w["wp"]] = datetime.fromisoformat(out[-1]) if out else now
+    return dates
+
+
+def found_as(w):
+    """The ship's name before repair, kept in notes as 'Found as <name>.'"""
+    notes = w.get("notes") or ""
+    return notes[len("Found as "):].rstrip(".") if notes.startswith("Found as ") else None
+
+
+def other_note(w):
+    return None if found_as(w) else w.get("notes")
+
+
+def site_page(title, description, root, body, path="", image=None):
+    url = f"{SITE}/{path}"
+    image_tags = (f'<meta property="og:image" content="{SITE}/{image}">\n'
+                  f'<meta property="og:image:alt" content="{escape(description)}">\n') if image else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -166,13 +237,21 @@ def site_page(title, description, root, body):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title>
 <meta name="description" content="{escape(description)}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{SITE_TITLE}">
+<meta property="og:title" content="{escape(title)}">
+<meta property="og:description" content="{escape(description)}">
+<meta property="og:url" content="{url}">
+{image_tags}<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/atom+xml" title="{SITE_TITLE}" href="{root}feed.xml">
 <link rel="icon" href="{FAVICON}">
 <link rel="stylesheet" href="{root}assets/site.css">
 </head>
 <body>
 {body}
 <footer class="footer">
-  <p class="social"><a href="{root}ships/">Ship stats</a> · Follow the journey: {social_links()} · <a href="{KOFI_URL}" target="_blank" rel="noopener noreferrer" data-placement="footer">Tip on Ko-fi<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  <p class="social"><a href="{root}ships/">Ship stats</a> · Follow the journey: {social_links()} · <a href="{KOFI_URL}" target="_blank" rel="noopener noreferrer" data-placement="footer">Tip on Ko-fi<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="{root}feed.xml">RSS feed</a></p>
   <p>Screenshots from No Man's Sky by Hello Games. A fan project, not affiliated with the studio.</p>
   <p><button class="link-button" id="consent-settings" type="button" hidden>Analytics settings</button></p>
 </footer>
@@ -254,7 +333,7 @@ def index_html(waypoints):
     {tip_button("after-waypoints")}
   </section>
 </main>"""
-    return site_page(SITE_TITLE, SITE_DESCRIPTION, "", body)
+    return site_page(SITE_TITLE, SITE_DESCRIPTION, "", body, "", f"{slug}/{slug}_{hero}.jpg")
 
 
 def hero_links(latest, waypoints):
@@ -302,6 +381,7 @@ def waypoint_html(w, previous, following):
         ("Jump from previous", jump),
         ("Planet coordinates", w["planet_coords"]),
         ("Ship as found", found),
+        ("Name as found", found_as(w)),
         ("Supercharged slots", w.get("supercharged")),
         ("S-class ship", s["name"]),
         ("Damage", s["damage"]),
@@ -327,6 +407,8 @@ def waypoint_html(w, previous, following):
     figures = "\n".join(figures)
     badge = f' <span class="badge">★ {escape(highlight_label(w))}</span>' if w.get("highlight") else ""
     caption = f'<p class="caption">{escape(w["caption"])}</p>' if w["caption"] else ""
+    if other_note(w):
+        caption += f'\n  <p class="waypoint-note">{escape(other_note(w))}</p>'
     body = f"""<main class="page waypoint">
   <a class="home" href="../">&larr; {SITE_TITLE}</a>
   <p class="eyebrow">Waypoint {w['wp']}{badge}</p>
@@ -344,7 +426,7 @@ def waypoint_html(w, previous, following):
 </main>"""
     title = f"{w['system']} | {SITE_TITLE}"
     description = f"Waypoint {w['wp']} of the Rim to Core journey: the {s['name']} at {w['system']}."
-    return site_page(title, description, "../", body)
+    return site_page(title, description, "../", body, f"{slug}/", f"{slug}/{slug}_{hero}.jpg")
 
 
 def number(value):
@@ -383,7 +465,8 @@ def waypoint_readme(w):
     if w["notes"]:
         lines += [f"> {w['notes']}", ""]
     lines += [f"![{shot}]({slug}_{shot}.jpg)\n" for shot in w["images"]]
-    lines += ["## Caption", "", w["caption"] or "_Not written yet._", ""]
+    if w["caption"]:
+        lines += ["## Caption", "", w["caption"], ""]
     return "\n".join(lines)
 
 
@@ -493,7 +576,9 @@ def ships_html(waypoints):
     {gallery}
   </section>
 </main>"""
-    return site_page(f"Ship stats | {SITE_TITLE}", description, "../", body)
+    latest = waypoints[-1]
+    image = f"{slug_of(latest)}/{slug_of(latest)}_{hero_shot(latest)}.jpg"
+    return site_page(f"Ship stats | {SITE_TITLE}", description, "../", body, "ships/", image)
 
 
 def top_readme(waypoints):
@@ -515,6 +600,57 @@ def top_readme(waypoints):
     return "\n".join(lines)
 
 
+def feed_xml(waypoints, dates):
+    """An Atom feed of the latest 30 waypoints, newest first."""
+    entries = []
+    for w in reversed(waypoints[-30:]):
+        slug, s = slug_of(w), w["s_class"]
+        hero = hero_shot(w)
+        found = f"Found {found_label(w['found'])}" if w["found"]["class"] else "Found"
+        jump = f", {number(w['jump_ly'])} LY closer" if w["jump_ly"] else ""
+        content = (
+            f'<p><img src="{SITE}/{slug}/{slug}_{hero}.jpg" width="1600" height="900" '
+            f'alt="{escape(shot_label(w, hero))}: {escape(s["name"])} at {escape(w["system"])}"></p>'
+            f"<p>{number(w['ly_from_core'])} LY from the core{jump}. {escape(found)}, "
+            f"upgraded to S-class as the {escape(s['name'])}.</p>"
+        )
+        if w["caption"]:
+            content += f"<p>{escape(w['caption'])}</p>"
+        entries.append(f"""  <entry>
+    <title>Waypoint {w['wp']}: {escape(w['system'])}</title>
+    <link href="{SITE}/{slug}/"/>
+    <id>{SITE}/{slug}/</id>
+    <updated>{dates[w['wp']].isoformat()}</updated>
+    <summary>The {escape(s['name'])} at {escape(w['system'])}, {number(w['ly_from_core'])} LY from the core.</summary>
+    <content type="html">{escape(content)}</content>
+  </entry>""")
+    updated = max(dates.values()).isoformat()
+    return f"""<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{SITE_TITLE}</title>
+  <subtitle>{escape(SITE_DESCRIPTION)}</subtitle>
+  <link href="{SITE}/"/>
+  <link rel="self" href="{SITE}/feed.xml"/>
+  <id>{SITE}/</id>
+  <updated>{updated}</updated>
+  <author><name>{SITE_TITLE}</name></author>
+{chr(10).join(entries)}
+</feed>
+"""
+
+
+def sitemap_xml(waypoints, dates):
+    latest = max(dates.values()).date().isoformat()
+    urls = [(f"{SITE}/", latest), (f"{SITE}/ships/", latest)]
+    urls += [(f"{SITE}/{slug_of(w)}/", dates[w["wp"]].date().isoformat()) for w in waypoints]
+    rows = "\n".join(f"  <url><loc>{loc}</loc><lastmod>{day}</lastmod></url>" for loc, day in urls)
+    return f"""<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{rows}
+</urlset>
+"""
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--manifest", required=True, type=Path)
@@ -529,7 +665,9 @@ def main():
         dest = folder / f"{folder.name}_{row['shot']}.jpg"
         process(args.originals / row["original"], dest)
 
-    waypoints = json.loads((ROOT / "waypoints.json").read_text())
+    waypoints = load_waypoints()
+    check_images(waypoints)
+    dates = added_dates(waypoints)
     for i, w in enumerate(waypoints):
         folder = ROOT / slug_of(w)
         make_thumbnail(folder / f"{folder.name}_{hero_shot(w)}.jpg",
@@ -542,6 +680,9 @@ def main():
     (ROOT / "index.html").write_text(index_html(waypoints))
     (ROOT / "ships").mkdir(exist_ok=True)
     (ROOT / "ships" / "index.html").write_text(ships_html(waypoints))
+    (ROOT / "feed.xml").write_text(feed_xml(waypoints, dates))
+    (ROOT / "sitemap.xml").write_text(sitemap_xml(waypoints, dates))
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     (ROOT / ".nojekyll").touch()
     print(f"{len(rows)} images, {len(waypoints)} waypoints")
 

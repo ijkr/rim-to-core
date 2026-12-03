@@ -16,7 +16,3 @@
 ![upgrade](wp03_upgrade.jpg)
 
 ![hangar](wp03_hangar.jpg)
-
-## Caption
-
-_Not written yet._

@@ -473,3 +473,5 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
   .bar-track { grid-column: 1 / -1; grid-row: 2; }
   .bar-value { text-align: right; }
 }
+
+.waypoint-note { max-width: 40em; margin: 10px 0 0; color: var(--muted); }

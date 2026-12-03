@@ -16,7 +16,3 @@
 ![flight](wp05_flight.jpg)
 
 ![upgrade](wp05_upgrade.jpg)
-
-## Caption
-
-_Not written yet._

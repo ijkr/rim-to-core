@@ -18,7 +18,3 @@
 ![hangar](wp02_hangar.jpg)
 
 ![upgrade](wp02_upgrade.jpg)
-
-## Caption
-
-_Not written yet._

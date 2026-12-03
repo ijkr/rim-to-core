@@ -24,7 +24,3 @@
 ![extra1](wp46_extra1.jpg)
 
 ![upgrade](wp46_upgrade.jpg)
-
-## Caption
-
-_Not written yet._
