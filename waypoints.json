@@ -2145,5 +2145,41 @@
     "main_colour": "Red",
     "structure": "folding",
     "supercharged": "4 (3 in a row plus 1 apart)"
+  },
+  {
+    "wp": 66,
+    "system": "Oskremi-Usi",
+    "galaxy": "Euclid",
+    "ly_from_core": 1022132,
+    "planet_coords": "-10.29, -7.51",
+    "glyphs": "21F86C70A710",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "Flame-τε",
+      "damage": 374.5,
+      "shield": 189.4,
+      "hyperdrive": 643.1,
+      "manoeuvrability": 468.9
+    },
+    "colours": "Blue with white trim and long swept twin wings, black core with a red-orange nose slash and three glowing red-orange eyes, red top deck, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Shard-κ.",
+    "main_colour": "Blue",
+    "structure": "horizontal",
+    "supercharged": "4, scattered"
   }
 ]
