@@ -133,7 +133,8 @@ def post_length(text):
 
 def alt_text(w, shot):
     colour = (w.get("main_colour") or "").lower()
-    ship = f"{w['s_class']['name']}, a {colour + ' ' if colour else ''}Sentinel Interceptor"
+    desc = f"{colour} Sentinel Interceptor" if colour else "Sentinel Interceptor"
+    ship = f"{w['s_class']['name']}, {'an' if desc[0] in 'aeiou' else 'a'} {desc}"
     return {
         "ground": f"{ship}, crashed on a planet in the {w['system']} system.",
         "flight": f"{ship}, in flight after repair.",
