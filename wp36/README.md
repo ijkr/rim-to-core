@@ -15,6 +15,12 @@
 
 ![ground](wp36_ground.jpg)
 
+![scan](wp36_scan.jpg)
+
 ![flight](wp36_flight.jpg)
 
+![hangar](wp36_hangar.jpg)
+
 ![upgrade](wp36_upgrade.jpg)
+
+![map](wp36_map.jpg)

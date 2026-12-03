@@ -38,6 +38,10 @@ SHOT_LABELS = {
     "thrusters": "Thrusters",
     "upgrade": "S-class",
     "flight2": "In flight",
+    "scan": "Wreck as found, scanned",
+    "front": "In the hangar, from the front",
+    "overhead": "In the hangar, from above",
+    "map": "System map",
     "extra1": "Extra shot",
     "extra2": "Extra shot",
 }

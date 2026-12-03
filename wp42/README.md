@@ -15,8 +15,14 @@
 
 ![top](wp42_top.jpg)
 
+![scan](wp42_scan.jpg)
+
 ![ground](wp42_ground.jpg)
 
 ![flight](wp42_flight.jpg)
 
+![hangar](wp42_hangar.jpg)
+
 ![upgrade](wp42_upgrade.jpg)
+
+![map](wp42_map.jpg)

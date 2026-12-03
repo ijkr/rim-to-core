@@ -15,6 +15,8 @@
 
 ![extra2](wp46_extra2.jpg)
 
+![scan](wp46_scan.jpg)
+
 ![ground](wp46_ground.jpg)
 
 ![flight](wp46_flight.jpg)
@@ -23,4 +25,8 @@
 
 ![extra1](wp46_extra1.jpg)
 
+![hangar](wp46_hangar.jpg)
+
 ![upgrade](wp46_upgrade.jpg)
+
+![map](wp46_map.jpg)

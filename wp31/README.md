@@ -13,6 +13,12 @@
 
 ![ground](wp31_ground.jpg)
 
+![scan](wp31_scan.jpg)
+
 ![flight](wp31_flight.jpg)
 
+![hangar](wp31_hangar.jpg)
+
 ![upgrade](wp31_upgrade.jpg)
+
+![map](wp31_map.jpg)

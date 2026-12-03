@@ -15,6 +15,12 @@
 
 ![ground](wp49_ground.jpg)
 
+![scan](wp49_scan.jpg)
+
 ![flight](wp49_flight.jpg)
 
+![hangar](wp49_hangar.jpg)
+
 ![upgrade](wp49_upgrade.jpg)
+
+![map](wp49_map.jpg)

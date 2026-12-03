@@ -15,6 +15,12 @@
 
 ![ground](wp56_ground.jpg)
 
+![scan](wp56_scan.jpg)
+
 ![flight](wp56_flight.jpg)
 
+![hangar](wp56_hangar.jpg)
+
 ![upgrade](wp56_upgrade.jpg)
+
+![map](wp56_map.jpg)

@@ -13,6 +13,12 @@
 
 ![ground](wp27_ground.jpg)
 
+![scan](wp27_scan.jpg)
+
 ![flight](wp27_flight.jpg)
 
+![hangar](wp27_hangar.jpg)
+
 ![upgrade](wp27_upgrade.jpg)
+
+![map](wp27_map.jpg)

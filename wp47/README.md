@@ -15,6 +15,12 @@
 
 ![ground](wp47_ground.jpg)
 
+![scan](wp47_scan.jpg)
+
 ![flight](wp47_flight.jpg)
 
+![hangar](wp47_hangar.jpg)
+
 ![upgrade](wp47_upgrade.jpg)
+
+![map](wp47_map.jpg)

@@ -15,6 +15,12 @@
 
 ![ground](wp38_ground.jpg)
 
+![scan](wp38_scan.jpg)
+
 ![flight](wp38_flight.jpg)
 
+![hangar](wp38_hangar.jpg)
+
 ![upgrade](wp38_upgrade.jpg)
+
+![map](wp38_map.jpg)

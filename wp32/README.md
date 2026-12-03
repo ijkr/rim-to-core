@@ -13,6 +13,12 @@
 
 ![ground](wp32_ground.jpg)
 
+![scan](wp32_scan.jpg)
+
 ![flight](wp32_flight.jpg)
 
+![hangar](wp32_hangar.jpg)
+
 ![upgrade](wp32_upgrade.jpg)
+
+![map](wp32_map.jpg)

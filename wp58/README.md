@@ -15,6 +15,12 @@
 
 ![ground](wp58_ground.jpg)
 
+![scan](wp58_scan.jpg)
+
 ![flight](wp58_flight.jpg)
 
+![hangar](wp58_hangar.jpg)
+
 ![upgrade](wp58_upgrade.jpg)
+
+![map](wp58_map.jpg)

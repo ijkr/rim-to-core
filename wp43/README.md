@@ -15,6 +15,12 @@
 
 ![ground](wp43_ground.jpg)
 
+![scan](wp43_scan.jpg)
+
 ![flight](wp43_flight.jpg)
 
+![hangar](wp43_hangar.jpg)
+
 ![upgrade](wp43_upgrade.jpg)
+
+![map](wp43_map.jpg)

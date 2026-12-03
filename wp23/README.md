@@ -13,6 +13,10 @@
 
 ![ground](wp23_ground.jpg)
 
+![scan](wp23_scan.jpg)
+
 ![flight](wp23_flight.jpg)
 
 ![upgrade](wp23_upgrade.jpg)
+
+![map](wp23_map.jpg)

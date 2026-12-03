@@ -15,6 +15,12 @@
 
 ![ground](wp25_ground.jpg)
 
+![scan](wp25_scan.jpg)
+
 ![flight](wp25_flight.jpg)
 
+![hangar](wp25_hangar.jpg)
+
 ![upgrade](wp25_upgrade.jpg)
+
+![map](wp25_map.jpg)

@@ -15,6 +15,16 @@
 
 ![ground](wp64_ground.jpg)
 
+![scan](wp64_scan.jpg)
+
 ![flight](wp64_flight.jpg)
 
+![hangar](wp64_hangar.jpg)
+
+![front](wp64_front.jpg)
+
+![overhead](wp64_overhead.jpg)
+
 ![upgrade](wp64_upgrade.jpg)
+
+![map](wp64_map.jpg)

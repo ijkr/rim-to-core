@@ -15,6 +15,12 @@
 
 ![ground](wp48_ground.jpg)
 
+![scan](wp48_scan.jpg)
+
 ![flight](wp48_flight.jpg)
 
+![hangar](wp48_hangar.jpg)
+
 ![upgrade](wp48_upgrade.jpg)
+
+![map](wp48_map.jpg)

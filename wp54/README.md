@@ -15,6 +15,12 @@
 
 ![ground](wp54_ground.jpg)
 
+![scan](wp54_scan.jpg)
+
 ![flight](wp54_flight.jpg)
 
+![hangar](wp54_hangar.jpg)
+
 ![upgrade](wp54_upgrade.jpg)
+
+![map](wp54_map.jpg)

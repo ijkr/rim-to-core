@@ -15,6 +15,16 @@
 
 ![ground](wp62_ground.jpg)
 
+![scan](wp62_scan.jpg)
+
 ![flight](wp62_flight.jpg)
 
+![hangar](wp62_hangar.jpg)
+
+![front](wp62_front.jpg)
+
+![overhead](wp62_overhead.jpg)
+
 ![upgrade](wp62_upgrade.jpg)
+
+![map](wp62_map.jpg)

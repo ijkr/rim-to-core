@@ -15,6 +15,12 @@
 
 ![ground](wp34_ground.jpg)
 
+![scan](wp34_scan.jpg)
+
 ![flight](wp34_flight.jpg)
 
+![hangar](wp34_hangar.jpg)
+
 ![upgrade](wp34_upgrade.jpg)
+
+![map](wp34_map.jpg)

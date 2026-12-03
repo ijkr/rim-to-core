@@ -15,6 +15,12 @@
 
 ![ground](wp35_ground.jpg)
 
+![scan](wp35_scan.jpg)
+
 ![flight](wp35_flight.jpg)
 
+![hangar](wp35_hangar.jpg)
+
 ![upgrade](wp35_upgrade.jpg)
+
+![map](wp35_map.jpg)

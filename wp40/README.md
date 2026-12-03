@@ -15,6 +15,12 @@
 
 ![ground](wp40_ground.jpg)
 
+![scan](wp40_scan.jpg)
+
 ![flight](wp40_flight.jpg)
 
+![hangar](wp40_hangar.jpg)
+
 ![upgrade](wp40_upgrade.jpg)
+
+![map](wp40_map.jpg)

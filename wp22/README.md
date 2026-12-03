@@ -13,6 +13,12 @@
 
 ![ground](wp22_ground.jpg)
 
+![scan](wp22_scan.jpg)
+
 ![flight](wp22_flight.jpg)
 
+![hangar](wp22_hangar.jpg)
+
 ![upgrade](wp22_upgrade.jpg)
+
+![map](wp22_map.jpg)
