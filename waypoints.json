@@ -1872,5 +1872,37 @@
     "notes": "Found as π-Blessing.",
     "main_colour": "Orange",
     "structure": "boxed"
+  },
+  {
+    "wp": 61,
+    "system": "Tateya II",
+    "galaxy": "Euclid",
+    "ly_from_core": 1031111,
+    "jump_ly": 1913,
+    "planet_coords": "+41.70, +74.01",
+    "glyphs": "11886F71A720",
+    "found": {
+      "class": "B",
+      "slots": "38+26"
+    },
+    "s_class": {
+      "name": "γ-Reborn",
+      "damage": 369.0,
+      "shield": 204.7,
+      "hyperdrive": 641.5,
+      "manoeuvrability": 489.6
+    },
+    "colours": "Blue and black with teal-green accents and grey wings, glowing red V-shaped nose emblem, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ο-Burned.",
+    "main_colour": "Blue",
+    "structure": "folding",
+    "supercharged": "4, scattered"
   }
 ]
