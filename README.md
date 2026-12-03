@@ -69,5 +69,6 @@ logged one waypoint at a time.
 | [62](wp62/) | Bentlis | 1,029,296 | 1,815 | C-class, 32+22 slots | Burned-στ |
 | [63](wp63/) | Woodst | 1,027,701 | 1,595 | C-class, 33+23 slots | Flame-μπ |
 | [64](wp64/) | Rypolzh-Armii | 1,025,685 | 2,016 | B-class, 37+26 slots | Burned-κ |
+| [65](wp65/) | Neytvalli | 1,023,939 | 1,746 | C-class, 33+23 slots | α-Blessed |
 
 Data lives in [`waypoints.json`](waypoints.json).

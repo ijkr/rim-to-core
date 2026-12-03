@@ -5,8 +5,16 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-03T16:48:38+11:00</updated>
+  <updated>2026-12-03T21:41:03+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 65: Neytvalli</title>
+    <link href="https://rimtocore.pelicanism.com/wp65/"/>
+    <id>https://rimtocore.pelicanism.com/wp65/</id>
+    <updated>2026-12-03T21:41:03+00:00</updated>
+    <summary>The α-Blessed at Neytvalli, 1,023,939 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp65/wp65_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: α-Blessed at Neytvalli&quot;&gt;&lt;/p&gt;&lt;p&gt;1,023,939 LY from the core, 1,746 LY closer. Found C-class, 33+23 slots, upgraded to S-class as the α-Blessed.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 64: Rypolzh-Armii</title>
     <link href="https://rimtocore.pelicanism.com/wp64/"/>
@@ -238,13 +246,5 @@
     <updated>2026-11-14T20:09:43+11:00</updated>
     <summary>The Reborn-D-5 at Limdali I, 1,082,658 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp36/wp36_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Reborn-D-5 at Limdali I&quot;&gt;&lt;/p&gt;&lt;p&gt;1,082,658 LY from the core, 3,903 LY closer. Found C-class, 33+23 slots, upgraded to S-class as the Reborn-D-5.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 35: Mobokuch VI</title>
-    <link href="https://rimtocore.pelicanism.com/wp35/"/>
-    <id>https://rimtocore.pelicanism.com/wp35/</id>
-    <updated>2026-11-14T20:09:43+11:00</updated>
-    <summary>The β-Blessed at Mobokuch VI, 1,086,561 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp35/wp35_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: β-Blessed at Mobokuch VI&quot;&gt;&lt;/p&gt;&lt;p&gt;1,086,561 LY from the core, 2,067 LY closer. Found B-class, 38+27 slots, upgraded to S-class as the β-Blessed.&lt;/p&gt;</content>
   </entry>
 </feed>

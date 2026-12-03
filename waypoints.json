@@ -2105,5 +2105,45 @@
     "main_colour": "Black",
     "structure": "horizontal",
     "supercharged": "4, scattered"
+  },
+  {
+    "wp": 65,
+    "system": "Neytvalli",
+    "galaxy": "Euclid",
+    "ly_from_core": 1023939,
+    "planet_coords": "+50.84, +157.23",
+    "glyphs": "60746D70D713",
+    "found": {
+      "class": "C",
+      "slots": "33+23"
+    },
+    "s_class": {
+      "name": "α-Blessed",
+      "damage": 401.0,
+      "shield": 200.0,
+      "hyperdrive": 639.8,
+      "manoeuvrability": 478.1
+    },
+    "colours": "Red and black with grey wings and silver trim, glowing red-orange nose ring and red slash, twin round engine pods, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "flight2",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "labels": {
+      "flight2": "From above"
+    },
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Burned-T-9/8.",
+    "main_colour": "Red",
+    "structure": "folding",
+    "supercharged": "4 (3 in a row plus 1 apart)"
   }
 ]
