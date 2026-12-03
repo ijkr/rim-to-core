@@ -180,6 +180,9 @@ def alt_text(w, shot):
                 + (f"{w['found']['class']}-class " if w["found"].get("class") else "")
                 + f"Sentinel Interceptor on a planet in the {w['system']} system.",
         "top": f"{ship}, seen from above.",
+        "flight2": f"{ship}, in flight"
+                   + (f", {w['labels']['flight2'][0].lower()}{w['labels']['flight2'][1:]}"
+                      if w.get("labels", {}).get("flight2") else "") + ".",
         "hangar": f"{ship}, parked in a freighter hangar.",
     }.get(shot, f"{ship}.")
 
@@ -195,15 +198,21 @@ def original(n, shot):
     return None
 
 
+def media_order(n):
+    """The shots for this waypoint's post: originals/posts/wpNN.media if set."""
+    f = POSTS / f"wp{n}.media"
+    return tuple(f.read_text().split()) if f.exists() else MEDIA_ORDER
+
+
 def images(w, tmp):
-    """Ground, flight, scan, upgrade (Mastodon allows four).
+    """Ground, flight, scan, upgrade by default (Mastodon allows four).
 
     Published shots use the site's copies; the scan is not on the site, so it
     is resized and stripped of metadata the same way the build does it.
     """
     n = w["wp"]
     out = []
-    for shot in MEDIA_ORDER:
+    for shot in media_order(n):
         site_copy = ROOT / f"wp{n}" / f"wp{n}_{shot}.jpg"
         if site_copy.exists():
             out.append((shot, site_copy))
@@ -236,6 +245,12 @@ def cmd_draft(a):
         p.write_text(default_draft(w))
     text = p.read_text()
     print(text)
+    if a.media:
+        shots = a.media.replace(",", " ").split()
+        if len(shots) > MAX_IMAGES:
+            sys.exit(f"At most {MAX_IMAGES} images.")
+        (POSTS / f"wp{a.wp}.media").write_text(" ".join(shots) + "\n")
+        print("Images:", ", ".join(shots))
     if a.instagram:
         ig = POSTS / f"wp{a.wp}.caption.txt"
         ig.write_text(re.sub(r"\n?https?://\S+\n", "", text))
@@ -363,6 +378,7 @@ def main():
     sub.add_parser("check").set_defaults(fn=cmd_check)
     d = sub.add_parser("draft"); d.add_argument("wp", type=int)
     d.add_argument("--fresh", action="store_true", help="overwrite an existing draft")
+    d.add_argument("--media", help="shots to attach, e.g. ground,flight2,scan,upgrade")
     d.add_argument("--instagram", action="store_true",
                    help="also write the caption without the link, for Instagram")
     d.set_defaults(fn=cmd_draft)
