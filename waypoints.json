@@ -1549,5 +1549,208 @@
     "caption": null,
     "posted": false,
     "notes": "Found as Salvaged-D-N38/32B."
+  },
+  {
+    "wp": 54,
+    "system": "Agenessen",
+    "galaxy": "Euclid",
+    "ly_from_core": 1045012,
+    "jump_ly": 1916,
+    "planet_coords": "-9.08, +108.69",
+    "glyphs": "203F71733738",
+    "found": {
+      "class": "B",
+      "slots": "38+27"
+    },
+    "s_class": {
+      "name": "Blessing-A60-19U/F",
+      "damage": 382.3,
+      "shield": 193.6,
+      "hyperdrive": 632.1,
+      "manoeuvrability": 452.6
+    },
+    "colours": "Teal-green and black with white wings, glowing red nose slash, red thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Remnant-Y52/T."
+  },
+  {
+    "wp": 55,
+    "system": "Vigars",
+    "galaxy": "Euclid",
+    "ly_from_core": 1042983,
+    "jump_ly": 2029,
+    "planet_coords": "-51.94, +39.69",
+    "glyphs": "10947172F735",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "Remnant-ν",
+      "damage": 409.4,
+      "shield": 202.1,
+      "hyperdrive": 658.7,
+      "manoeuvrability": 475.9
+    },
+    "colours": "Orange-red and black with grey cannons, red Y emblem, glowing red nose slash, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Aeron-N/5."
+  },
+  {
+    "wp": 56,
+    "system": "Lilqvis-Kuwaj II",
+    "galaxy": "Euclid",
+    "ly_from_core": 1040955,
+    "jump_ly": 2028,
+    "planet_coords": "+15.66, +5.86",
+    "glyphs": "60547072C731",
+    "found": {
+      "class": "B",
+      "slots": "36+25"
+    },
+    "s_class": {
+      "name": "Hunter-ξι",
+      "damage": 337.2,
+      "shield": 189.6,
+      "hyperdrive": 647.6,
+      "manoeuvrability": 442.1
+    },
+    "colours": "Black with white and red trim, glowing red nose slash, red-tipped antennae, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Reborn-χο."
+  },
+  {
+    "wp": 57,
+    "system": "Tosuka-Hiem VII",
+    "galaxy": "Euclid",
+    "ly_from_core": 1039037,
+    "jump_ly": 1918,
+    "planet_coords": "-30.87, +24.95",
+    "glyphs": "409C7072872E",
+    "found": {
+      "class": "C",
+      "slots": "33+22"
+    },
+    "s_class": {
+      "name": "Purged-ζ",
+      "damage": 357.6,
+      "shield": 205.3,
+      "hyperdrive": 643.7,
+      "manoeuvrability": 488.5
+    },
+    "colours": "Cream white and black with yellow-green panels, glowing red nose slash, red-tipped antennae, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Flame-κυ."
+  },
+  {
+    "wp": 58,
+    "system": "Aqenxianq",
+    "galaxy": "Euclid",
+    "ly_from_core": 1037018,
+    "jump_ly": 2019,
+    "planet_coords": "-58.60, -21.49",
+    "glyphs": "21E66F72572A",
+    "found": {
+      "class": "B",
+      "slots": "38+26"
+    },
+    "s_class": {
+      "name": "Flame-G57/J68/2",
+      "damage": 405.5,
+      "shield": 204.8,
+      "hyperdrive": 642.4,
+      "manoeuvrability": 480.8
+    },
+    "colours": "Orange and black with grey trim, glowing red nose slash with chevron, red-tipped antennae, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Crimson-χι."
+  },
+  {
+    "wp": 59,
+    "system": "Safiellec I",
+    "galaxy": "Euclid",
+    "ly_from_core": 1035022,
+    "jump_ly": 1996,
+    "planet_coords": "-36.77, -64.12",
+    "glyphs": "10B76F721727",
+    "found": {
+      "class": "C",
+      "slots": "34+23"
+    },
+    "s_class": {
+      "name": "Burned-ωζ",
+      "damage": 350.4,
+      "shield": 196.5,
+      "hyperdrive": 656.9,
+      "manoeuvrability": 467.6
+    },
+    "colours": "Blue and yellow with black wings, glowing red nose slash, red trim line, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Reforged-λρ."
+  },
+  {
+    "wp": 60,
+    "system": "Ozlovk-Koda",
+    "galaxy": "Euclid",
+    "ly_from_core": 1033024,
+    "jump_ly": 1998,
+    "planet_coords": null,
+    "glyphs": "50EE6F71E723",
+    "found": {
+      "class": null,
+      "slots": null
+    },
+    "s_class": {
+      "name": "Reborn-A-H99",
+      "damage": 339.6,
+      "shield": 195.3,
+      "hyperdrive": 660.2,
+      "manoeuvrability": 430.5
+    },
+    "colours": "Orange and black with grey-silver wings, glowing red nose slash, magenta thrusters",
+    "images": [
+      "ground",
+      "flight",
+      "upgrade"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "No scan at this stop, so the found class, name and coordinates weren't recorded."
   }
 ]

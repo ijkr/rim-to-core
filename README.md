@@ -58,5 +58,12 @@ logged one waypoint at a time.
 | [51](wp51/) | Oukous | 1,050,919 | 1,978 | B-class, 39+27 slots | Blessed-δξ |
 | [52](wp52/) | Agby | 1,048,936 | 1,983 | C-class, 32+22 slots | λ-Remnant |
 | [53](wp53/) | Zivanta-Nadal III | 1,046,928 | 2,008 | C-class, 38+27 slots | υ-Purged |
+| [54](wp54/) | Agenessen | 1,045,012 | 1,916 | B-class, 38+27 slots | Blessing-A60-19U/F |
+| [55](wp55/) | Vigars | 1,042,983 | 2,029 | A-class, 40+28 slots | Remnant-ν |
+| [56](wp56/) | Lilqvis-Kuwaj II | 1,040,955 | 2,028 | B-class, 36+25 slots | Hunter-ξι |
+| [57](wp57/) | Tosuka-Hiem VII | 1,039,037 | 1,918 | C-class, 33+22 slots | Purged-ζ |
+| [58](wp58/) | Aqenxianq | 1,037,018 | 2,019 | B-class, 38+26 slots | Flame-G57/J68/2 |
+| [59](wp59/) | Safiellec I | 1,035,022 | 1,996 | C-class, 34+23 slots | Burned-ωζ |
+| [60](wp60/) | Ozlovk-Koda | 1,033,024 | 1,998 | – | Reborn-A-H99 |
 
 Data lives in [`waypoints.json`](waypoints.json).
