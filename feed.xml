@@ -5,13 +5,21 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-03T23:11:32+00:00</updated>
+  <updated>2026-12-04T01:19:56+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 67: Lashecha IX</title>
+    <link href="https://rimtocore.pelicanism.com/wp67/"/>
+    <id>https://rimtocore.pelicanism.com/wp67/</id>
+    <updated>2026-12-04T01:19:56+00:00</updated>
+    <summary>The Blessed-32G-21G/J at Lashecha IX, 1,020,206 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp67/wp67_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Blessed-32G-21G/J at Lashecha IX&quot;&gt;&lt;/p&gt;&lt;p&gt;1,020,206 LY from the core, 1,926 LY closer. Found C-class, 32+22 slots, upgraded to S-class as the Blessed-32G-21G/J.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 66: Oskremi-Usi</title>
     <link href="https://rimtocore.pelicanism.com/wp66/"/>
     <id>https://rimtocore.pelicanism.com/wp66/</id>
-    <updated>2026-12-03T23:11:32+00:00</updated>
+    <updated>2026-12-04T10:11:40+11:00</updated>
     <summary>The Flame-τε at Oskremi-Usi, 1,022,132 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp66/wp66_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Flame-τε at Oskremi-Usi&quot;&gt;&lt;/p&gt;&lt;p&gt;1,022,132 LY from the core, 1,807 LY closer. Found A-class, 40+28 slots, upgraded to S-class as the Flame-τε.&lt;/p&gt;</content>
   </entry>
@@ -238,13 +246,5 @@
     <updated>2026-11-15T15:18:57+11:00</updated>
     <summary>The Crimson-η at Igueli-Sebad XVI, 1,076,540 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp38/wp38_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Crimson-η at Igueli-Sebad XVI&quot;&gt;&lt;/p&gt;&lt;p&gt;1,076,540 LY from the core, 1,989 LY closer. Found B-class, 38+27 slots, upgraded to S-class as the Crimson-η.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 37: Urnhaloc</title>
-    <link href="https://rimtocore.pelicanism.com/wp37/"/>
-    <id>https://rimtocore.pelicanism.com/wp37/</id>
-    <updated>2026-11-15T15:18:57+11:00</updated>
-    <summary>The σ-Reborn at Urnhaloc, 1,078,529 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp37/wp37_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: σ-Reborn at Urnhaloc&quot;&gt;&lt;/p&gt;&lt;p&gt;1,078,529 LY from the core, 4,129 LY closer. Found C-class, 33+23 slots, upgraded to S-class as the σ-Reborn.&lt;/p&gt;</content>
   </entry>
 </feed>

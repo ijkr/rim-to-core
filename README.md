@@ -71,5 +71,6 @@ logged one waypoint at a time.
 | [64](wp64/) | Rypolzh-Armii | 1,025,685 | 2,016 | B-class, 37+26 slots | Burned-κ |
 | [65](wp65/) | Neytvalli | 1,023,939 | 1,746 | C-class, 33+23 slots | α-Blessed |
 | [66](wp66/) | Oskremi-Usi | 1,022,132 | 1,807 | A-class, 40+28 slots | Flame-τε |
+| [67](wp67/) | Lashecha IX | 1,020,206 | 1,926 | C-class, 32+22 slots | Blessed-32G-21G/J |
 
 Data lives in [`waypoints.json`](waypoints.json).

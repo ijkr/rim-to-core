@@ -2181,5 +2181,41 @@
     "main_colour": "Blue",
     "structure": "horizontal",
     "supercharged": "4, scattered"
+  },
+  {
+    "wp": 67,
+    "system": "Lashecha IX",
+    "galaxy": "Euclid",
+    "ly_from_core": 1020206,
+    "planet_coords": "+52.85, +149.67",
+    "glyphs": "414E6C70770D",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Blessed-32G-21G/J",
+      "damage": 388.7,
+      "shield": 194.5,
+      "hyperdrive": 638.5,
+      "manoeuvrability": 479.6
+    },
+    "colours": "Black with yellow-lime wings and trim, glowing red-orange nose, red-tipped antennae, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ζ-Remnant.",
+    "main_colour": "Black",
+    "structure": "x-type",
+    "supercharged": "4, scattered"
   }
 ]
