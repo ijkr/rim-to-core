@@ -5,13 +5,21 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-04T01:19:56+00:00</updated>
+  <updated>2026-12-04T06:10:01+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 68: Rokeha-Noj</title>
+    <link href="https://rimtocore.pelicanism.com/wp68/"/>
+    <id>https://rimtocore.pelicanism.com/wp68/</id>
+    <updated>2026-12-04T06:10:01+00:00</updated>
+    <summary>The κ-Flame at Rokeha-Noj, 1,018,182 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp68/wp68_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: κ-Flame at Rokeha-Noj&quot;&gt;&lt;/p&gt;&lt;p&gt;1,018,182 LY from the core, 2,024 LY closer. Found B-class, 36+25 slots, upgraded to S-class as the κ-Flame.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 67: Lashecha IX</title>
     <link href="https://rimtocore.pelicanism.com/wp67/"/>
     <id>https://rimtocore.pelicanism.com/wp67/</id>
-    <updated>2026-12-04T01:19:56+00:00</updated>
+    <updated>2026-12-04T12:20:01+11:00</updated>
     <summary>The Blessed-32G-21G/J at Lashecha IX, 1,020,206 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp67/wp67_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Blessed-32G-21G/J at Lashecha IX&quot;&gt;&lt;/p&gt;&lt;p&gt;1,020,206 LY from the core, 1,926 LY closer. Found C-class, 32+22 slots, upgraded to S-class as the Blessed-32G-21G/J.&lt;/p&gt;</content>
   </entry>
@@ -238,13 +246,5 @@
     <updated>2026-11-15T15:18:57+11:00</updated>
     <summary>The Hunter-ρδ at Ofunami, 1,074,599 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp39/wp39_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Hunter-ρδ at Ofunami&quot;&gt;&lt;/p&gt;&lt;p&gt;1,074,599 LY from the core, 1,941 LY closer. Found B-class, 35+24 slots, upgraded to S-class as the Hunter-ρδ.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 38: Igueli-Sebad XVI</title>
-    <link href="https://rimtocore.pelicanism.com/wp38/"/>
-    <id>https://rimtocore.pelicanism.com/wp38/</id>
-    <updated>2026-11-15T15:18:57+11:00</updated>
-    <summary>The Crimson-η at Igueli-Sebad XVI, 1,076,540 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp38/wp38_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Crimson-η at Igueli-Sebad XVI&quot;&gt;&lt;/p&gt;&lt;p&gt;1,076,540 LY from the core, 1,989 LY closer. Found B-class, 38+27 slots, upgraded to S-class as the Crimson-η.&lt;/p&gt;</content>
   </entry>
 </feed>
