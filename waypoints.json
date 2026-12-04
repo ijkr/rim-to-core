@@ -2253,5 +2253,149 @@
     "main_colour": "Black",
     "structure": "folding",
     "supercharged": "4, scattered"
+  },
+  {
+    "wp": 69,
+    "system": "Amotan XV",
+    "galaxy": "Euclid",
+    "ly_from_core": 1016134,
+    "planet_coords": "+64.90, -50.70",
+    "glyphs": "20DE6B700706",
+    "found": {
+      "class": "C",
+      "slots": "33+22"
+    },
+    "s_class": {
+      "name": "Crimson-νψ",
+      "damage": 391.1,
+      "shield": 205.8,
+      "hyperdrive": 637.7,
+      "manoeuvrability": 477.5
+    },
+    "colours": "White-silver and grey with red trim lines, a long swept top wing, black core with a glowing red V-shaped nose, four wheeled landing pods, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ζ-Shard.",
+    "main_colour": "White",
+    "structure": "horizontal",
+    "supercharged": "4, scattered"
+  },
+  {
+    "wp": 70,
+    "system": "Onjill-Avvei",
+    "galaxy": "Euclid",
+    "ly_from_core": 1014119,
+    "planet_coords": "-18.80, +113.02",
+    "glyphs": "41046B6FC702",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Burned-γ",
+      "damage": 361.8,
+      "shield": 198.7,
+      "hyperdrive": 651.9,
+      "manoeuvrability": 468.7
+    },
+    "colours": "Black hull with red wings and trim, red top panel, glowing red three-armed nose emblem, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ζ-Reforged.",
+    "main_colour": "Black",
+    "structure": "boxed",
+    "supercharged": "4, scattered"
+  },
+  {
+    "wp": 71,
+    "system": "Linghon-Echiy XIV",
+    "galaxy": "Euclid",
+    "ly_from_core": 1012143,
+    "planet_coords": "-81.50, +125.82",
+    "glyphs": "21406A6F86FF",
+    "found": {
+      "class": "A",
+      "slots": "39+28"
+    },
+    "s_class": {
+      "name": "Atlas-Fire-σθ",
+      "damage": 383.4,
+      "shield": 204.8,
+      "hyperdrive": 641.4,
+      "manoeuvrability": 464.9
+    },
+    "colours": "Orange hull with dark grey and black panels and grey wing plates, glowing red slash nose, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as φ-Reborn.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "4, scattered"
+  },
+  {
+    "wp": 72,
+    "system": "Haetsk-Dawat II",
+    "galaxy": "Euclid",
+    "ly_from_core": 1010428,
+    "planet_coords": "-35.41, -28.09",
+    "glyphs": "60076A6F56FC",
+    "found": {
+      "class": "A",
+      "slots": "39+28"
+    },
+    "s_class": {
+      "name": "Hope-εδ",
+      "damage": 375.8,
+      "shield": 202.7,
+      "hyperdrive": 657.4,
+      "manoeuvrability": 472.1
+    },
+    "colours": "Red and black with white-silver wings and grey trim, glowing red slash nose with ring emblem, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as μ-Flameborn.",
+    "main_colour": "Red",
+    "structure": "horizontal",
+    "supercharged": "4 (2 together, 2 apart)"
   }
 ]

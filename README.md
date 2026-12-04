@@ -73,5 +73,9 @@ logged one waypoint at a time.
 | [66](wp66/) | Oskremi-Usi | 1,022,132 | 1,807 | A-class, 40+28 slots | Flame-τε |
 | [67](wp67/) | Lashecha IX | 1,020,206 | 1,926 | C-class, 32+22 slots | Blessed-32G-21G/J |
 | [68](wp68/) | Rokeha-Noj | 1,018,182 | 2,024 | B-class, 36+25 slots | κ-Flame |
+| [69](wp69/) | Amotan XV | 1,016,134 | 2,048 | C-class, 33+22 slots | Crimson-νψ |
+| [70](wp70/) | Onjill-Avvei | 1,014,119 | 2,015 | C-class, 32+22 slots | Burned-γ |
+| [71](wp71/) | Linghon-Echiy XIV | 1,012,143 | 1,976 | A-class, 39+28 slots | Atlas-Fire-σθ |
+| [72](wp72/) | Haetsk-Dawat II | 1,010,428 | 1,715 | A-class, 39+28 slots | Hope-εδ |
 
 Data lives in [`waypoints.json`](waypoints.json).
