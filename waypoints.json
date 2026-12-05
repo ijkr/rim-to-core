@@ -1493,7 +1493,7 @@
       "upgrade": "S-class, with the 2×2 supercharged block"
     },
     "highlight": "4 supercharged slots",
-    "supercharged": "4, in a 2×2 block",
+    "supercharged": "2×2 block",
     "caption": null,
     "posted": false,
     "notes": "Found as Fragment-φ.",
@@ -1996,7 +1996,7 @@
     "notes": "Found as ο-Burned.",
     "main_colour": "Blue",
     "structure": "folding",
-    "supercharged": "4, scattered"
+    "supercharged": "Scattered"
   },
   {
     "wp": 62,
@@ -2032,7 +2032,7 @@
     "notes": "Found as Aeron-10J-55K.",
     "main_colour": "Orange",
     "structure": "upright",
-    "supercharged": "4, scattered"
+    "supercharged": "Scattered"
   },
   {
     "wp": 63,
@@ -2068,7 +2068,7 @@
     "notes": "Found as Shard-κ.",
     "main_colour": "Orange",
     "structure": "horizontal",
-    "supercharged": "4, scattered"
+    "supercharged": "Scattered"
   },
   {
     "wp": 64,
@@ -2104,7 +2104,7 @@
     "notes": "Found as Atlas-Fire-φ.",
     "main_colour": "Black",
     "structure": "horizontal",
-    "supercharged": "4, scattered"
+    "supercharged": "Scattered"
   },
   {
     "wp": 65,
@@ -2144,7 +2144,7 @@
     "notes": "Found as Burned-T-9/8.",
     "main_colour": "Red",
     "structure": "folding",
-    "supercharged": "4 (3 in a row plus 1 apart)"
+    "supercharged": "3 in a row plus 1 apart"
   },
   {
     "wp": 66,
@@ -2180,7 +2180,7 @@
     "notes": "Found as Shard-κ.",
     "main_colour": "Blue",
     "structure": "horizontal",
-    "supercharged": "4, scattered"
+    "supercharged": "Scattered"
   },
   {
     "wp": 67,
@@ -2216,7 +2216,7 @@
     "notes": "Found as ζ-Remnant.",
     "main_colour": "Black",
     "structure": "x-type",
-    "supercharged": "4, scattered"
+    "supercharged": "Scattered"
   },
   {
     "wp": 68,
@@ -2252,7 +2252,7 @@
     "notes": "Found as Glass Soul-δμ.",
     "main_colour": "Black",
     "structure": "folding",
-    "supercharged": "4, scattered"
+    "supercharged": "Scattered"
   },
   {
     "wp": 69,
@@ -2288,7 +2288,7 @@
     "notes": "Found as ζ-Shard.",
     "main_colour": "White",
     "structure": "horizontal",
-    "supercharged": "4, scattered"
+    "supercharged": "Scattered"
   },
   {
     "wp": 70,
@@ -2324,7 +2324,7 @@
     "notes": "Found as ζ-Reforged.",
     "main_colour": "Black",
     "structure": "boxed",
-    "supercharged": "4, scattered"
+    "supercharged": "Scattered"
   },
   {
     "wp": 71,
@@ -2360,7 +2360,7 @@
     "notes": "Found as φ-Reborn.",
     "main_colour": "Orange",
     "structure": "x-type",
-    "supercharged": "4, scattered"
+    "supercharged": "Scattered"
   },
   {
     "wp": 72,
@@ -2396,7 +2396,7 @@
     "notes": "Found as μ-Flameborn.",
     "main_colour": "Red",
     "structure": "horizontal",
-    "supercharged": "4 (2 together, 2 apart)"
+    "supercharged": "2 together, 2 apart"
   },
   {
     "wp": 73,
@@ -2432,7 +2432,7 @@
     "notes": "Found as Remnant-α.",
     "main_colour": "Black",
     "structure": "x-type",
-    "supercharged": "4 (2 together, 2 apart)"
+    "supercharged": "2 together, 2 apart"
   },
   {
     "wp": 74,
@@ -2468,6 +2468,42 @@
     "notes": "Found as Fragment-λ.",
     "main_colour": "Orange",
     "structure": "horizontal",
-    "supercharged": "4, scattered"
+    "supercharged": "Scattered"
+  },
+  {
+    "wp": 75,
+    "system": "Gotninegpro",
+    "galaxy": "Euclid",
+    "ly_from_core": 1005470,
+    "planet_coords": "-37.52, -102.79",
+    "glyphs": "1063696EC6F3",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "υ-Atlas-Fire",
+      "damage": 361.2,
+      "shield": 202.4,
+      "hyperdrive": 656.7,
+      "manoeuvrability": 461.9
+    },
+    "colours": "Black hull with yellow panels and trim, grey-silver wings and engine pods, glowing red slash nose, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ρ-Flame.",
+    "main_colour": "Black",
+    "structure": "folding",
+    "supercharged": "Scattered"
   }
 ]

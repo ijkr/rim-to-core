@@ -5,13 +5,21 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-05T07:47:23+00:00</updated>
+  <updated>2026-12-05T08:00:18+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 75: Gotninegpro</title>
+    <link href="https://rimtocore.pelicanism.com/wp75/"/>
+    <id>https://rimtocore.pelicanism.com/wp75/</id>
+    <updated>2026-12-05T08:00:18+00:00</updated>
+    <summary>The υ-Atlas-Fire at Gotninegpro, 1,005,470 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp75/wp75_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: υ-Atlas-Fire at Gotninegpro&quot;&gt;&lt;/p&gt;&lt;p&gt;1,005,470 LY from the core, 1,543 LY closer. Found A-class, 40+28 slots, upgraded to S-class as the υ-Atlas-Fire.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 74: Kudaling</title>
     <link href="https://rimtocore.pelicanism.com/wp74/"/>
     <id>https://rimtocore.pelicanism.com/wp74/</id>
-    <updated>2026-12-05T07:47:23+00:00</updated>
+    <updated>2026-12-05T18:47:28+11:00</updated>
     <summary>The Salvaged-επ at Kudaling, 1,007,013 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp74/wp74_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Salvaged-επ at Kudaling&quot;&gt;&lt;/p&gt;&lt;p&gt;1,007,013 LY from the core, 1,647 LY closer. Found C-class, 36+25 slots, upgraded to S-class as the Salvaged-επ.&lt;/p&gt;</content>
   </entry>
@@ -238,13 +246,5 @@
     <updated>2026-11-18T09:41:12+11:00</updated>
     <summary>The Burned-M67-C/GG3 at Hetian-Sos, 1,060,748 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp46/wp46_extra2.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;Hovering: Burned-M67-C/GG3 at Hetian-Sos&quot;&gt;&lt;/p&gt;&lt;p&gt;1,060,748 LY from the core, 1,815 LY closer. Found C-class, 33+22 slots, upgraded to S-class as the Burned-M67-C/GG3.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 45: Aitungri</title>
-    <link href="https://rimtocore.pelicanism.com/wp45/"/>
-    <id>https://rimtocore.pelicanism.com/wp45/</id>
-    <updated>2026-11-17T18:55:15+11:00</updated>
-    <summary>The Glass Soul-εδ at Aitungri, 1,062,563 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp45/wp45_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Glass Soul-εδ at Aitungri&quot;&gt;&lt;/p&gt;&lt;p&gt;1,062,563 LY from the core, 2,043 LY closer. Found B-class, 37+26 slots, upgraded to S-class as the Glass Soul-εδ.&lt;/p&gt;</content>
   </entry>
 </feed>
