@@ -78,5 +78,6 @@ logged one waypoint at a time.
 | [71](wp71/) | Linghon-Echiy XIV | 1,012,143 | 1,976 | A-class, 39+28 slots | Atlas-Fire-σθ |
 | [72](wp72/) | Haetsk-Dawat II | 1,010,428 | 1,715 | A-class, 39+28 slots | Hope-εδ |
 | [73](wp73/) | Lushama-Skjal | 1,008,660 | 1,768 | C-class, 32+22 slots | ο-Aeron |
+| [74](wp74/) | Kudaling | 1,007,013 | 1,647 | C-class, 36+25 slots | Salvaged-επ |
 
 Data lives in [`waypoints.json`](waypoints.json).

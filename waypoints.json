@@ -2433,5 +2433,41 @@
     "main_colour": "Black",
     "structure": "x-type",
     "supercharged": "4 (2 together, 2 apart)"
+  },
+  {
+    "wp": 74,
+    "system": "Kudaling",
+    "galaxy": "Euclid",
+    "ly_from_core": 1007013,
+    "planet_coords": "+22.66, +149.37",
+    "glyphs": "116A6A6EF6F6",
+    "found": {
+      "class": "C",
+      "slots": "36+25"
+    },
+    "s_class": {
+      "name": "Salvaged-επ",
+      "damage": 363.3,
+      "shield": 203.7,
+      "hyperdrive": 640.4,
+      "manoeuvrability": 451.9
+    },
+    "colours": "Orange with white-silver wings, black and dark grey panels, glowing red nose lights, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Fragment-λ.",
+    "main_colour": "Orange",
+    "structure": "horizontal",
+    "supercharged": "4, scattered"
   }
 ]

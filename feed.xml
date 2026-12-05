@@ -5,13 +5,21 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-05T07:14:34+00:00</updated>
+  <updated>2026-12-05T07:47:23+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 74: Kudaling</title>
+    <link href="https://rimtocore.pelicanism.com/wp74/"/>
+    <id>https://rimtocore.pelicanism.com/wp74/</id>
+    <updated>2026-12-05T07:47:23+00:00</updated>
+    <summary>The Salvaged-επ at Kudaling, 1,007,013 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp74/wp74_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Salvaged-επ at Kudaling&quot;&gt;&lt;/p&gt;&lt;p&gt;1,007,013 LY from the core, 1,647 LY closer. Found C-class, 36+25 slots, upgraded to S-class as the Salvaged-επ.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 73: Lushama-Skjal</title>
     <link href="https://rimtocore.pelicanism.com/wp73/"/>
     <id>https://rimtocore.pelicanism.com/wp73/</id>
-    <updated>2026-12-05T07:14:34+00:00</updated>
+    <updated>2026-12-05T18:14:39+11:00</updated>
     <summary>The ο-Aeron at Lushama-Skjal, 1,008,660 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp73/wp73_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ο-Aeron at Lushama-Skjal&quot;&gt;&lt;/p&gt;&lt;p&gt;1,008,660 LY from the core, 1,768 LY closer. Found C-class, 32+22 slots, upgraded to S-class as the ο-Aeron.&lt;/p&gt;</content>
   </entry>
@@ -238,13 +246,5 @@
     <updated>2026-11-17T18:55:15+11:00</updated>
     <summary>The Glass Soul-εδ at Aitungri, 1,062,563 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp45/wp45_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Glass Soul-εδ at Aitungri&quot;&gt;&lt;/p&gt;&lt;p&gt;1,062,563 LY from the core, 2,043 LY closer. Found B-class, 37+26 slots, upgraded to S-class as the Glass Soul-εδ.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 44: Avirken-Aech</title>
-    <link href="https://rimtocore.pelicanism.com/wp44/"/>
-    <id>https://rimtocore.pelicanism.com/wp44/</id>
-    <updated>2026-11-17T18:55:15+11:00</updated>
-    <summary>The Atlas-Fire-ψκ at Avirken-Aech, 1,064,606 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp44/wp44_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Atlas-Fire-ψκ at Avirken-Aech&quot;&gt;&lt;/p&gt;&lt;p&gt;1,064,606 LY from the core, 2,064 LY closer. Found C-class, 35+24 slots, upgraded to S-class as the Atlas-Fire-ψκ.&lt;/p&gt;</content>
   </entry>
 </feed>
