@@ -77,5 +77,6 @@ logged one waypoint at a time.
 | [70](wp70/) | Onjill-Avvei | 1,014,119 | 2,015 | C-class, 32+22 slots | Burned-γ |
 | [71](wp71/) | Linghon-Echiy XIV | 1,012,143 | 1,976 | A-class, 39+28 slots | Atlas-Fire-σθ |
 | [72](wp72/) | Haetsk-Dawat II | 1,010,428 | 1,715 | A-class, 39+28 slots | Hope-εδ |
+| [73](wp73/) | Lushama-Skjal | 1,008,660 | 1,768 | C-class, 32+22 slots | ο-Aeron |
 
 Data lives in [`waypoints.json`](waypoints.json).

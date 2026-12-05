@@ -2397,5 +2397,41 @@
     "main_colour": "Red",
     "structure": "horizontal",
     "supercharged": "4 (2 together, 2 apart)"
+  },
+  {
+    "wp": 73,
+    "system": "Lushama-Skjal",
+    "galaxy": "Euclid",
+    "ly_from_core": 1008660,
+    "planet_coords": "-52.15, +9.33",
+    "glyphs": "31846A6F26F9",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "ο-Aeron",
+      "damage": 370.8,
+      "shield": 196.9,
+      "hyperdrive": 634.3,
+      "manoeuvrability": 471.0
+    },
+    "colours": "Black and dark grey hull with a blue cargo block on top, red trim lines, glowing red slash nose with red lights, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Remnant-α.",
+    "main_colour": "Black",
+    "structure": "x-type",
+    "supercharged": "4 (2 together, 2 apart)"
   }
 ]

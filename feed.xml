@@ -5,13 +5,21 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-04T20:10:09+00:00</updated>
+  <updated>2026-12-05T07:14:34+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 73: Lushama-Skjal</title>
+    <link href="https://rimtocore.pelicanism.com/wp73/"/>
+    <id>https://rimtocore.pelicanism.com/wp73/</id>
+    <updated>2026-12-05T07:14:34+00:00</updated>
+    <summary>The ο-Aeron at Lushama-Skjal, 1,008,660 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp73/wp73_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ο-Aeron at Lushama-Skjal&quot;&gt;&lt;/p&gt;&lt;p&gt;1,008,660 LY from the core, 1,768 LY closer. Found C-class, 32+22 slots, upgraded to S-class as the ο-Aeron.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 72: Haetsk-Dawat II</title>
     <link href="https://rimtocore.pelicanism.com/wp72/"/>
     <id>https://rimtocore.pelicanism.com/wp72/</id>
-    <updated>2026-12-04T20:10:09+00:00</updated>
+    <updated>2026-12-05T07:10:21+11:00</updated>
     <summary>The Hope-εδ at Haetsk-Dawat II, 1,010,428 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp72/wp72_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Hope-εδ at Haetsk-Dawat II&quot;&gt;&lt;/p&gt;&lt;p&gt;1,010,428 LY from the core, 1,715 LY closer. Found A-class, 39+28 slots, upgraded to S-class as the Hope-εδ.&lt;/p&gt;</content>
   </entry>
@@ -19,7 +27,7 @@
     <title>Waypoint 71: Linghon-Echiy XIV</title>
     <link href="https://rimtocore.pelicanism.com/wp71/"/>
     <id>https://rimtocore.pelicanism.com/wp71/</id>
-    <updated>2026-12-04T20:10:09+00:00</updated>
+    <updated>2026-12-05T07:10:21+11:00</updated>
     <summary>The Atlas-Fire-σθ at Linghon-Echiy XIV, 1,012,143 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp71/wp71_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Atlas-Fire-σθ at Linghon-Echiy XIV&quot;&gt;&lt;/p&gt;&lt;p&gt;1,012,143 LY from the core, 1,976 LY closer. Found A-class, 39+28 slots, upgraded to S-class as the Atlas-Fire-σθ.&lt;/p&gt;</content>
   </entry>
@@ -27,7 +35,7 @@
     <title>Waypoint 70: Onjill-Avvei</title>
     <link href="https://rimtocore.pelicanism.com/wp70/"/>
     <id>https://rimtocore.pelicanism.com/wp70/</id>
-    <updated>2026-12-04T20:10:09+00:00</updated>
+    <updated>2026-12-05T07:10:21+11:00</updated>
     <summary>The Burned-γ at Onjill-Avvei, 1,014,119 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp70/wp70_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Burned-γ at Onjill-Avvei&quot;&gt;&lt;/p&gt;&lt;p&gt;1,014,119 LY from the core, 2,015 LY closer. Found C-class, 32+22 slots, upgraded to S-class as the Burned-γ.&lt;/p&gt;</content>
   </entry>
@@ -35,7 +43,7 @@
     <title>Waypoint 69: Amotan XV</title>
     <link href="https://rimtocore.pelicanism.com/wp69/"/>
     <id>https://rimtocore.pelicanism.com/wp69/</id>
-    <updated>2026-12-04T20:10:09+00:00</updated>
+    <updated>2026-12-05T07:10:21+11:00</updated>
     <summary>The Crimson-νψ at Amotan XV, 1,016,134 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp69/wp69_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Crimson-νψ at Amotan XV&quot;&gt;&lt;/p&gt;&lt;p&gt;1,016,134 LY from the core, 2,048 LY closer. Found C-class, 33+22 slots, upgraded to S-class as the Crimson-νψ.&lt;/p&gt;</content>
   </entry>
@@ -238,13 +246,5 @@
     <updated>2026-11-17T18:55:15+11:00</updated>
     <summary>The Atlas-Fire-ψκ at Avirken-Aech, 1,064,606 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp44/wp44_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Atlas-Fire-ψκ at Avirken-Aech&quot;&gt;&lt;/p&gt;&lt;p&gt;1,064,606 LY from the core, 2,064 LY closer. Found C-class, 35+24 slots, upgraded to S-class as the Atlas-Fire-ψκ.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 43: Eklusko-Xoka</title>
-    <link href="https://rimtocore.pelicanism.com/wp43/"/>
-    <id>https://rimtocore.pelicanism.com/wp43/</id>
-    <updated>2026-11-17T18:55:15+11:00</updated>
-    <summary>The Flame-ρν at Eklusko-Xoka, 1,066,670 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp43/wp43_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Flame-ρν at Eklusko-Xoka&quot;&gt;&lt;/p&gt;&lt;p&gt;1,066,670 LY from the core, 2,055 LY closer. Found A-class, 38+27 slots, upgraded to S-class as the Flame-ρν.&lt;/p&gt;</content>
   </entry>
 </feed>
