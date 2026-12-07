@@ -11,7 +11,7 @@
 | S-class ship | ε-Fragment |
 | S-class stats | Damage 455.3 · Shield 204.8 · Hyperdrive 646.3 · Manoeuvrability 474.2 |
 
-> Found as Purged-θλ. First waypoint under 1,000,000 LY from the core.
+> Found as Purged-θλ.
 
 ![ground](wp78_ground.jpg)
 
