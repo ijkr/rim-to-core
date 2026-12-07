@@ -80,5 +80,8 @@ logged one waypoint at a time.
 | [73](wp73/) | Lushama-Skjal | 1,008,660 | 1,768 | C-class, 32+22 slots | ο-Aeron |
 | [74](wp74/) | Kudaling | 1,007,013 | 1,647 | C-class, 36+25 slots | Salvaged-επ |
 | [75](wp75/) | Gotninegpro | 1,005,470 | 1,543 | A-class, 40+28 slots | υ-Atlas-Fire |
+| [76](wp76/) | Binomic-IAF | 1,003,414 | 2,056 | B-class, 37+26 slots | Crimson-γ |
+| [77](wp77/) | Hetska | 1,001,346 | 2,068 | C-class, 34+24 slots | ρ-Reforged |
+| [78](wp78/) | Muforme-Valb | 999,317 | 2,029 | A-class, 39+28 slots | ε-Fragment |
 
 Data lives in [`waypoints.json`](waypoints.json).

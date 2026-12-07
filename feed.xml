@@ -5,13 +5,37 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-05T08:00:18+00:00</updated>
+  <updated>2026-12-07T07:54:49+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 78: Muforme-Valb</title>
+    <link href="https://rimtocore.pelicanism.com/wp78/"/>
+    <id>https://rimtocore.pelicanism.com/wp78/</id>
+    <updated>2026-12-07T07:54:49+00:00</updated>
+    <summary>The ε-Fragment at Muforme-Valb, 999,317 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp78/wp78_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ε-Fragment at Muforme-Valb&quot;&gt;&lt;/p&gt;&lt;p&gt;999,317 LY from the core, 2,029 LY closer. Found A-class, 39+28 slots, upgraded to S-class as the ε-Fragment.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 77: Hetska</title>
+    <link href="https://rimtocore.pelicanism.com/wp77/"/>
+    <id>https://rimtocore.pelicanism.com/wp77/</id>
+    <updated>2026-12-07T07:54:49+00:00</updated>
+    <summary>The ρ-Reforged at Hetska, 1,001,346 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp77/wp77_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ρ-Reforged at Hetska&quot;&gt;&lt;/p&gt;&lt;p&gt;1,001,346 LY from the core, 2,068 LY closer. Found C-class, 34+24 slots, upgraded to S-class as the ρ-Reforged.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 76: Binomic-IAF</title>
+    <link href="https://rimtocore.pelicanism.com/wp76/"/>
+    <id>https://rimtocore.pelicanism.com/wp76/</id>
+    <updated>2026-12-07T07:54:49+00:00</updated>
+    <summary>The Crimson-γ at Binomic-IAF, 1,003,414 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp76/wp76_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Crimson-γ at Binomic-IAF&quot;&gt;&lt;/p&gt;&lt;p&gt;1,003,414 LY from the core, 2,056 LY closer. Found B-class, 37+26 slots, upgraded to S-class as the Crimson-γ.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 75: Gotninegpro</title>
     <link href="https://rimtocore.pelicanism.com/wp75/"/>
     <id>https://rimtocore.pelicanism.com/wp75/</id>
-    <updated>2026-12-05T08:00:18+00:00</updated>
+    <updated>2026-12-05T19:00:24+11:00</updated>
     <summary>The υ-Atlas-Fire at Gotninegpro, 1,005,470 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp75/wp75_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: υ-Atlas-Fire at Gotninegpro&quot;&gt;&lt;/p&gt;&lt;p&gt;1,005,470 LY from the core, 1,543 LY closer. Found A-class, 40+28 slots, upgraded to S-class as the υ-Atlas-Fire.&lt;/p&gt;</content>
   </entry>
@@ -222,29 +246,5 @@
     <updated>2026-12-02T16:49:56+11:00</updated>
     <summary>The ξ-Glass Soul at Rodupapsk, 1,054,863 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp49/wp49_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ξ-Glass Soul at Rodupapsk&quot;&gt;&lt;/p&gt;&lt;p&gt;1,054,863 LY from the core, 1,945 LY closer. Found A-class, 38+27 slots, upgraded to S-class as the ξ-Glass Soul.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 48: Gujohar</title>
-    <link href="https://rimtocore.pelicanism.com/wp48/"/>
-    <id>https://rimtocore.pelicanism.com/wp48/</id>
-    <updated>2026-12-02T16:49:56+11:00</updated>
-    <summary>The Fire-π at Gujohar, 1,056,808 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp48/wp48_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Fire-π at Gujohar&quot;&gt;&lt;/p&gt;&lt;p&gt;1,056,808 LY from the core, 1,940 LY closer. Found C-class, 40+28 slots, upgraded to S-class as the Fire-π.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 47: Vuytegra XIV</title>
-    <link href="https://rimtocore.pelicanism.com/wp47/"/>
-    <id>https://rimtocore.pelicanism.com/wp47/</id>
-    <updated>2026-12-02T16:49:56+11:00</updated>
-    <summary>The α-Fire at Vuytegra XIV, 1,058,748 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp47/wp47_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: α-Fire at Vuytegra XIV&quot;&gt;&lt;/p&gt;&lt;p&gt;1,058,748 LY from the core, 2,000 LY closer. Found A-class, 39+27 slots, upgraded to S-class as the α-Fire.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 46: Hetian-Sos</title>
-    <link href="https://rimtocore.pelicanism.com/wp46/"/>
-    <id>https://rimtocore.pelicanism.com/wp46/</id>
-    <updated>2026-11-18T09:41:12+11:00</updated>
-    <summary>The Burned-M67-C/GG3 at Hetian-Sos, 1,060,748 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp46/wp46_extra2.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;Hovering: Burned-M67-C/GG3 at Hetian-Sos&quot;&gt;&lt;/p&gt;&lt;p&gt;1,060,748 LY from the core, 1,815 LY closer. Found C-class, 33+22 slots, upgraded to S-class as the Burned-M67-C/GG3.&lt;/p&gt;</content>
   </entry>
 </feed>

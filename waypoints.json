@@ -2505,5 +2505,112 @@
     "main_colour": "Black",
     "structure": "folding",
     "supercharged": "Scattered"
+  },
+  {
+    "wp": 76,
+    "system": "Binomic-IAF",
+    "galaxy": "Euclid",
+    "ly_from_core": 1003414,
+    "planet_coords": "-24.69, +57.58",
+    "glyphs": "6227696E96EF",
+    "found": {
+      "class": "B",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "Crimson-γ",
+      "damage": 361.7,
+      "shield": 201.7,
+      "hyperdrive": 642.9,
+      "manoeuvrability": 460.4
+    },
+    "colours": "Blue and black hull with grey-silver wings, glowing red slash nose with red lights, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Glass Soul-δ.",
+    "main_colour": "Blue",
+    "structure": "horizontal",
+    "supercharged": "Scattered"
+  },
+  {
+    "wp": 77,
+    "system": "Hetska",
+    "galaxy": "Euclid",
+    "ly_from_core": 1001346,
+    "planet_coords": "-61.88, -57.60",
+    "glyphs": "21A0696E56EC",
+    "found": {
+      "class": "C",
+      "slots": "34+24"
+    },
+    "s_class": {
+      "name": "ρ-Reforged",
+      "damage": 334.7,
+      "shield": 192.5,
+      "hyperdrive": 644.6,
+      "manoeuvrability": 448.9
+    },
+    "colours": "Orange hull with black and dark grey panels, twin swept wing blades, red nose slash with red lights, red-tipped antennae, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Fragment-δυ.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "3 in a row plus 1 apart"
+  },
+  {
+    "wp": 78,
+    "system": "Muforme-Valb",
+    "galaxy": "Euclid",
+    "ly_from_core": 999317,
+    "planet_coords": "-35.67, +0.20",
+    "glyphs": "3058686E16E9",
+    "found": {
+      "class": "A",
+      "slots": "39+28"
+    },
+    "s_class": {
+      "name": "ε-Fragment",
+      "damage": 455.3,
+      "shield": 204.8,
+      "hyperdrive": 646.3,
+      "manoeuvrability": 474.2
+    },
+    "colours": "Orange hull with white-silver trim lines, black and dark grey panels, long swept twin wing blades, red lights",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Purged-θλ. First waypoint under 1,000,000 LY from the core.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "2 together, 2 apart"
   }
 ]
