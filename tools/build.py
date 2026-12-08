@@ -326,8 +326,8 @@ def waypoint_card(w):
 
 
 def card_slots(w):
-    grid = slot_grid(w, 7, 2, "slot-grid")
-    return f'<p class="card-slots">{grid}<span>Supercharged</span></p>' if grid else ""
+    grid = slot_grid(w, 12, 3, "slot-grid")
+    return f'<div class="card-slots">{grid}</div>' if grid else ""
 
 
 def index_html(waypoints):

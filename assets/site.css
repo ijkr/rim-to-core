@@ -242,16 +242,9 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
 
 .slot-grid .slot-on { fill: #7f74e8; stroke: #c9c3ff; stroke-width: 1; }
 
-.slot-grid-large .slot-on { filter: drop-shadow(0 0 3px rgba(150, 140, 255, 0.55)); }
+.slot-grid .slot-on { filter: drop-shadow(0 0 3px rgba(150, 140, 255, 0.55)); }
 
-.card-slots {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 12px 0 0;
-  color: var(--muted);
-  font-size: 0.8rem;
-}
+.card-slots { margin: 14px 0 0; }
 
 .facts .slot-grid-large { margin-top: 6px; max-width: 100%; height: auto; }
 
