@@ -10,6 +10,7 @@
 | Ship as found | A-class, 39+28 slots |
 | S-class ship | ε-Fragment |
 | S-class stats | Damage 455.3 · Shield 204.8 · Hyperdrive 646.3 · Manoeuvrability 474.2 |
+| Supercharged slots | row 2: 9 · row 3: 2, 4, 9 |
 
 > Found as Purged-θλ.
 

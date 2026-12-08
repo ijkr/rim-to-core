@@ -10,6 +10,7 @@
 | Ship as found | A-class, 40+28 slots |
 | S-class ship | Remnant-ν |
 | S-class stats | Damage 409.4 · Shield 202.1 · Hyperdrive 658.7 · Manoeuvrability 475.9 |
+| Supercharged slots | row 2: 8, 10 · row 3: 2, 8 |
 
 > Found as Aeron-N/5.
 

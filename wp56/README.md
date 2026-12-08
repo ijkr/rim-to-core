@@ -10,6 +10,7 @@
 | Ship as found | B-class, 36+25 slots |
 | S-class ship | Hunter-ξι |
 | S-class stats | Damage 337.2 · Shield 189.6 · Hyperdrive 647.6 · Manoeuvrability 442.1 |
+| Supercharged slots | row 1: 1, 6 · row 2: 2, 6 |
 
 > Found as Reborn-χο.
 

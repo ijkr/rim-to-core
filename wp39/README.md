@@ -10,6 +10,7 @@
 | Ship as found | B-class, 35+24 slots |
 | S-class ship | Hunter-ρδ |
 | S-class stats | Damage 413.9 · Shield 190.8 · Hyperdrive 647.8 · Manoeuvrability 487.7 |
+| Supercharged slots | row 1: 8, 10 · row 2: 4 · row 3: 6 |
 
 > Found as Crimson-φπ.
 

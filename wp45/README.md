@@ -10,6 +10,7 @@
 | Ship as found | B-class, 37+26 slots |
 | S-class ship | Glass Soul-εδ |
 | S-class stats | Damage 356.9 · Shield 193.7 · Hyperdrive 634.7 · Manoeuvrability 473.2 |
+| Supercharged slots | row 1: 3 · row 2: 7 · row 3: 2, 5 |
 
 > Found as Glass Soul-3G/Z32.
 

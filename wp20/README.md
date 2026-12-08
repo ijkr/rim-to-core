@@ -10,6 +10,7 @@
 | Ship as found | B-class, 36+25 slots |
 | S-class ship | Recovered-ι |
 | S-class stats | Damage 405.3 · Shield 195.9 · Hyperdrive 648.3 · Manoeuvrability 475.7 |
+| Supercharged slots | row 2: 5, 6, 9 · row 3: 9 |
 
 > Toxic salvage site (67.2 Tox).
 

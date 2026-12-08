@@ -10,6 +10,7 @@
 | Ship as found | C-class, 32+22 slots |
 | S-class ship | Burned-στ |
 | S-class stats | Damage 339.7 · Shield 198.8 · Hyperdrive 659.6 · Manoeuvrability 437.5 |
+| Supercharged slots | row 1: 10 · row 2: 1, 10 · row 3: 1 |
 
 > Found as Aeron-10J-55K.
 

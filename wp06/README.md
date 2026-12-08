@@ -10,6 +10,7 @@
 | Ship as found | B-class, 37+26 slots |
 | S-class ship | Blessed-υ |
 | S-class stats | Damage 344.0 · Shield 205.5 · Hyperdrive 655.3 · Manoeuvrability 467.5 |
+| Supercharged slots | row 1: 8 · row 2: 7, 9 · row 3: 2 |
 
 ![ground](wp06_ground.jpg)
 

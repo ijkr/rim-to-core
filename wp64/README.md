@@ -10,6 +10,7 @@
 | Ship as found | B-class, 37+26 slots |
 | S-class ship | Burned-κ |
 | S-class stats | Damage 365.4 · Shield 202.3 · Hyperdrive 651.0 · Manoeuvrability 484.6 |
+| Supercharged slots | row 1: 1 · row 2: 7 · row 3: 5, 8 |
 
 > Found as Atlas-Fire-φ.
 

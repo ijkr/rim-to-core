@@ -10,6 +10,7 @@
 | Ship as found | B-class, 36+25 slots |
 | S-class ship | κ-Flame |
 | S-class stats | Damage 394.7 · Shield 196.7 · Hyperdrive 639.8 · Manoeuvrability 483.9 |
+| Supercharged slots | row 1: 1 · row 2: 6, 8 · row 3: 3 |
 
 > Found as Glass Soul-δμ.
 

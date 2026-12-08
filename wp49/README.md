@@ -10,6 +10,7 @@
 | Ship as found | A-class, 38+27 slots |
 | S-class ship | ξ-Glass Soul |
 | S-class stats | Damage 359.1 · Shield 193.6 · Hyperdrive 657.4 · Manoeuvrability 453.0 |
+| Supercharged slots | row 1: 2, 7 · row 2: 8, 9 |
 
 > Found as Glass Soul-51H/DP2.
 

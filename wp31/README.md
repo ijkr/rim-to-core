@@ -10,6 +10,7 @@
 | Ship as found | A-class, 40+28 slots |
 | S-class ship | Blessing-E-B28 |
 | S-class stats | Damage 381.7 · Shield 189.4 · Hyperdrive 650.2 · Manoeuvrability 470.0 |
+| Supercharged slots | row 1: 3, 6 · row 2: 10 · row 3: 8 |
 
 ![ground](wp31_ground.jpg)
 

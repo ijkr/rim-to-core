@@ -10,6 +10,7 @@
 | Ship as found | B-class, 37+26 slots |
 | S-class ship | Remnant-δ |
 | S-class stats | Damage 370.8 · Shield 198.3 · Hyperdrive 653.2 · Manoeuvrability 466.8 |
+| Supercharged slots | row 2: 3, 5, 7, 8 |
 
 > Found as Shard-πο.
 

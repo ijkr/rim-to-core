@@ -10,6 +10,7 @@
 | Ship as found | C-class, 32+22 slots |
 | S-class ship | Blessed-32G-21G/J |
 | S-class stats | Damage 388.7 · Shield 194.5 · Hyperdrive 638.5 · Manoeuvrability 479.6 |
+| Supercharged slots | row 2: 1, 5, 7 · row 3: 3 |
 
 > Found as ζ-Remnant.
 

@@ -10,6 +10,7 @@
 | Ship as found | C-class, 36+25 slots |
 | S-class ship | ε-Burned |
 | S-class stats | Damage 397.2 · Shield 205.2 · Hyperdrive 634.8 · Manoeuvrability 482.3 |
+| Supercharged slots | row 1: 6 · row 2: 2, 6 · row 3: 8 |
 
 > Found as Aeron-12V/R7.
 

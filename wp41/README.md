@@ -10,6 +10,7 @@
 | Ship as found | C-class, 35+24 slots |
 | S-class ship | Fire-I/7/FD3 |
 | S-class stats | Damage 348.4 · Shield 193.0 · Hyperdrive 656.8 · Manoeuvrability 441.4 |
+| Supercharged slots | row 1: 2, 8, 9 · row 2: 4 |
 
 > Found as Reborn-P-5.
 

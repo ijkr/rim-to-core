@@ -10,6 +10,7 @@
 | Ship as found | B-class, 37+26 slots |
 | S-class ship | Crimson-γ |
 | S-class stats | Damage 361.7 · Shield 201.7 · Hyperdrive 642.9 · Manoeuvrability 460.4 |
+| Supercharged slots | row 1: 4, 8 · row 2: 6 · row 3: 4 |
 
 > Found as Glass Soul-δ.
 

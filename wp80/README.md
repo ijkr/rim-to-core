@@ -10,6 +10,7 @@
 | Ship as found | C-class, 33+23 slots |
 | S-class ship | Hunter-T-O13 |
 | S-class stats | Damage 336.6 · Shield 202.1 · Hyperdrive 647.0 · Manoeuvrability 462.1 |
+| Supercharged slots | row 1: 8 · row 2: 3, 6 · row 3: 1 |
 
 > Found as Shard-γ.
 

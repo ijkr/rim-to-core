@@ -10,6 +10,7 @@
 | Ship as found | B-class, 39+27 slots |
 | S-class ship | ζ-Fire |
 | S-class stats | Damage 418.6 · Shield 190.7 · Hyperdrive 646.1 · Manoeuvrability 488.7 |
+| Supercharged slots | row 1: 9, 10 · row 2: 9 · row 3: 6 |
 
 > Found as ω-Shard.
 

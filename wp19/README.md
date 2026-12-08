@@ -10,6 +10,7 @@
 | Ship as found | B-class, 38+27 slots |
 | S-class ship | Purged-ηκ |
 | S-class stats | Damage 374.0 · Shield 191.3 · Hyperdrive 639.7 · Manoeuvrability 457.7 |
+| Supercharged slots | row 1: 5 · row 2: 3, 6, 8 |
 
 > Hot salvage site (94.8 C).
 

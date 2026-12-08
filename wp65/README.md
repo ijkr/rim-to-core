@@ -10,6 +10,7 @@
 | Ship as found | C-class, 33+23 slots |
 | S-class ship | α-Blessed |
 | S-class stats | Damage 401.0 · Shield 200.0 · Hyperdrive 639.8 · Manoeuvrability 478.1 |
+| Supercharged slots | row 2: 1, 2, 3, 9 |
 
 > Found as Burned-T-9/8.
 

@@ -10,6 +10,7 @@
 | Ship as found | C-class, 33+23 slots |
 | S-class ship | Shard-κ |
 | S-class stats | Damage 352.4 · Shield 191.5 · Hyperdrive 660.2 · Manoeuvrability 437.9 |
+| Supercharged slots | row 1: 3, 10 · row 2: 2 · row 3: 9 |
 
 ![ground](wp32_ground.jpg)
 

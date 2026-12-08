@@ -10,6 +10,7 @@
 | Ship as found | B-class, 38+26 slots |
 | S-class ship | γ-Reborn |
 | S-class stats | Damage 369.0 · Shield 204.7 · Hyperdrive 641.5 · Manoeuvrability 489.6 |
+| Supercharged slots | row 1: 6 · row 2: 7 · row 3: 4, 5 |
 
 > Found as ο-Burned.
 

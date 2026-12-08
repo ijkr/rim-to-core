@@ -10,6 +10,7 @@
 | Ship as found | C-class, 33+22 slots |
 | S-class ship | Atlas-Fire-σλ |
 | S-class stats | Damage 356.1 · Shield 203.3 · Hyperdrive 642.9 · Manoeuvrability 467.8 |
+| Supercharged slots | row 1: 10 · row 2: 2, 4 · row 3: 3 |
 
 ![ground](wp14_ground.jpg)
 

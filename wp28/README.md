@@ -10,6 +10,7 @@
 | Ship as found | C-class, 35+24 slots |
 | S-class ship | Blessed-μδ |
 | S-class stats | Damage 407.3 · Shield 197.8 · Hyperdrive 645.0 · Manoeuvrability 484.3 |
+| Supercharged slots | row 2: 4, 5, 9, 10 |
 
 ![ground](wp28_ground.jpg)
 

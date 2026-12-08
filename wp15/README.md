@@ -10,6 +10,7 @@
 | Ship as found | B-class, 37+26 slots |
 | S-class ship | Fire-σω |
 | S-class stats | Damage 406.8 · Shield 196.9 · Hyperdrive 652.1 · Manoeuvrability 472.3 |
+| Supercharged slots | row 1: 1, 8 · row 2: 6, 10 |
 
 > Salvage site: planet Yetriaxin Prime.
 

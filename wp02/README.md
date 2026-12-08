@@ -10,6 +10,7 @@
 | Ship as found | C-class, 35+24 slots |
 | S-class ship | Hunter-υ |
 | S-class stats | Damage 392.4 · Shield 204.2 · Hyperdrive 636.1 · Manoeuvrability 473.0 |
+| Supercharged slots | row 1: 2 · row 2: 5, 8 · row 3: 8 |
 
 > No ground shot: glyphs come from the hangar, so they lead to the system rather than the ship's planet.
 

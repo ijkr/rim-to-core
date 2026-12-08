@@ -10,6 +10,7 @@
 | Ship as found | A-class, 40+28 slots |
 | S-class ship | Reforged-υα |
 | S-class stats | Damage 401.3 · Shield 194.8 · Hyperdrive 652.3 · Manoeuvrability 475.0 |
+| Supercharged slots | row 1: 6 · row 2: 1, 8, 10 |
 
 ![ground](wp24_ground.jpg)
 

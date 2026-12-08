@@ -10,6 +10,7 @@
 | Ship as found | B-class, 35+24 slots |
 | S-class ship | π-Hope |
 | S-class stats | Damage 386.4 · Shield 195.3 · Hyperdrive 647.5 · Manoeuvrability 456.6 |
+| Supercharged slots | row 1: 6 · row 2: 4, 7 · row 3: 2 |
 
 > Found as Blessed-σ.
 

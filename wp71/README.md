@@ -10,6 +10,7 @@
 | Ship as found | A-class, 39+28 slots |
 | S-class ship | Atlas-Fire-σθ |
 | S-class stats | Damage 383.4 · Shield 204.8 · Hyperdrive 641.4 · Manoeuvrability 464.9 |
+| Supercharged slots | row 1: 7 · row 2: 9 · row 3: 5, 8 |
 
 > Found as φ-Reborn.
 

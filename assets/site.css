@@ -235,6 +235,33 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
   font-variant-numeric: tabular-nums;
 }
 
+/* Supercharged slots: the top three rows of the technology grid */
+.slot-grid { display: block; overflow: visible; }
+
+.slot-grid .slot { fill: rgba(255, 255, 255, 0.03); stroke: var(--line); stroke-width: 1; }
+
+.slot-grid .slot-on { fill: #7f74e8; stroke: #c9c3ff; stroke-width: 1; }
+
+.slot-grid-large .slot-on { filter: drop-shadow(0 0 3px rgba(150, 140, 255, 0.55)); }
+
+.card-slots {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.facts .slot-grid-large { margin-top: 6px; max-width: 100%; height: auto; }
+
+.facts .slot-note {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
 /* Waypoint page */
 .home { color: var(--muted); text-decoration: none; }
 

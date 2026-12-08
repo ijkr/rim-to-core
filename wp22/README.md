@@ -10,6 +10,7 @@
 | Ship as found | C-class, 32+22 slots |
 | S-class ship | Blessing-BF4/ZU0 |
 | S-class stats | Damage 403.5 · Shield 206.0 · Hyperdrive 648.6 · Manoeuvrability 502.4 |
+| Supercharged slots | row 2: 1 · row 3: 1, 6, 9 |
 
 ![ground](wp22_ground.jpg)
 

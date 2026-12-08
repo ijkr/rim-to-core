@@ -10,6 +10,7 @@
 | Ship as found | A-class, 40+28 slots |
 | S-class ship | Fire-φξ |
 | S-class stats | Damage 390.1 · Shield 192.0 · Hyperdrive 641.4 · Manoeuvrability 486.3 |
+| Supercharged slots | row 1: 3, 7 · row 2: 10 · row 3: 6 |
 
 ![ground](wp29_ground.jpg)
 

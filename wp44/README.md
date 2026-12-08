@@ -10,6 +10,7 @@
 | Ship as found | C-class, 35+24 slots |
 | S-class ship | Atlas-Fire-ψκ |
 | S-class stats | Damage 371.3 · Shield 199.4 · Hyperdrive 633.5 · Manoeuvrability 484.9 |
+| Supercharged slots | row 1: 5 · row 2: 3, 5 · row 3: 1 |
 
 > Found as Salvaged-X/E72-I60.
 

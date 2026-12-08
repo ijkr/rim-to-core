@@ -10,6 +10,7 @@
 | Ship as found | C-class, 33+22 slots |
 | S-class ship | Purged-ζ |
 | S-class stats | Damage 357.6 · Shield 205.3 · Hyperdrive 643.7 · Manoeuvrability 488.5 |
+| Supercharged slots | row 1: 8 · row 2: 2 · row 3: 3, 5 |
 
 > Found as Flame-κυ.
 

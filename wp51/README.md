@@ -10,6 +10,7 @@
 | Ship as found | B-class, 39+27 slots |
 | S-class ship | Blessed-δξ |
 | S-class stats | Damage 353.0 · Shield 195.3 · Hyperdrive 640.6 · Manoeuvrability 470.8 |
+| Supercharged slots | row 2: 1, 3, 8 · row 3: 4 |
 
 > Found as ο-Reforged.
 

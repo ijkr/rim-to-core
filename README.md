@@ -86,5 +86,6 @@ logged one waypoint at a time.
 | [79](wp79/) | Nisepp-Ixund | 997,371 | 1,946 | B-class, 35+24 slots | π-Hope |
 | [80](wp80/) | Swickwar | 995,355 | 2,016 | C-class, 33+23 slots | Hunter-T-O13 |
 | [81](wp81/) | Higariwo | 993,391 | 1,964 | B-class, 39+27 slots | ζ-Fire |
+| [82](wp82/) | Lamayo-Gamig | 991,334 | 2,057 | A-class, 40+28 slots | Glass Soul-ξ |
 
 Data lives in [`waypoints.json`](waypoints.json).

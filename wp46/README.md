@@ -10,6 +10,7 @@
 | Ship as found | C-class, 33+22 slots |
 | S-class ship | Burned-M67-C/GG3 |
 | S-class stats | Damage 340.4 · Shield 192.3 · Hyperdrive 634.1 · Manoeuvrability 436.3 |
+| Supercharged slots | row 1: 1, 2 · row 2: 1, 2 |
 
 > Found as Fragment-φ.
 

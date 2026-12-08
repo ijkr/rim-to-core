@@ -10,6 +10,7 @@
 | Ship as found | B-class, 38+27 slots |
 | S-class ship | Blessing-A60-19U/F |
 | S-class stats | Damage 382.3 · Shield 193.6 · Hyperdrive 632.1 · Manoeuvrability 452.6 |
+| Supercharged slots | row 1: 4, 6 · row 2: 1, 8 |
 
 > Found as Remnant-Y52/T.
 

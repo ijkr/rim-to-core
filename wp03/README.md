@@ -10,6 +10,7 @@
 | Ship as found | C-class, 35+24 slots |
 | S-class ship | Flame-ρ |
 | S-class stats | Damage 354.0 · Shield 203.1 · Hyperdrive 660.1 · Manoeuvrability 474.3 |
+| Supercharged slots | row 2: 5 · row 3: 1, 3, 10 |
 
 ![ground](wp03_ground.jpg)
 

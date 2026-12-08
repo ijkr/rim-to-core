@@ -10,6 +10,7 @@
 | Ship as found | A-class, 39+27 slots |
 | S-class ship | Flame-W/G-Q9 |
 | S-class stats | Damage 423.6 · Shield 190.8 · Hyperdrive 657.2 · Manoeuvrability 442.7 |
+| Supercharged slots | row 1: 5 · row 2: 8, 9, 10 |
 
 ![ground](wp26_ground.jpg)
 

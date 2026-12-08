@@ -10,6 +10,7 @@
 | Ship as found | C-class, 32+22 slots |
 | S-class ship | λ-Remnant |
 | S-class stats | Damage 378.0 · Shield 205.0 · Hyperdrive 651.5 · Manoeuvrability 464.8 |
+| Supercharged slots | row 1: 7 · row 2: 1, 6 · row 3: 6 |
 
 > Found as Atlas-Fire-θ.
 

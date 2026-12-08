@@ -10,6 +10,7 @@
 | Ship as found | C-class, 33+22 slots |
 | S-class ship | Crimson-νψ |
 | S-class stats | Damage 391.1 · Shield 205.8 · Hyperdrive 637.7 · Manoeuvrability 477.5 |
+| Supercharged slots | row 1: 3 · row 2: 2, 6 · row 3: 8 |
 
 > Found as ζ-Shard.
 

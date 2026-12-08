@@ -10,6 +10,7 @@
 | Ship as found | C-class, 35+24 slots |
 | S-class ship | Hope-9-U83-O |
 | S-class stats | Damage 405.3 · Shield 201.2 · Hyperdrive 645.9 · Manoeuvrability 482.9 |
+| Supercharged slots | row 1: 1 · row 2: 4, 5 · row 3: 9 |
 
 > Found as π-Blessed.
 

@@ -10,6 +10,7 @@
 | Ship as found | C-class, 35+24 slots |
 | S-class ship | Fire-φ |
 | S-class stats | Damage 400.7 · Shield 194.4 · Hyperdrive 659.3 · Manoeuvrability 486.5 |
+| Supercharged slots | row 1: 9 · row 2: 3, 5 · row 3: 10 |
 
 > Found as Crimson-W27/67I.
 

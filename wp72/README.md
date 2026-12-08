@@ -10,6 +10,7 @@
 | Ship as found | A-class, 39+28 slots |
 | S-class ship | Hope-εδ |
 | S-class stats | Damage 375.8 · Shield 202.7 · Hyperdrive 657.4 · Manoeuvrability 472.1 |
+| Supercharged slots | row 2: 1, 2, 9 · row 3: 5 |
 
 > Found as μ-Flameborn.
 

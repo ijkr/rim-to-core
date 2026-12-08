@@ -10,6 +10,7 @@
 | Ship as found | C-class, 40+28 slots |
 | S-class ship | Fire-π |
 | S-class stats | Damage 462.5 · Shield 204.7 · Hyperdrive 658.9 · Manoeuvrability 510.8 |
+| Supercharged slots | row 1: 2 · row 2: 2, 10 · row 3: 10 |
 
 > Found as Shard-ξτ.
 

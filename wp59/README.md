@@ -10,6 +10,7 @@
 | Ship as found | C-class, 34+23 slots |
 | S-class ship | Burned-ωζ |
 | S-class stats | Damage 350.4 · Shield 196.5 · Hyperdrive 656.9 · Manoeuvrability 467.6 |
+| Supercharged slots | row 2: 2, 3, 6 · row 3: 9 |
 
 > Found as Reforged-λρ.
 

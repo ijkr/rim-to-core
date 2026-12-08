@@ -10,6 +10,7 @@
 | Ship as found | A-class, 38+27 slots |
 | S-class ship | Flame-ρν |
 | S-class stats | Damage 432.5 · Shield 198.7 · Hyperdrive 656.4 · Manoeuvrability 488.3 |
+| Supercharged slots | row 1: 10 · row 2: 8, 10 · row 3: 8 |
 
 > Found as θ-Purged.
 

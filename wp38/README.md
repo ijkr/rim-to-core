@@ -10,6 +10,7 @@
 | Ship as found | B-class, 38+27 slots |
 | S-class ship | Crimson-η |
 | S-class stats | Damage 350.9 · Shield 231.4 · Hyperdrive 641.3 · Manoeuvrability 438.0 |
+| Supercharged slots | row 1: 1, 4 · row 2: 8 · row 3: 6 |
 
 > Found as Fire-ττ.
 

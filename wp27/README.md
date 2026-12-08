@@ -10,6 +10,7 @@
 | Ship as found | C-class, 34+23 slots |
 | S-class ship | Aeron-D1-MI4 |
 | S-class stats | Damage 407.6 · Shield 202.3 · Hyperdrive 644.2 · Manoeuvrability 470.3 |
+| Supercharged slots | row 1: 5 · row 2: 3, 9 · row 3: 10 |
 
 ![ground](wp27_ground.jpg)
 

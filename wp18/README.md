@@ -10,6 +10,7 @@
 | Ship as found | C-class, 34+24 slots |
 | S-class ship | φ-Hunter |
 | S-class stats | Damage 358.8 · Shield 193.4 · Hyperdrive 659.8 · Manoeuvrability 443.1 |
+| Supercharged slots | row 1: 4, 10 · row 2: 4 · row 3: 2 |
 
 > Extreme weather salvage site (31.7 Rad protection).
 

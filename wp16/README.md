@@ -10,6 +10,7 @@
 | Ship as found | C-class, 32+22 slots |
 | S-class ship | Reforged-8/270 |
 | S-class stats | Damage 390.2 · Shield 199.5 · Hyperdrive 642.7 · Manoeuvrability 485.9 |
+| Supercharged slots | row 2: 1, 7, 10 · row 3: 4 |
 
 ![ground](wp16_ground.jpg)
 

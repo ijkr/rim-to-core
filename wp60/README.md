@@ -10,6 +10,7 @@
 | Ship as found | C-class, 33+22 slots |
 | S-class ship | Reborn-A-H99 |
 | S-class stats | Damage 339.6 · Shield 195.3 · Hyperdrive 660.2 · Manoeuvrability 430.5 |
+| Supercharged slots | row 1: 10 · row 2: 1, 2 · row 3: 2 |
 
 > Found as π-Blessing.
 

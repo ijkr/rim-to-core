@@ -10,6 +10,7 @@
 | Ship as found | C-class, 32+22 slots |
 | S-class ship | ο-Aeron |
 | S-class stats | Damage 370.8 · Shield 196.9 · Hyperdrive 634.3 · Manoeuvrability 471.0 |
+| Supercharged slots | row 1: 5 · row 2: 1, 2, 5 |
 
 > Found as Remnant-α.
 

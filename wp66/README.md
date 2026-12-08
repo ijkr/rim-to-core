@@ -10,6 +10,7 @@
 | Ship as found | A-class, 40+28 slots |
 | S-class ship | Flame-τε |
 | S-class stats | Damage 374.5 · Shield 189.4 · Hyperdrive 643.1 · Manoeuvrability 468.9 |
+| Supercharged slots | row 1: 5 · row 2: 9 · row 3: 5, 10 |
 
 > Found as Shard-κ.
 

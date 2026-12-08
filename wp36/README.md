@@ -10,6 +10,7 @@
 | Ship as found | C-class, 33+23 slots |
 | S-class ship | Reborn-D-5 |
 | S-class stats | Damage 395.6 · Shield 205.1 · Hyperdrive 638.3 · Manoeuvrability 492.9 |
+| Supercharged slots | row 2: 2, 3 · row 3: 1, 8 |
 
 > Found as Purged-ψθ.
 

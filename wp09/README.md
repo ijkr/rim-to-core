@@ -10,6 +10,7 @@
 | Ship as found | B-class, 35+24 slots |
 | S-class ship | θ-Salvaged |
 | S-class stats | Damage 382.4 · Shield 199.1 · Hyperdrive 633.4 · Manoeuvrability 457.1 |
+| Supercharged slots | row 1: 1 · row 2: 3, 5, 6 |
 
 ![ground](wp09_ground.jpg)
 

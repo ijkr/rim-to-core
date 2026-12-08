@@ -27,7 +27,13 @@
     "posted": true,
     "notes": "Starting point.",
     "main_colour": "Red",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 2],
+      [1, 10],
+      [2, 1],
+      [2, 9]
+    ]
   },
   {
     "wp": 2,
@@ -57,7 +63,13 @@
     "posted": true,
     "notes": "No ground shot: glyphs come from the hangar, so they lead to the system rather than the ship's planet.",
     "main_colour": "Orange",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 2],
+      [2, 5],
+      [2, 8],
+      [3, 8]
+    ]
   },
   {
     "wp": 3,
@@ -87,7 +99,13 @@
     "posted": true,
     "notes": null,
     "main_colour": "Black",
-    "structure": "folding"
+    "structure": "folding",
+    "supercharged_slots": [
+      [2, 5],
+      [3, 1],
+      [3, 3],
+      [3, 10]
+    ]
   },
   {
     "wp": 4,
@@ -117,7 +135,13 @@
     "posted": true,
     "notes": "S-class stats are whole numbers because the screen clipped the decimals.",
     "main_colour": "Green",
-    "structure": "folding"
+    "structure": "folding",
+    "supercharged_slots": [
+      [1, 2],
+      [1, 8],
+      [2, 2],
+      [3, 1]
+    ]
   },
   {
     "wp": 5,
@@ -147,7 +171,13 @@
     "posted": true,
     "notes": null,
     "main_colour": "Black",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 7],
+      [2, 3],
+      [2, 6],
+      [2, 10]
+    ]
   },
   {
     "wp": 6,
@@ -177,7 +207,13 @@
     "posted": true,
     "notes": null,
     "main_colour": "Black",
-    "structure": "folding"
+    "structure": "folding",
+    "supercharged_slots": [
+      [1, 8],
+      [2, 7],
+      [2, 9],
+      [3, 2]
+    ]
   },
   {
     "wp": 7,
@@ -207,7 +243,13 @@
     "posted": true,
     "notes": null,
     "main_colour": "Blue",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 8],
+      [2, 6],
+      [2, 8],
+      [3, 8]
+    ]
   },
   {
     "wp": 8,
@@ -237,7 +279,13 @@
     "posted": true,
     "notes": "Long jump: may mean a skipped stop.",
     "main_colour": "Black",
-    "structure": "folding"
+    "structure": "folding",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 5],
+      [2, 8],
+      [3, 10]
+    ]
   },
   {
     "wp": 9,
@@ -267,7 +315,13 @@
     "posted": true,
     "notes": null,
     "main_colour": "Orange",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 1],
+      [2, 3],
+      [2, 5],
+      [2, 6]
+    ]
   },
   {
     "wp": 10,
@@ -297,7 +351,13 @@
     "posted": true,
     "notes": null,
     "main_colour": "Red",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 6],
+      [1, 9],
+      [2, 9],
+      [3, 4]
+    ]
   },
   {
     "wp": 11,
@@ -330,7 +390,13 @@
     "posted": true,
     "notes": "Found as Recovered-3-62X.",
     "main_colour": "Green",
-    "structure": "boxed"
+    "structure": "boxed",
+    "supercharged_slots": [
+      [1, 4],
+      [2, 4],
+      [2, 8],
+      [3, 9]
+    ]
   },
   {
     "wp": 12,
@@ -363,7 +429,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "White",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 1],
+      [2, 3],
+      [2, 9],
+      [3, 7]
+    ]
   },
   {
     "wp": 13,
@@ -396,7 +468,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Black",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 2],
+      [2, 4],
+      [2, 6],
+      [2, 7]
+    ]
   },
   {
     "wp": 14,
@@ -429,7 +507,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Black",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 10],
+      [2, 2],
+      [2, 4],
+      [3, 3]
+    ]
   },
   {
     "wp": 15,
@@ -462,7 +546,13 @@
     "posted": false,
     "notes": "Salvage site: planet Yetriaxin Prime.",
     "main_colour": "Green",
-    "structure": "upright"
+    "structure": "upright",
+    "supercharged_slots": [
+      [1, 1],
+      [1, 8],
+      [2, 6],
+      [2, 10]
+    ]
   },
   {
     "wp": 16,
@@ -495,7 +585,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Black",
-    "structure": "boxed"
+    "structure": "boxed",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 7],
+      [2, 10],
+      [3, 4]
+    ]
   },
   {
     "wp": 17,
@@ -528,7 +624,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Blue",
-    "structure": "upright"
+    "structure": "upright",
+    "supercharged_slots": [
+      [2, 3],
+      [2, 5],
+      [3, 5],
+      [3, 8]
+    ]
   },
   {
     "wp": 18,
@@ -561,7 +663,13 @@
     "posted": false,
     "notes": "Extreme weather salvage site (31.7 Rad protection).",
     "main_colour": "Orange",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 4],
+      [1, 10],
+      [2, 4],
+      [3, 2]
+    ]
   },
   {
     "wp": 19,
@@ -594,7 +702,13 @@
     "posted": false,
     "notes": "Hot salvage site (94.8 C).",
     "main_colour": "Yellow",
-    "structure": "upright"
+    "structure": "upright",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 3],
+      [2, 6],
+      [2, 8]
+    ]
   },
   {
     "wp": 20,
@@ -627,7 +741,13 @@
     "posted": false,
     "notes": "Toxic salvage site (67.2 Tox).",
     "main_colour": "Red",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [2, 5],
+      [2, 6],
+      [2, 9],
+      [3, 9]
+    ]
   },
   {
     "wp": 21,
@@ -660,7 +780,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Yellow",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 2],
+      [2, 7],
+      [3, 3]
+    ]
   },
   {
     "wp": 22,
@@ -693,7 +819,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "White",
-    "structure": "upright"
+    "structure": "upright",
+    "supercharged_slots": [
+      [2, 1],
+      [3, 1],
+      [3, 6],
+      [3, 9]
+    ]
   },
   {
     "wp": 23,
@@ -725,7 +857,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Green",
-    "structure": "folding"
+    "structure": "folding",
+    "supercharged_slots": [
+      [2, 9],
+      [3, 1],
+      [3, 7],
+      [3, 8]
+    ]
   },
   {
     "wp": 24,
@@ -758,7 +896,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Black",
-    "structure": "boxed"
+    "structure": "boxed",
+    "supercharged_slots": [
+      [1, 6],
+      [2, 1],
+      [2, 8],
+      [2, 10]
+    ]
   },
   {
     "wp": 25,
@@ -791,7 +935,13 @@
     "posted": false,
     "notes": "Found as Crimson-W27/67I.",
     "main_colour": "Green",
-    "structure": "upright"
+    "structure": "upright",
+    "supercharged_slots": [
+      [1, 9],
+      [2, 3],
+      [2, 5],
+      [3, 10]
+    ]
   },
   {
     "wp": 26,
@@ -824,7 +974,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Orange",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 8],
+      [2, 9],
+      [2, 10]
+    ]
   },
   {
     "wp": 27,
@@ -857,7 +1013,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Orange",
-    "structure": "boxed"
+    "structure": "boxed",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 3],
+      [2, 9],
+      [3, 10]
+    ]
   },
   {
     "wp": 28,
@@ -890,7 +1052,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Black",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [2, 4],
+      [2, 5],
+      [2, 9],
+      [2, 10]
+    ]
   },
   {
     "wp": 29,
@@ -923,7 +1091,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Black",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 3],
+      [1, 7],
+      [2, 10],
+      [3, 6]
+    ]
   },
   {
     "wp": 30,
@@ -956,7 +1130,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Orange",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 9],
+      [2, 4],
+      [3, 5],
+      [3, 10]
+    ]
   },
   {
     "wp": 31,
@@ -989,7 +1169,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Yellow",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 3],
+      [1, 6],
+      [2, 10],
+      [3, 8]
+    ]
   },
   {
     "wp": 32,
@@ -1022,7 +1208,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "Orange",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 3],
+      [1, 10],
+      [2, 2],
+      [3, 9]
+    ]
   },
   {
     "wp": 33,
@@ -1055,7 +1247,13 @@
     "posted": false,
     "notes": null,
     "main_colour": "White",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [2, 6],
+      [2, 8],
+      [2, 10],
+      [3, 3]
+    ]
   },
   {
     "wp": 34,
@@ -1088,7 +1286,13 @@
     "posted": false,
     "notes": "Found as π-Blessed.",
     "main_colour": "Yellow",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 1],
+      [2, 4],
+      [2, 5],
+      [3, 9]
+    ]
   },
   {
     "wp": 35,
@@ -1121,7 +1325,13 @@
     "posted": false,
     "notes": "Found as Salvaged-W29-14C.",
     "main_colour": "Yellow",
-    "structure": "boxed"
+    "structure": "boxed",
+    "supercharged_slots": [
+      [1, 6],
+      [1, 9],
+      [2, 8],
+      [3, 7]
+    ]
   },
   {
     "wp": 36,
@@ -1154,7 +1364,13 @@
     "posted": false,
     "notes": "Found as Purged-ψθ.",
     "main_colour": "Black",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [2, 2],
+      [2, 3],
+      [3, 1],
+      [3, 8]
+    ]
   },
   {
     "wp": 37,
@@ -1187,7 +1403,13 @@
     "posted": false,
     "notes": "Found as Blessing-ττ.",
     "main_colour": "Orange",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 8],
+      [1, 10],
+      [2, 2],
+      [3, 9]
+    ]
   },
   {
     "wp": 38,
@@ -1220,7 +1442,13 @@
     "posted": false,
     "notes": "Found as Fire-ττ.",
     "main_colour": "Yellow",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 1],
+      [1, 4],
+      [2, 8],
+      [3, 6]
+    ]
   },
   {
     "wp": 39,
@@ -1253,7 +1481,13 @@
     "posted": false,
     "notes": "Found as Crimson-φπ.",
     "main_colour": "Blue",
-    "structure": "upright"
+    "structure": "upright",
+    "supercharged_slots": [
+      [1, 8],
+      [1, 10],
+      [2, 4],
+      [3, 6]
+    ]
   },
   {
     "wp": 40,
@@ -1286,7 +1520,13 @@
     "posted": false,
     "notes": "Found as Reforged-π.",
     "main_colour": "White",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 1],
+      [1, 6],
+      [2, 9],
+      [3, 7]
+    ]
   },
   {
     "wp": 41,
@@ -1319,7 +1559,13 @@
     "posted": false,
     "notes": "Found as Reborn-P-5.",
     "main_colour": "Green",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 2],
+      [1, 8],
+      [1, 9],
+      [2, 4]
+    ]
   },
   {
     "wp": 42,
@@ -1354,7 +1600,13 @@
     "notes": "Found as Shard-πο.",
     "highlight": true,
     "main_colour": "Yellow",
-    "structure": "folding"
+    "structure": "folding",
+    "supercharged_slots": [
+      [2, 3],
+      [2, 5],
+      [2, 7],
+      [2, 8]
+    ]
   },
   {
     "wp": 43,
@@ -1387,7 +1639,13 @@
     "posted": false,
     "notes": "Found as θ-Purged.",
     "main_colour": "Black",
-    "structure": "boxed"
+    "structure": "boxed",
+    "supercharged_slots": [
+      [1, 10],
+      [2, 8],
+      [2, 10],
+      [3, 8]
+    ]
   },
   {
     "wp": 44,
@@ -1420,7 +1678,13 @@
     "posted": false,
     "notes": "Found as Salvaged-X/E72-I60.",
     "main_colour": "White",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 3],
+      [2, 5],
+      [3, 1]
+    ]
   },
   {
     "wp": 45,
@@ -1453,7 +1717,13 @@
     "posted": false,
     "notes": "Found as Glass Soul-3G/Z32.",
     "main_colour": "Red",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 3],
+      [2, 7],
+      [3, 2],
+      [3, 5]
+    ]
   },
   {
     "wp": 46,
@@ -1498,7 +1768,13 @@
     "posted": false,
     "notes": "Found as Fragment-φ.",
     "main_colour": "Orange",
-    "structure": "folding"
+    "structure": "folding",
+    "supercharged_slots": [
+      [1, 1],
+      [1, 2],
+      [2, 1],
+      [2, 2]
+    ]
   },
   {
     "wp": 47,
@@ -1531,7 +1807,13 @@
     "posted": false,
     "notes": "Found as ε-Flame.",
     "main_colour": "Orange",
-    "structure": "boxed"
+    "structure": "boxed",
+    "supercharged_slots": [
+      [2, 2],
+      [2, 9],
+      [3, 1],
+      [3, 10]
+    ]
   },
   {
     "wp": 48,
@@ -1564,7 +1846,13 @@
     "posted": false,
     "notes": "Found as Shard-ξτ.",
     "main_colour": "Green",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 2],
+      [2, 2],
+      [2, 10],
+      [3, 10]
+    ]
   },
   {
     "wp": 49,
@@ -1597,7 +1885,13 @@
     "posted": false,
     "notes": "Found as Glass Soul-51H/DP2.",
     "main_colour": "Black",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 2],
+      [1, 7],
+      [2, 8],
+      [2, 9]
+    ]
   },
   {
     "wp": 50,
@@ -1630,7 +1924,13 @@
     "posted": false,
     "notes": "Found as Aeron-12V/R7.",
     "main_colour": "Green",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 6],
+      [2, 2],
+      [2, 6],
+      [3, 8]
+    ]
   },
   {
     "wp": 51,
@@ -1663,7 +1963,13 @@
     "posted": false,
     "notes": "Found as ο-Reforged.",
     "main_colour": "Red",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 3],
+      [2, 8],
+      [3, 4]
+    ]
   },
   {
     "wp": 52,
@@ -1696,7 +2002,13 @@
     "posted": false,
     "notes": "Found as Atlas-Fire-θ.",
     "main_colour": "Orange",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 7],
+      [2, 1],
+      [2, 6],
+      [3, 6]
+    ]
   },
   {
     "wp": 53,
@@ -1729,7 +2041,13 @@
     "posted": false,
     "notes": "Found as Salvaged-D-N38/32B.",
     "main_colour": "Orange",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 4],
+      [2, 3],
+      [2, 8],
+      [2, 10]
+    ]
   },
   {
     "wp": 54,
@@ -1762,7 +2080,13 @@
     "posted": false,
     "notes": "Found as Remnant-Y52/T.",
     "main_colour": "Green",
-    "structure": "folding"
+    "structure": "folding",
+    "supercharged_slots": [
+      [1, 4],
+      [1, 6],
+      [2, 1],
+      [2, 8]
+    ]
   },
   {
     "wp": 55,
@@ -1795,7 +2119,13 @@
     "posted": false,
     "notes": "Found as Aeron-N/5.",
     "main_colour": "Red",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [2, 8],
+      [2, 10],
+      [3, 2],
+      [3, 8]
+    ]
   },
   {
     "wp": 56,
@@ -1828,7 +2158,13 @@
     "posted": false,
     "notes": "Found as Reborn-χο.",
     "main_colour": "Black",
-    "structure": "x-type"
+    "structure": "x-type",
+    "supercharged_slots": [
+      [1, 1],
+      [1, 6],
+      [2, 2],
+      [2, 6]
+    ]
   },
   {
     "wp": 57,
@@ -1861,7 +2197,13 @@
     "posted": false,
     "notes": "Found as Flame-κυ.",
     "main_colour": "White",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 8],
+      [2, 2],
+      [3, 3],
+      [3, 5]
+    ]
   },
   {
     "wp": 58,
@@ -1894,7 +2236,13 @@
     "posted": false,
     "notes": "Found as Crimson-χι.",
     "main_colour": "Orange",
-    "structure": "horizontal"
+    "structure": "horizontal",
+    "supercharged_slots": [
+      [1, 4],
+      [2, 8],
+      [3, 7],
+      [3, 9]
+    ]
   },
   {
     "wp": 59,
@@ -1927,7 +2275,13 @@
     "posted": false,
     "notes": "Found as Reforged-λρ.",
     "main_colour": "Blue",
-    "structure": "upright"
+    "structure": "upright",
+    "supercharged_slots": [
+      [2, 2],
+      [2, 3],
+      [2, 6],
+      [3, 9]
+    ]
   },
   {
     "wp": 60,
@@ -1960,7 +2314,13 @@
     "posted": false,
     "notes": "Found as π-Blessing.",
     "main_colour": "Orange",
-    "structure": "boxed"
+    "structure": "boxed",
+    "supercharged_slots": [
+      [1, 10],
+      [2, 1],
+      [2, 2],
+      [3, 2]
+    ]
   },
   {
     "wp": 61,
@@ -1996,7 +2356,13 @@
     "notes": "Found as ο-Burned.",
     "main_colour": "Blue",
     "structure": "folding",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 6],
+      [2, 7],
+      [3, 4],
+      [3, 5]
+    ]
   },
   {
     "wp": 62,
@@ -2032,7 +2398,13 @@
     "notes": "Found as Aeron-10J-55K.",
     "main_colour": "Orange",
     "structure": "upright",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 10],
+      [2, 1],
+      [2, 10],
+      [3, 1]
+    ]
   },
   {
     "wp": 63,
@@ -2068,7 +2440,13 @@
     "notes": "Found as Shard-κ.",
     "main_colour": "Orange",
     "structure": "horizontal",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 7],
+      [1, 10],
+      [2, 2],
+      [2, 8]
+    ]
   },
   {
     "wp": 64,
@@ -2104,7 +2482,13 @@
     "notes": "Found as Atlas-Fire-φ.",
     "main_colour": "Black",
     "structure": "horizontal",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 1],
+      [2, 7],
+      [3, 5],
+      [3, 8]
+    ]
   },
   {
     "wp": 65,
@@ -2144,7 +2528,13 @@
     "notes": "Found as Burned-T-9/8.",
     "main_colour": "Red",
     "structure": "folding",
-    "supercharged": "3 in a row plus 1 apart"
+    "supercharged": "3 in a row plus 1 apart",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 2],
+      [2, 3],
+      [2, 9]
+    ]
   },
   {
     "wp": 66,
@@ -2180,7 +2570,13 @@
     "notes": "Found as Shard-κ.",
     "main_colour": "Blue",
     "structure": "horizontal",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 9],
+      [3, 5],
+      [3, 10]
+    ]
   },
   {
     "wp": 67,
@@ -2216,7 +2612,13 @@
     "notes": "Found as ζ-Remnant.",
     "main_colour": "Black",
     "structure": "x-type",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 5],
+      [2, 7],
+      [3, 3]
+    ]
   },
   {
     "wp": 68,
@@ -2252,7 +2654,13 @@
     "notes": "Found as Glass Soul-δμ.",
     "main_colour": "Black",
     "structure": "folding",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 1],
+      [2, 6],
+      [2, 8],
+      [3, 3]
+    ]
   },
   {
     "wp": 69,
@@ -2288,7 +2696,13 @@
     "notes": "Found as ζ-Shard.",
     "main_colour": "White",
     "structure": "horizontal",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 3],
+      [2, 2],
+      [2, 6],
+      [3, 8]
+    ]
   },
   {
     "wp": 70,
@@ -2324,7 +2738,13 @@
     "notes": "Found as ζ-Reforged.",
     "main_colour": "Black",
     "structure": "boxed",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 4],
+      [2, 7],
+      [3, 9]
+    ]
   },
   {
     "wp": 71,
@@ -2360,7 +2780,13 @@
     "notes": "Found as φ-Reborn.",
     "main_colour": "Orange",
     "structure": "x-type",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 7],
+      [2, 9],
+      [3, 5],
+      [3, 8]
+    ]
   },
   {
     "wp": 72,
@@ -2396,7 +2822,13 @@
     "notes": "Found as μ-Flameborn.",
     "main_colour": "Red",
     "structure": "horizontal",
-    "supercharged": "2 together, 2 apart"
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 2],
+      [2, 9],
+      [3, 5]
+    ]
   },
   {
     "wp": 73,
@@ -2432,7 +2864,13 @@
     "notes": "Found as Remnant-α.",
     "main_colour": "Black",
     "structure": "x-type",
-    "supercharged": "2 together, 2 apart"
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 1],
+      [2, 2],
+      [2, 5]
+    ]
   },
   {
     "wp": 74,
@@ -2468,7 +2906,13 @@
     "notes": "Found as Fragment-λ.",
     "main_colour": "Orange",
     "structure": "horizontal",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 4],
+      [2, 5],
+      [3, 2],
+      [3, 4]
+    ]
   },
   {
     "wp": 75,
@@ -2504,7 +2948,13 @@
     "notes": "Found as ρ-Flame.",
     "main_colour": "Black",
     "structure": "folding",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 1],
+      [2, 10],
+      [3, 4],
+      [3, 7]
+    ]
   },
   {
     "wp": 76,
@@ -2539,7 +2989,13 @@
     "notes": "Found as Glass Soul-δ.",
     "main_colour": "Blue",
     "structure": "horizontal",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 4],
+      [1, 8],
+      [2, 6],
+      [3, 4]
+    ]
   },
   {
     "wp": 77,
@@ -2575,7 +3031,13 @@
     "notes": "Found as Fragment-δυ.",
     "main_colour": "Orange",
     "structure": "x-type",
-    "supercharged": "3 in a row plus 1 apart"
+    "supercharged": "3 in a row plus 1 apart",
+    "supercharged_slots": [
+      [1, 5],
+      [1, 6],
+      [1, 7],
+      [2, 4]
+    ]
   },
   {
     "wp": 78,
@@ -2611,7 +3073,13 @@
     "notes": "Found as Purged-θλ.",
     "main_colour": "Orange",
     "structure": "x-type",
-    "supercharged": "2 together, 2 apart"
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [2, 9],
+      [3, 2],
+      [3, 4],
+      [3, 9]
+    ]
   },
   {
     "wp": 79,
@@ -2647,7 +3115,13 @@
     "notes": "Found as Blessed-σ.",
     "main_colour": "Orange",
     "structure": "x-type",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 6],
+      [2, 4],
+      [2, 7],
+      [3, 2]
+    ]
   },
   {
     "wp": 80,
@@ -2683,7 +3157,13 @@
     "notes": "Found as Shard-γ.",
     "main_colour": "Black",
     "structure": "x-type",
-    "supercharged": "Scattered"
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 8],
+      [2, 3],
+      [2, 6],
+      [3, 1]
+    ]
   },
   {
     "wp": 81,
@@ -2719,6 +3199,53 @@
     "notes": "Found as ω-Shard.",
     "main_colour": "Yellow",
     "structure": "x-type",
-    "supercharged": "3 in an L plus 1 apart"
+    "supercharged": "3 in an L plus 1 apart",
+    "supercharged_slots": [
+      [1, 9],
+      [1, 10],
+      [2, 9],
+      [3, 6]
+    ]
+  },
+  {
+    "wp": 82,
+    "system": "Lamayo-Gamig",
+    "galaxy": "Euclid",
+    "ly_from_core": 991334,
+    "planet_coords": "+54.97, +72.36",
+    "glyphs": "3224686D36DA",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "Glass Soul-ξ",
+      "damage": 378.1,
+      "shield": 203.5,
+      "hyperdrive": 643.1,
+      "manoeuvrability": 460.7
+    },
+    "colours": "Orange hull with black panels, grey-silver trim, red V-slash nose with two red-orange eyes, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Fragment-αι.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [2, 8],
+      [2, 10],
+      [3, 5],
+      [3, 9]
+    ]
   }
 ]

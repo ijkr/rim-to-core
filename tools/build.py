@@ -189,6 +189,10 @@ def load_waypoints():
         unknown = [s for s in w.get("images", []) if s not in SHOT_LABELS]
         if unknown:
             problems.append(f"{where}: unknown shots {unknown}")
+        slots = w.get("supercharged_slots") or []
+        if any(len(cell) != 2 or not 1 <= cell[0] <= SLOT_ROWS or not 1 <= cell[1] <= SLOT_COLUMNS
+               for cell in slots) or len({tuple(cell) for cell in slots}) != len(slots):
+            problems.append(f"{where}: supercharged_slots {slots!r} must be distinct [row 1-{SLOT_ROWS}, column 1-{SLOT_COLUMNS}] pairs")
         bad_glyphs = set(w.get("glyphs") or "") - set(GLYPH_NAMES)
         if bad_glyphs:
             problems.append(f"{where}: bad glyphs {sorted(bad_glyphs)}")
@@ -218,6 +222,35 @@ def added_dates(waypoints):
             cwd=ROOT, capture_output=True, text=True).stdout.split()
         dates[w["wp"]] = datetime.fromisoformat(out[-1]) if out else now
     return dates
+
+
+SLOT_ROWS, SLOT_COLUMNS = 3, 10
+
+
+def slot_text(w):
+    """Where the supercharged slots sit, by row, e.g. 'row 2: 8, 10 · row 3: 5, 9'."""
+    rows = {}
+    for row, column in sorted(w.get("supercharged_slots") or []):
+        rows.setdefault(row, []).append(str(column))
+    return " · ".join(f"row {row}: {', '.join(columns)}" for row, columns in rows.items())
+
+
+def slot_grid(w, cell, gap, css_class):
+    """The top three rows of the technology grid as an SVG, supercharged slots lit."""
+    slots = {tuple(cell_) for cell_ in w.get("supercharged_slots") or []}
+    if not slots:
+        return ""
+    pitch = cell + gap
+    width, height = SLOT_COLUMNS * pitch - gap, SLOT_ROWS * pitch - gap
+    radius = max(1, cell // 5)
+    rects = "".join(
+        f'<rect class="{"slot-on" if (row, column) in slots else "slot"}" '
+        f'x="{(column - 1) * pitch}" y="{(row - 1) * pitch}" width="{cell}" height="{cell}" rx="{radius}"/>'
+        for row in range(1, SLOT_ROWS + 1) for column in range(1, SLOT_COLUMNS + 1)
+    )
+    label = escape(f"Supercharged slots: {slot_text(w)}")
+    return (f'<svg class="{css_class}" viewBox="-1 -1 {width + 2} {height + 2}" width="{width + 2}" '
+            f'height="{height + 2}" role="img" aria-label="{label}"><title>{label}</title>{rects}</svg>')
 
 
 def found_as(w):
@@ -286,9 +319,15 @@ def waypoint_card(w):
       <h3>{escape(w['system'])}</h3>
       <p class="card-ship">{escape(w['s_class']['name'])} <span class="class-change">{change}</span></p>
       <p class="card-data"><span>{number(w['ly_from_core'])} LY</span> <span>{jump}</span></p>
+      {card_slots(w)}
     </div>
   </a>
 </li>"""
+
+
+def card_slots(w):
+    grid = slot_grid(w, 7, 2, "slot-grid")
+    return f'<p class="card-slots">{grid}<span>Supercharged</span></p>' if grid else ""
 
 
 def index_html(waypoints):
@@ -386,7 +425,6 @@ def waypoint_html(w, previous, following):
         ("Planet coordinates", w["planet_coords"]),
         ("Ship as found", found),
         ("Name as found", found_as(w)),
-        ("Supercharged slots", w.get("supercharged")),
         ("S-class ship", s["name"]),
         ("Damage", s["damage"]),
         ("Shield", s["shield"]),
@@ -398,6 +436,12 @@ def waypoint_html(w, previous, following):
         for label, value in facts if value is not None
     )
     fact_rows = glyph_row(w["glyphs"]) + fact_rows
+    grid = slot_grid(w, 14, 4, "slot-grid slot-grid-large")
+    if grid or w.get("supercharged"):
+        layout = f'<dd class="slot-note">{escape(w["supercharged"])}</dd>' if w.get("supercharged") else ""
+        slot_row = f"<div><dt>Supercharged slots</dt><dd>{grid}</dd>{layout}</div>"
+        marker = "<div><dt>S-class ship</dt>"
+        fact_rows = fact_rows.replace(marker, slot_row + "\n" + marker, 1)
     hero = hero_shot(w)
     shots = [hero] + [shot for shot in w["images"] if shot != hero]
     figures = []
@@ -462,6 +506,7 @@ def waypoint_readme(w):
         f"| Ship as found | {found_label(w['found'])} |",
         f"| S-class ship | {w['s_class']['name']} |",
         f"| S-class stats | {s_class_stats(w['s_class'])} |",
+        f"| Supercharged slots | {slot_text(w) or '–'} |",
         "",
     ]
     if w["glyphs"] and w["glyphs"][0] == "?":

@@ -10,6 +10,7 @@
 | Ship as found | C-class, 34+24 slots |
 | S-class ship | ρ-Reforged |
 | S-class stats | Damage 334.7 · Shield 192.5 · Hyperdrive 644.6 · Manoeuvrability 448.9 |
+| Supercharged slots | row 1: 5, 6, 7 · row 2: 4 |
 
 > Found as Fragment-δυ.
 

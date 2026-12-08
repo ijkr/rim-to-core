@@ -10,6 +10,7 @@
 | Ship as found | C-class, 38+27 slots |
 | S-class ship | υ-Purged |
 | S-class stats | Damage 424.0 · Shield 196.1 · Hyperdrive 641.1 · Manoeuvrability 469.2 |
+| Supercharged slots | row 1: 4 · row 2: 3, 8, 10 |
 
 > Found as Salvaged-D-N38/32B.
 
