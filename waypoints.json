@@ -2612,5 +2612,113 @@
     "main_colour": "Orange",
     "structure": "x-type",
     "supercharged": "2 together, 2 apart"
+  },
+  {
+    "wp": 79,
+    "system": "Nisepp-Ixund",
+    "galaxy": "Euclid",
+    "ly_from_core": 997371,
+    "planet_coords": "+4.15, +82.05",
+    "glyphs": "40B8686DE6E5",
+    "found": {
+      "class": "B",
+      "slots": "35+24"
+    },
+    "s_class": {
+      "name": "π-Hope",
+      "damage": 386.4,
+      "shield": 195.3,
+      "hyperdrive": 647.5,
+      "manoeuvrability": 456.6
+    },
+    "colours": "Orange hull with black and dark grey panels, white-silver wing, glowing red V-slash nose, red-tipped antennae, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Blessed-σ.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "Scattered"
+  },
+  {
+    "wp": 80,
+    "system": "Swickwar",
+    "galaxy": "Euclid",
+    "ly_from_core": 995355,
+    "planet_coords": "-43.11, +34.36",
+    "glyphs": "5082686DA6E2",
+    "found": {
+      "class": "C",
+      "slots": "33+23"
+    },
+    "s_class": {
+      "name": "Hunter-T-O13",
+      "damage": 336.6,
+      "shield": 202.1,
+      "hyperdrive": 647.0,
+      "manoeuvrability": 462.1
+    },
+    "colours": "Black hull with dark grey panels, yellow-gold wing and top plates, glowing red nose slash, red lights, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Shard-γ.",
+    "main_colour": "Black",
+    "structure": "x-type",
+    "supercharged": "Scattered"
+  },
+  {
+    "wp": 81,
+    "system": "Higariwo",
+    "galaxy": "Euclid",
+    "ly_from_core": 993391,
+    "planet_coords": "-49.75, -23.03",
+    "glyphs": "3129686D76DE",
+    "found": {
+      "class": "B",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "ζ-Fire",
+      "damage": 418.6,
+      "shield": 190.7,
+      "hyperdrive": 646.1,
+      "manoeuvrability": 488.7
+    },
+    "colours": "Yellow-lime hull with black panels, mint-green wing and top plates, red nose slash and red lights, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ω-Shard.",
+    "main_colour": "Yellow",
+    "structure": "x-type",
+    "supercharged": "3 in an L plus 1 apart"
   }
 ]

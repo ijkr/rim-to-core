@@ -83,5 +83,8 @@ logged one waypoint at a time.
 | [76](wp76/) | Binomic-IAF | 1,003,414 | 2,056 | B-class, 37+26 slots | Crimson-γ |
 | [77](wp77/) | Hetska | 1,001,346 | 2,068 | C-class, 34+24 slots | ρ-Reforged |
 | [78](wp78/) | Muforme-Valb | 999,317 | 2,029 | A-class, 39+28 slots | ε-Fragment |
+| [79](wp79/) | Nisepp-Ixund | 997,371 | 1,946 | B-class, 35+24 slots | π-Hope |
+| [80](wp80/) | Swickwar | 995,355 | 2,016 | C-class, 33+23 slots | Hunter-T-O13 |
+| [81](wp81/) | Higariwo | 993,391 | 1,964 | B-class, 39+27 slots | ζ-Fire |
 
 Data lives in [`waypoints.json`](waypoints.json).

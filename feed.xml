@@ -5,8 +5,32 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-07T18:55:12+11:00</updated>
+  <updated>2026-12-08T08:53:02+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 81: Higariwo</title>
+    <link href="https://rimtocore.pelicanism.com/wp81/"/>
+    <id>https://rimtocore.pelicanism.com/wp81/</id>
+    <updated>2026-12-08T08:53:02+00:00</updated>
+    <summary>The ζ-Fire at Higariwo, 993,391 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp81/wp81_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ζ-Fire at Higariwo&quot;&gt;&lt;/p&gt;&lt;p&gt;993,391 LY from the core, 1,964 LY closer. Found B-class, 39+27 slots, upgraded to S-class as the ζ-Fire.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 80: Swickwar</title>
+    <link href="https://rimtocore.pelicanism.com/wp80/"/>
+    <id>https://rimtocore.pelicanism.com/wp80/</id>
+    <updated>2026-12-08T08:53:02+00:00</updated>
+    <summary>The Hunter-T-O13 at Swickwar, 995,355 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp80/wp80_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Hunter-T-O13 at Swickwar&quot;&gt;&lt;/p&gt;&lt;p&gt;995,355 LY from the core, 2,016 LY closer. Found C-class, 33+23 slots, upgraded to S-class as the Hunter-T-O13.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 79: Nisepp-Ixund</title>
+    <link href="https://rimtocore.pelicanism.com/wp79/"/>
+    <id>https://rimtocore.pelicanism.com/wp79/</id>
+    <updated>2026-12-08T08:53:02+00:00</updated>
+    <summary>The π-Hope at Nisepp-Ixund, 997,371 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp79/wp79_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: π-Hope at Nisepp-Ixund&quot;&gt;&lt;/p&gt;&lt;p&gt;997,371 LY from the core, 1,946 LY closer. Found B-class, 35+24 slots, upgraded to S-class as the π-Hope.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 78: Muforme-Valb</title>
     <link href="https://rimtocore.pelicanism.com/wp78/"/>
@@ -222,29 +246,5 @@
     <updated>2026-12-03T08:24:06+11:00</updated>
     <summary>The λ-Remnant at Agby, 1,048,936 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp52/wp52_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: λ-Remnant at Agby&quot;&gt;&lt;/p&gt;&lt;p&gt;1,048,936 LY from the core, 1,983 LY closer. Found C-class, 32+22 slots, upgraded to S-class as the λ-Remnant.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 51: Oukous</title>
-    <link href="https://rimtocore.pelicanism.com/wp51/"/>
-    <id>https://rimtocore.pelicanism.com/wp51/</id>
-    <updated>2026-12-03T08:24:06+11:00</updated>
-    <summary>The Blessed-δξ at Oukous, 1,050,919 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp51/wp51_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Blessed-δξ at Oukous&quot;&gt;&lt;/p&gt;&lt;p&gt;1,050,919 LY from the core, 1,978 LY closer. Found B-class, 39+27 slots, upgraded to S-class as the Blessed-δξ.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 50: Iinals XIV</title>
-    <link href="https://rimtocore.pelicanism.com/wp50/"/>
-    <id>https://rimtocore.pelicanism.com/wp50/</id>
-    <updated>2026-12-02T16:49:56+11:00</updated>
-    <summary>The ε-Burned at Iinals XIV, 1,052,897 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp50/wp50_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ε-Burned at Iinals XIV&quot;&gt;&lt;/p&gt;&lt;p&gt;1,052,897 LY from the core, 1,966 LY closer. Found C-class, 36+25 slots, upgraded to S-class as the ε-Burned.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 49: Rodupapsk</title>
-    <link href="https://rimtocore.pelicanism.com/wp49/"/>
-    <id>https://rimtocore.pelicanism.com/wp49/</id>
-    <updated>2026-12-02T16:49:56+11:00</updated>
-    <summary>The ξ-Glass Soul at Rodupapsk, 1,054,863 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp49/wp49_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ξ-Glass Soul at Rodupapsk&quot;&gt;&lt;/p&gt;&lt;p&gt;1,054,863 LY from the core, 1,945 LY closer. Found A-class, 38+27 slots, upgraded to S-class as the ξ-Glass Soul.&lt;/p&gt;</content>
   </entry>
 </feed>
