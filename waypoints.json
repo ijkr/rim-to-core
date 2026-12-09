@@ -3247,5 +3247,215 @@
       [3, 5],
       [3, 9]
     ]
+  },
+  {
+    "wp": 83,
+    "system": "Gogwach IV",
+    "galaxy": "Euclid",
+    "ly_from_core": 989415,
+    "planet_coords": "-18.82, -171.71",
+    "glyphs": "30D5676D06D7",
+    "found": {
+      "class": "B",
+      "slots": "38+26"
+    },
+    "s_class": {
+      "name": "Flame-ρπ",
+      "damage": 342.0,
+      "shield": 195.1,
+      "hyperdrive": 657.5,
+      "manoeuvrability": 453.6
+    },
+    "colours": "Black hull, dark grey panels, red nose slash with small red eyes, red lights, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as β-Flame.",
+    "main_colour": "Black",
+    "structure": "x-type",
+    "supercharged": "Spread along row 2",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 3],
+      [2, 7],
+      [2, 9]
+    ]
+  },
+  {
+    "wp": 84,
+    "system": "Oogism VIII",
+    "galaxy": "Euclid",
+    "ly_from_core": 987403,
+    "planet_coords": "-33.15, -133.05",
+    "glyphs": "31DD676CD6D3",
+    "found": {
+      "class": "C",
+      "slots": "35+24"
+    },
+    "s_class": {
+      "name": "Shard-λ",
+      "damage": 371.9,
+      "shield": 203.8,
+      "hyperdrive": 652.4,
+      "manoeuvrability": 484.5
+    },
+    "colours": "Black hull, dark grey panels, white-silver underside and wing plates, red nose slash and red lights, red-tipped wing pods, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as β-Aeron.",
+    "main_colour": "Black",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 4],
+      [3, 5],
+      [3, 8]
+    ]
+  },
+  {
+    "wp": 85,
+    "system": "Kehbaat-Anno",
+    "galaxy": "Euclid",
+    "ly_from_core": 985353,
+    "planet_coords": "-40.82, -102.05",
+    "glyphs": "407B676C96D0",
+    "found": {
+      "class": "B",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Reborn-κδ",
+      "damage": 346.3,
+      "shield": 205.1,
+      "hyperdrive": 637.3,
+      "manoeuvrability": 471.8
+    },
+    "colours": "Black hull, dark grey panels, salmon-coral wings and top plates, red nose slash, red lights, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ρ-Hunter.",
+    "main_colour": "Black",
+    "structure": "horizontal",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 9],
+      [3, 2],
+      [3, 3]
+    ]
+  },
+  {
+    "wp": 86,
+    "system": "Eokaiz",
+    "galaxy": "Euclid",
+    "ly_from_core": 983305,
+    "planet_coords": "-70.67, -85.27",
+    "glyphs": "5216676C56CC",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "ο-Atlas-Fire",
+      "damage": 420.3,
+      "shield": 193.2,
+      "hyperdrive": 640.2,
+      "manoeuvrability": 494.3
+    },
+    "colours": "Red hull, black panels, orange-salmon wings, red nose slash, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ρ-Salvaged.",
+    "main_colour": "Red",
+    "structure": "horizontal",
+    "supercharged": "2 stacked pairs",
+    "supercharged_slots": [
+      [1, 10],
+      [2, 4],
+      [2, 10],
+      [3, 4]
+    ]
+  },
+  {
+    "wp": 87,
+    "system": "Akoganoy",
+    "galaxy": "Euclid",
+    "ly_from_core": 981467,
+    "planet_coords": "-60.32, -79.65",
+    "glyphs": "60A2666C26C9",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Crimson-δπ",
+      "damage": 356.4,
+      "shield": 189.1,
+      "hyperdrive": 660.6,
+      "manoeuvrability": 442.9
+    },
+    "colours": "Red hull, white-silver panels, black accents, red nose slash, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as σ-Glass Soul.",
+    "main_colour": "Red",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 3],
+      [1, 5],
+      [2, 1],
+      [2, 10]
+    ]
   }
 ]

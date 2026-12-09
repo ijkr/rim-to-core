@@ -87,5 +87,10 @@ logged one waypoint at a time.
 | [80](wp80/) | Swickwar | 995,355 | 2,016 | C-class, 33+23 slots | Hunter-T-O13 |
 | [81](wp81/) | Higariwo | 993,391 | 1,964 | B-class, 39+27 slots | ζ-Fire |
 | [82](wp82/) | Lamayo-Gamig | 991,334 | 2,057 | A-class, 40+28 slots | Glass Soul-ξ |
+| [83](wp83/) | Gogwach IV | 989,415 | 1,919 | B-class, 38+26 slots | Flame-ρπ |
+| [84](wp84/) | Oogism VIII | 987,403 | 2,012 | C-class, 35+24 slots | Shard-λ |
+| [85](wp85/) | Kehbaat-Anno | 985,353 | 2,050 | B-class, 32+22 slots | Reborn-κδ |
+| [86](wp86/) | Eokaiz | 983,305 | 2,048 | A-class, 40+28 slots | ο-Atlas-Fire |
+| [87](wp87/) | Akoganoy | 981,467 | 1,838 | C-class, 32+22 slots | Crimson-δπ |
 
 Data lives in [`waypoints.json`](waypoints.json).
