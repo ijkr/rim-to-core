@@ -97,5 +97,8 @@ logged one waypoint at a time.
 | [90](wp90/) | Tosend-Elyk | 975,665 | 2,009 | A-class, 40+28 slots | Atlas-Fire-να |
 | [91](wp91/) | Arnyaga | 973,754 | 1,911 | C-class, 39+28 slots | Hunter-C47-27J/F |
 | [92](wp92/) | Okhmand | 972,144 | 1,610 | C-class, 35+24 slots | κ-Fragment |
+| [93](wp93/) | Hyperit-Slet XV | 970,255 | 1,889 | B-class, 38+26 slots | Salvaged-4/8/C36 |
+| [94](wp94/) | Duhshy-Rumaz | 968,487 | 1,768 | C-class, 36+25 slots | Hope-α |
+| [95](wp95/) | Haxinleu | 966,455 | 2,032 | C-class, 33+22 slots | Recovered-εv |
 
 Data lives in [`waypoints.json`](waypoints.json).

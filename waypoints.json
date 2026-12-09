@@ -3666,5 +3666,131 @@
       [2, 4],
       [3, 5]
     ]
+  },
+  {
+    "wp": 93,
+    "system": "Hyperit-Slet XV",
+    "galaxy": "Euclid",
+    "ly_from_core": 970255,
+    "planet_coords": "-55.80, +148.74",
+    "glyphs": "40A8656AE6B6",
+    "found": {
+      "class": "B",
+      "slots": "38+26"
+    },
+    "s_class": {
+      "name": "Salvaged-4/8/C36",
+      "damage": 387.0,
+      "shield": 204.6,
+      "hyperdrive": 647.0,
+      "manoeuvrability": 464.6
+    },
+    "colours": "Orange hull and wings, black nose and rear, red zig-zag nose slash, white-silver spine and underside, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Flameborn-17Y/F-7G.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 6],
+      [2, 7],
+      [3, 5],
+      [3, 7]
+    ]
+  },
+  {
+    "wp": 94,
+    "system": "Duhshy-Rumaz",
+    "galaxy": "Euclid",
+    "ly_from_core": 968487,
+    "planet_coords": "+12.59, +155.58",
+    "glyphs": "607C656AA6B3",
+    "found": {
+      "class": "C",
+      "slots": "36+25"
+    },
+    "s_class": {
+      "name": "Hope-α",
+      "damage": 360.1,
+      "shield": 195.2,
+      "hyperdrive": 655.7,
+      "manoeuvrability": 474.8
+    },
+    "colours": "Yellow-gold hull with blue panels, black nose and rear, red nose slash, red eyes",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as θ-Purged.",
+    "main_colour": "Yellow",
+    "structure": "boxed",
+    "supercharged": "2 side-by-side pairs",
+    "supercharged_slots": [
+      [2, 4],
+      [2, 5],
+      [3, 8],
+      [3, 9]
+    ]
+  },
+  {
+    "wp": 95,
+    "system": "Haxinleu",
+    "galaxy": "Euclid",
+    "ly_from_core": 966455,
+    "planet_coords": "-22.97, +158.95",
+    "glyphs": "620B646A76AF",
+    "found": {
+      "class": "C",
+      "slots": "33+22"
+    },
+    "s_class": {
+      "name": "Recovered-εv",
+      "damage": 390.9,
+      "shield": 193.9,
+      "hyperdrive": 647.5,
+      "manoeuvrability": 474.1
+    },
+    "colours": "Black hull, mint-teal wings and thrusters, red nose slash with red Y emblem, red eyes",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Flame-βx.",
+    "main_colour": "Black",
+    "structure": "folding",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 8],
+      [2, 2],
+      [2, 6],
+      [3, 2]
+    ]
   }
 ]
