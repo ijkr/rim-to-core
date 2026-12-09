@@ -3457,5 +3457,214 @@
       [2, 1],
       [2, 10]
     ]
+  },
+  {
+    "wp": 88,
+    "system": "Gatyabrs",
+    "galaxy": "Euclid",
+    "ly_from_core": 979445,
+    "planet_coords": "-30.43, +16.14",
+    "glyphs": "4061666BE6C6",
+    "found": {
+      "class": "C",
+      "slots": "33+22"
+    },
+    "s_class": {
+      "name": "Burned-S/L",
+      "damage": 344.8,
+      "shield": 194.8,
+      "hyperdrive": 655.2,
+      "manoeuvrability": 446.6
+    },
+    "colours": "Orange hull, white-silver wings, black nose with red V-slash, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Hope-θτ.",
+    "main_colour": "Orange",
+    "structure": "boxed",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 9],
+      [2, 2],
+      [2, 6],
+      [3, 10]
+    ]
+  },
+  {
+    "wp": 89,
+    "system": "Gobunsu-Uykin",
+    "galaxy": "Euclid",
+    "ly_from_core": 977674,
+    "planet_coords": "+11.92, +60.41",
+    "glyphs": "30BB656BB6C3",
+    "found": {
+      "class": "B",
+      "slots": "36+25"
+    },
+    "s_class": {
+      "name": "Remnant-18Q-U88",
+      "damage": 326.2,
+      "shield": 189.7,
+      "hyperdrive": 649.9,
+      "manoeuvrability": 461.5
+    },
+    "colours": "Black hull, coral-salmon wings and top spine, red nose slash and trim, orange nose lights, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Burned-JJ4/Q-G.",
+    "main_colour": "Black",
+    "structure": "horizontal",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 3],
+      [1, 4],
+      [2, 6],
+      [3, 7]
+    ]
+  },
+  {
+    "wp": 90,
+    "system": "Tosend-Elyk",
+    "galaxy": "Euclid",
+    "ly_from_core": 975665,
+    "planet_coords": "+16.65, -173.36",
+    "glyphs": "21CB656B76BF",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "Atlas-Fire-να",
+      "damage": 386.5,
+      "shield": 205.6,
+      "hyperdrive": 645.6,
+      "manoeuvrability": 448.9
+    },
+    "colours": "Orange hull, black nose and rear, red nose slash, red eyes, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Glass Soul-τθ.",
+    "main_colour": "Orange",
+    "structure": "boxed",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 10],
+      [3, 1],
+      [3, 2]
+    ]
+  },
+  {
+    "wp": 91,
+    "system": "Arnyaga",
+    "galaxy": "Euclid",
+    "ly_from_core": 973754,
+    "planet_coords": "-39.72, +126.65",
+    "glyphs": "20E7656B46BC",
+    "found": {
+      "class": "C",
+      "slots": "39+28"
+    },
+    "s_class": {
+      "name": "Hunter-C47-27J/F",
+      "damage": 357.2,
+      "shield": 193.7,
+      "hyperdrive": 637.6,
+      "manoeuvrability": 467.9
+    },
+    "colours": "Red hull, white-silver wings, black core, red Y-shaped nose emblem, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Fragment-μ.",
+    "main_colour": "Red",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 4],
+      [1, 7],
+      [2, 3],
+      [2, 9]
+    ]
+  },
+  {
+    "wp": 92,
+    "system": "Okhmand",
+    "galaxy": "Euclid",
+    "ly_from_core": 972144,
+    "planet_coords": "-0.42, +172.70",
+    "glyphs": "402E656B16B9",
+    "found": {
+      "class": "C",
+      "slots": "35+24"
+    },
+    "s_class": {
+      "name": "κ-Fragment",
+      "damage": 347.3,
+      "shield": 192.8,
+      "hyperdrive": 635.7,
+      "manoeuvrability": 432.5
+    },
+    "colours": "Orange hull, black core, red nose slash, red eyes, magenta thrusters",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as κ-Fire.",
+    "main_colour": "Orange",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 2],
+      [1, 6],
+      [2, 4],
+      [3, 5]
+    ]
   }
 ]

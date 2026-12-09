@@ -92,5 +92,10 @@ logged one waypoint at a time.
 | [85](wp85/) | Kehbaat-Anno | 985,353 | 2,050 | B-class, 32+22 slots | Reborn-κδ |
 | [86](wp86/) | Eokaiz | 983,305 | 2,048 | A-class, 40+28 slots | ο-Atlas-Fire |
 | [87](wp87/) | Akoganoy | 981,467 | 1,838 | C-class, 32+22 slots | Crimson-δπ |
+| [88](wp88/) | Gatyabrs | 979,445 | 2,022 | C-class, 33+22 slots | Burned-S/L |
+| [89](wp89/) | Gobunsu-Uykin | 977,674 | 1,771 | B-class, 36+25 slots | Remnant-18Q-U88 |
+| [90](wp90/) | Tosend-Elyk | 975,665 | 2,009 | A-class, 40+28 slots | Atlas-Fire-να |
+| [91](wp91/) | Arnyaga | 973,754 | 1,911 | C-class, 39+28 slots | Hunter-C47-27J/F |
+| [92](wp92/) | Okhmand | 972,144 | 1,610 | C-class, 35+24 slots | κ-Fragment |
 
 Data lives in [`waypoints.json`](waypoints.json).
