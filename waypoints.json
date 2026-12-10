@@ -4002,5 +4002,131 @@
       [3, 1],
       [3, 6]
     ]
+  },
+  {
+    "wp": 101,
+    "system": "Oanseo-Fulia XVII",
+    "galaxy": "Euclid",
+    "ly_from_core": 954619,
+    "planet_coords": "-5.78, -113.81",
+    "glyphs": "322D6369269A",
+    "found": {
+      "class": "B",
+      "slots": "37+25"
+    },
+    "s_class": {
+      "name": "Crimson-v",
+      "damage": 399.7,
+      "shield": 197.2,
+      "hyperdrive": 652.5,
+      "manoeuvrability": 457.3
+    },
+    "colours": "Orange-gold hull, dark teal-green wings, black nose with red circle emblem",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Shard-F80/K/76U.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "3 in an L plus 1 apart",
+    "supercharged_slots": [
+      [1, 8],
+      [2, 6],
+      [2, 8],
+      [2, 9]
+    ]
+  },
+  {
+    "wp": 102,
+    "system": "Lilyonk-Yelen VI",
+    "galaxy": "Euclid",
+    "ly_from_core": 952601,
+    "planet_coords": "-74.29, -160.12",
+    "glyphs": "31D06368E697",
+    "found": {
+      "class": "C",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "Crimson-κσ",
+      "damage": 364.2,
+      "shield": 202.9,
+      "hyperdrive": 633.7,
+      "manoeuvrability": 487.3
+    },
+    "colours": "Golden-yellow hull, teal wings and spine, black nose with red V emblem",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Reborn-ωμ.",
+    "main_colour": "Yellow",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 9],
+      [2, 6],
+      [3, 1],
+      [3, 4]
+    ]
+  },
+  {
+    "wp": 103,
+    "system": "Avitsii X",
+    "galaxy": "Euclid",
+    "ly_from_core": 950635,
+    "planet_coords": "-15.60, +115.21",
+    "glyphs": "20856368A694",
+    "found": {
+      "class": "B",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "Flame-οψ",
+      "damage": 429.6,
+      "shield": 191.6,
+      "hyperdrive": 635.5,
+      "manoeuvrability": 459.5
+    },
+    "colours": "Crimson-red hull, black nose and pods, white striping",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Recovered-σκ.",
+    "main_colour": "Red",
+    "structure": "horizontal",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 6],
+      [2, 2],
+      [2, 6],
+      [2, 9]
+    ]
   }
 ]

@@ -105,5 +105,8 @@ logged one waypoint at a time.
 | [98](wp98/) | Rubritu-Etch | 960,586 | 1,807 | A-class, 39+27 slots | β-Crimson |
 | [99](wp99/) | Rogopotk | 958,610 | 1,976 | C-class, 32+22 slots | Hunter-vσ |
 | [100](wp100/) | Ninkomm III | 956,616 | 1,994 | C-class, 35+24 slots | Hope-xα |
+| [101](wp101/) | Oanseo-Fulia XVII | 954,619 | 1,997 | B-class, 37+25 slots | Crimson-v |
+| [102](wp102/) | Lilyonk-Yelen VI | 952,601 | 2,018 | C-class, 37+26 slots | Crimson-κσ |
+| [103](wp103/) | Avitsii X | 950,635 | 1,966 | B-class, 37+26 slots | Flame-οψ |
 
 Data lives in [`waypoints.json`](waypoints.json).
