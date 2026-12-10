@@ -263,8 +263,9 @@ def other_note(w):
     return None if found_as(w) else w.get("notes")
 
 
-def site_page(title, description, root, body, path="", image=None):
+def site_page(title, description, root, body, path="", image=None, scripts=()):
     url = f"{SITE}/{path}"
+    extra_scripts = "".join(f'<script src="{root}assets/{name}" defer></script>\n' for name in scripts)
     image_tags = (f'<meta property="og:image" content="{SITE}/{image}">\n'
                   f'<meta property="og:image:alt" content="{escape(description)}">\n') if image else ""
     return f"""<!doctype html>
@@ -300,7 +301,7 @@ def site_page(title, description, root, body, path="", image=None):
   </div>
 </div>
 <script src="{root}assets/consent.js" data-gtm-id="{GTM_ID}" defer></script>
-</body>
+{extra_scripts}</body>
 </html>
 """
 
@@ -311,7 +312,7 @@ def waypoint_card(w):
     jump = f"+{number(w['jump_ly'])} LY" if w["jump_ly"] else "Start"
     card_class = "card card-highlight" if w.get("highlight") else "card"
     badge = f'<p class="badge">★ {escape(highlight_label(w))}</p>' if w.get("highlight") else ""
-    return f"""<li>
+    return f"""<li{card_data(w)}>
   <a class="{card_class}" href="{slug}/">
     <img src="{slug}/{slug}_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -323,6 +324,60 @@ def waypoint_card(w):
     </div>
   </a>
 </li>"""
+
+
+def card_data(w):
+    """Values the sort and filter controls on the home page read."""
+    s, found = w["s_class"], w["found"]
+    slots = sum(int(n) for n in found["slots"].split("+")) if found.get("slots") else 0
+    values = {
+        "wp": w["wp"], "damage": s["damage"], "shield": s["shield"],
+        "hyperdrive": s["hyperdrive"], "manoeuvrability": s["manoeuvrability"],
+        "jump": w["jump_ly"] or 0, "slots": slots, "class": found["class"] or "S",
+        "colour": w.get("main_colour") or "", "shape": w.get("structure") or "",
+    }
+    return "".join(f' data-{key}="{escape(str(value))}"' for key, value in values.items())
+
+
+def sort_tools(waypoints):
+    """Sort and filter controls for the cards. Hidden until assets/cards.js runs."""
+    def options(pairs):
+        return "".join(f'<option value="{escape(v)}">{escape(label)}</option>' for v, label in pairs)
+
+    def counted(key, values):
+        return [(v, f"{label} ({sum(1 for w in waypoints if key(w) == v)})")
+                for v, label in values if any(key(w) == v for w in waypoints)]
+
+    classes = counted(lambda w: w["found"]["class"] or "S", [(c, f"{c}-class") for c in "SABC"])
+    colours = counted(lambda w: w.get("main_colour"), [(n, n) for n, _ in COLOURS])
+    shapes = counted(lambda w: w.get("structure"), [(k, label) for k, label, _ in STRUCTURES])
+    sorts = [("wp", "Waypoint"), ("damage", "Damage potential"), ("shield", "Shield strength"),
+             ("hyperdrive", "Hyperdrive range"), ("manoeuvrability", "Manoeuvrability"),
+             ("jump", "Jump distance"), ("slots", "Slots as found")]
+    return f"""<form class="card-tools" id="card-tools" hidden>
+      <div class="tool">
+        <label for="sort-by">Sort by</label>
+        <div class="tool-pair">
+          <select id="sort-by" name="sort">{options(sorts)}</select>
+          <button type="button" id="sort-order" class="order-button" data-order="desc" aria-describedby="sort-by">High to low</button>
+        </div>
+      </div>
+      <div class="tool">
+        <label for="filter-class">Class as found</label>
+        <select id="filter-class" name="class"><option value="">All</option>{options(classes)}</select>
+      </div>
+      <div class="tool">
+        <label for="filter-colour">Main colour</label>
+        <select id="filter-colour" name="colour"><option value="">All</option>{options(colours)}</select>
+      </div>
+      <div class="tool">
+        <label for="filter-shape">Shape</label>
+        <select id="filter-shape" name="shape"><option value="">All</option>{options(shapes)}</select>
+      </div>
+      <p class="tool-status"><span id="card-count" aria-live="polite"></span>
+        <button type="button" id="card-reset" class="link-button" hidden>Reset</button></p>
+    </form>
+    <p class="no-match" id="no-match" hidden>No ships match these filters.</p>"""
 
 
 def card_slots(w):
@@ -366,7 +421,8 @@ def index_html(waypoints):
     <h2 id="waypoints-heading">Waypoints</h2>
     <p class="legend"><span class="class-change">B &rarr; S</span> means the ship was B-class as found, then upgraded to S-class.
       <a class="stats-link" href="ships/">Ship stats: colours and shapes&nbsp;&rarr;</a></p>
-    <ol class="cards">
+    {sort_tools(waypoints)}
+    <ol class="cards" id="cards">
 {cards}
     </ol>
   </section>
@@ -376,7 +432,8 @@ def index_html(waypoints):
     {tip_button("after-waypoints")}
   </section>
 </main>"""
-    return site_page(SITE_TITLE, SITE_DESCRIPTION, "", body, "", f"{slug}/{slug}_{hero}.jpg")
+    return site_page(SITE_TITLE, SITE_DESCRIPTION, "", body, "", f"{slug}/{slug}_{hero}.jpg",
+                     scripts=("cards.js",))
 
 
 def hero_links(latest, waypoints):

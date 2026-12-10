@@ -100,5 +100,10 @@ logged one waypoint at a time.
 | [93](wp93/) | Hyperit-Slet XV | 970,255 | 1,889 | B-class, 38+26 slots | Salvaged-4/8/C36 |
 | [94](wp94/) | Duhshy-Rumaz | 968,487 | 1,768 | C-class, 36+25 slots | Hope-α |
 | [95](wp95/) | Haxinleu | 966,455 | 2,032 | C-class, 33+22 slots | Recovered-εv |
+| [96](wp96/) | Urgeli-Top | 964,385 | 2,070 | C-class, 35+24 slots | ι-Salvaged |
+| [97](wp97/) | Etwooler | 962,393 | 1,992 | C-class, 36+25 slots | Aeron-υ |
+| [98](wp98/) | Rubritu-Etch | 960,586 | 1,807 | A-class, 39+27 slots | β-Crimson |
+| [99](wp99/) | Rogopotk | 958,610 | 1,976 | C-class, 32+22 slots | Hunter-vσ |
+| [100](wp100/) | Ninkomm III | 956,616 | 1,994 | C-class, 35+24 slots | Hope-xα |
 
 Data lives in [`waypoints.json`](waypoints.json).

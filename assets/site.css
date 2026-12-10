@@ -235,6 +235,88 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
   font-variant-numeric: tabular-nums;
 }
 
+/* Home: sort and filter controls (shown by assets/cards.js) */
+.card-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 18px;
+  margin: 0 0 22px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.card-tools[hidden] { display: none; }
+
+.tool { display: flex; flex-direction: column; gap: 4px; }
+
+.tool label { color: var(--muted); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.02em; }
+
+.tool-pair { display: flex; gap: 6px; }
+
+.card-tools select,
+.order-button {
+  min-height: 38px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.95rem;
+}
+
+.card-tools select { padding-right: 28px; }
+
+.order-button { cursor: pointer; white-space: nowrap; }
+
+.order-button::after { content: " ↓"; color: var(--accent); }
+
+.order-button[data-order="asc"]::after { content: " ↑"; }
+
+.card-tools select:hover,
+.order-button:hover { border-color: var(--accent); }
+
+.tool-status {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 0 auto;
+  min-height: 38px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.tool-status .link-button { margin-top: 0; color: var(--accent); }
+
+.tool-status .link-button[hidden] { display: none; }
+
+.no-match { margin: 0 0 20px; color: var(--muted); }
+
+.cards > li[hidden] { display: none; }
+
+.card-stat { margin: 12px 0 0; font-size: 0.9rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.card-stat[hidden] { display: none; }
+
+.card-stat-bar {
+  display: block;
+  height: 4px;
+  margin-top: 5px;
+  border-radius: 2px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.card-stat-bar span { display: block; height: 100%; background: var(--accent); }
+
+@media (max-width: 640px) {
+  .tool { flex: 1 1 140px; }
+  .tool-status { margin-left: 0; }
+}
+
 /* Supercharged slots: the top three rows of the technology grid */
 .slot-grid { display: block; overflow: visible; }
 

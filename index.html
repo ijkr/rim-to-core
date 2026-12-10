@@ -11,7 +11,7 @@
 <meta property="og:title" content="Rim to Core">
 <meta property="og:description" content="A journey from the galactic rim to the core of Euclid in No Man&#x27;s Sky, logged one waypoint at a time.">
 <meta property="og:url" content="https://rimtocore.pelicanism.com/">
-<meta property="og:image" content="https://rimtocore.pelicanism.com/wp95/wp95_ground.jpg">
+<meta property="og:image" content="https://rimtocore.pelicanism.com/wp100/wp100_ground.jpg">
 <meta property="og:image:alt" content="A journey from the galactic rim to the core of Euclid in No Man&#x27;s Sky, logged one waypoint at a time.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/atom+xml" title="Rim to Core" href="feed.xml">
@@ -20,7 +20,7 @@
 </head>
 <body>
 <header class="hero">
-  <img class="hero-image" src="wp95/wp95_ground.jpg" width="1600" height="900" alt="On the ground: Recovered-εv at Haxinleu">
+  <img class="hero-image" src="wp100/wp100_ground.jpg" width="1600" height="900" alt="On the ground: Hope-xα at Ninkomm III">
   <div class="hero-text">
     <h1>Rim to Core</h1>
     <p class="lede">A journey from the galactic rim to the core of Euclid in No Man&#x27;s Sky, logged one waypoint at a time.</p>
@@ -28,27 +28,111 @@
       <a class="tip-button" href="https://ko-fi.com/pelicanism" target="_blank" rel="noopener noreferrer" data-placement="hero">Fuel the journey <span aria-hidden="true">☕</span><span class="visually-hidden"> – tip on Ko-fi (opens in a new tab)</span></a>
       <p class="tip-note">Every tip helps me keep hunting Sentinel ships toward the core. A$1 is plenty. <span class="tip-ease">Optional, takes a few seconds, no sign-up needed.</span></p>
     </div>
-    <a class="latest" href="wp95/">Latest: Haxinleu&nbsp;&rarr;</a> <a class="latest" href="wp46/">4 supercharged slots: Hetian-Sos&nbsp;&rarr;</a> <a class="latest" href="wp42/">Best find so far: Itabentv&nbsp;&rarr;</a>
+    <a class="latest" href="wp100/">Latest: Ninkomm III&nbsp;&rarr;</a> <a class="latest" href="wp46/">4 supercharged slots: Hetian-Sos&nbsp;&rarr;</a> <a class="latest" href="wp42/">Best find so far: Itabentv&nbsp;&rarr;</a>
   </div>
 </header>
 <main class="page">
   <section class="progress" aria-label="Journey progress">
     <dl class="stats">
-      <div><dt>Waypoints</dt><dd>95</dd></div>
-      <div><dt>Travelled</dt><dd>190,990 LY</dd></div>
-      <div><dt>To the core</dt><dd>966,455 LY</dd></div>
+      <div><dt>Waypoints</dt><dd>100</dd></div>
+      <div><dt>Travelled</dt><dd>200,829 LY</dd></div>
+      <div><dt>To the core</dt><dd>956,616 LY</dd></div>
     </dl>
-    <div class="track" role="img" aria-label="16.5 percent of the way to the core">
-      <span class="track-fill" style="width: 16.50%"></span>
+    <div class="track" role="img" aria-label="17.4 percent of the way to the core">
+      <span class="track-fill" style="width: 17.35%"></span>
     </div>
-    <p class="track-labels"><span>Rim</span> <span>16.5%</span> <span>Core</span></p>
+    <p class="track-labels"><span>Rim</span> <span>17.4%</span> <span>Core</span></p>
   </section>
   <section aria-labelledby="waypoints-heading">
     <h2 id="waypoints-heading">Waypoints</h2>
     <p class="legend"><span class="class-change">B &rarr; S</span> means the ship was B-class as found, then upgraded to S-class.
       <a class="stats-link" href="ships/">Ship stats: colours and shapes&nbsp;&rarr;</a></p>
-    <ol class="cards">
-<li>
+    <form class="card-tools" id="card-tools" hidden>
+      <div class="tool">
+        <label for="sort-by">Sort by</label>
+        <div class="tool-pair">
+          <select id="sort-by" name="sort"><option value="wp">Waypoint</option><option value="damage">Damage potential</option><option value="shield">Shield strength</option><option value="hyperdrive">Hyperdrive range</option><option value="manoeuvrability">Manoeuvrability</option><option value="jump">Jump distance</option><option value="slots">Slots as found</option></select>
+          <button type="button" id="sort-order" class="order-button" data-order="desc" aria-describedby="sort-by">High to low</button>
+        </div>
+      </div>
+      <div class="tool">
+        <label for="filter-class">Class as found</label>
+        <select id="filter-class" name="class"><option value="">All</option><option value="A">A-class (18)</option><option value="B">B-class (28)</option><option value="C">C-class (54)</option></select>
+      </div>
+      <div class="tool">
+        <label for="filter-colour">Main colour</label>
+        <select id="filter-colour" name="colour"><option value="">All</option><option value="Orange">Orange (27)</option><option value="Black">Black (26)</option><option value="Green">Green (10)</option><option value="Yellow">Yellow (9)</option><option value="Red">Red (12)</option><option value="White">White (9)</option><option value="Blue">Blue (7)</option></select>
+      </div>
+      <div class="tool">
+        <label for="filter-shape">Shape</label>
+        <select id="filter-shape" name="shape"><option value="">All</option><option value="horizontal">Flat blades (36)</option><option value="x-type">Swept-back blades (29)</option><option value="folding">Turbine drums (14)</option><option value="boxed">Boxed (13)</option><option value="upright">Upright blades (8)</option></select>
+      </div>
+      <p class="tool-status"><span id="card-count" aria-live="polite"></span>
+        <button type="button" id="card-reset" class="link-button" hidden>Reset</button></p>
+    </form>
+    <p class="no-match" id="no-match" hidden>No ships match these filters.</p>
+    <ol class="cards" id="cards">
+<li data-wp="100" data-damage="341.0" data-shield="201.5" data-hyperdrive="646.4" data-manoeuvrability="470.8" data-jump="1994" data-slots="59" data-class="C" data-colour="Green" data-shape="horizontal">
+  <a class="card" href="wp100/">
+    <img src="wp100/wp100_thumb.jpg" width="640" height="360" loading="lazy" alt="">
+    <div class="card-body">
+      <p class="card-number">Waypoint 100</p>
+      <h3>Ninkomm III</h3>
+      <p class="card-ship">Hope-xα <span class="class-change">C &rarr; S</span></p>
+      <p class="card-data"><span>956,616 LY</span> <span>+1,994 LY</span></p>
+      <div class="card-slots"><svg class="slot-grid" viewBox="-1 -1 149 44" width="149" height="44" role="img" aria-label="Supercharged slots: row 2: 1, 4 · row 3: 1, 6"><title>Supercharged slots: row 2: 1, 4 · row 3: 1, 6</title><rect class="slot" x="0" y="0" width="12" height="12" rx="2"/><rect class="slot" x="15" y="0" width="12" height="12" rx="2"/><rect class="slot" x="30" y="0" width="12" height="12" rx="2"/><rect class="slot" x="45" y="0" width="12" height="12" rx="2"/><rect class="slot" x="60" y="0" width="12" height="12" rx="2"/><rect class="slot" x="75" y="0" width="12" height="12" rx="2"/><rect class="slot" x="90" y="0" width="12" height="12" rx="2"/><rect class="slot" x="105" y="0" width="12" height="12" rx="2"/><rect class="slot" x="120" y="0" width="12" height="12" rx="2"/><rect class="slot" x="135" y="0" width="12" height="12" rx="2"/><rect class="slot-on" x="0" y="15" width="12" height="12" rx="2"/><rect class="slot" x="15" y="15" width="12" height="12" rx="2"/><rect class="slot" x="30" y="15" width="12" height="12" rx="2"/><rect class="slot-on" x="45" y="15" width="12" height="12" rx="2"/><rect class="slot" x="60" y="15" width="12" height="12" rx="2"/><rect class="slot" x="75" y="15" width="12" height="12" rx="2"/><rect class="slot" x="90" y="15" width="12" height="12" rx="2"/><rect class="slot" x="105" y="15" width="12" height="12" rx="2"/><rect class="slot" x="120" y="15" width="12" height="12" rx="2"/><rect class="slot" x="135" y="15" width="12" height="12" rx="2"/><rect class="slot-on" x="0" y="30" width="12" height="12" rx="2"/><rect class="slot" x="15" y="30" width="12" height="12" rx="2"/><rect class="slot" x="30" y="30" width="12" height="12" rx="2"/><rect class="slot" x="45" y="30" width="12" height="12" rx="2"/><rect class="slot" x="60" y="30" width="12" height="12" rx="2"/><rect class="slot-on" x="75" y="30" width="12" height="12" rx="2"/><rect class="slot" x="90" y="30" width="12" height="12" rx="2"/><rect class="slot" x="105" y="30" width="12" height="12" rx="2"/><rect class="slot" x="120" y="30" width="12" height="12" rx="2"/><rect class="slot" x="135" y="30" width="12" height="12" rx="2"/></svg></div>
+    </div>
+  </a>
+</li>
+<li data-wp="99" data-damage="379.0" data-shield="189.4" data-hyperdrive="638.8" data-manoeuvrability="442.4" data-jump="1976" data-slots="54" data-class="C" data-colour="Orange" data-shape="x-type">
+  <a class="card" href="wp99/">
+    <img src="wp99/wp99_thumb.jpg" width="640" height="360" loading="lazy" alt="">
+    <div class="card-body">
+      <p class="card-number">Waypoint 99</p>
+      <h3>Rogopotk</h3>
+      <p class="card-ship">Hunter-vσ <span class="class-change">C &rarr; S</span></p>
+      <p class="card-data"><span>958,610 LY</span> <span>+1,976 LY</span></p>
+      <div class="card-slots"><svg class="slot-grid" viewBox="-1 -1 149 44" width="149" height="44" role="img" aria-label="Supercharged slots: row 1: 3, 5, 6 · row 2: 1"><title>Supercharged slots: row 1: 3, 5, 6 · row 2: 1</title><rect class="slot" x="0" y="0" width="12" height="12" rx="2"/><rect class="slot" x="15" y="0" width="12" height="12" rx="2"/><rect class="slot-on" x="30" y="0" width="12" height="12" rx="2"/><rect class="slot" x="45" y="0" width="12" height="12" rx="2"/><rect class="slot-on" x="60" y="0" width="12" height="12" rx="2"/><rect class="slot-on" x="75" y="0" width="12" height="12" rx="2"/><rect class="slot" x="90" y="0" width="12" height="12" rx="2"/><rect class="slot" x="105" y="0" width="12" height="12" rx="2"/><rect class="slot" x="120" y="0" width="12" height="12" rx="2"/><rect class="slot" x="135" y="0" width="12" height="12" rx="2"/><rect class="slot-on" x="0" y="15" width="12" height="12" rx="2"/><rect class="slot" x="15" y="15" width="12" height="12" rx="2"/><rect class="slot" x="30" y="15" width="12" height="12" rx="2"/><rect class="slot" x="45" y="15" width="12" height="12" rx="2"/><rect class="slot" x="60" y="15" width="12" height="12" rx="2"/><rect class="slot" x="75" y="15" width="12" height="12" rx="2"/><rect class="slot" x="90" y="15" width="12" height="12" rx="2"/><rect class="slot" x="105" y="15" width="12" height="12" rx="2"/><rect class="slot" x="120" y="15" width="12" height="12" rx="2"/><rect class="slot" x="135" y="15" width="12" height="12" rx="2"/><rect class="slot" x="0" y="30" width="12" height="12" rx="2"/><rect class="slot" x="15" y="30" width="12" height="12" rx="2"/><rect class="slot" x="30" y="30" width="12" height="12" rx="2"/><rect class="slot" x="45" y="30" width="12" height="12" rx="2"/><rect class="slot" x="60" y="30" width="12" height="12" rx="2"/><rect class="slot" x="75" y="30" width="12" height="12" rx="2"/><rect class="slot" x="90" y="30" width="12" height="12" rx="2"/><rect class="slot" x="105" y="30" width="12" height="12" rx="2"/><rect class="slot" x="120" y="30" width="12" height="12" rx="2"/><rect class="slot" x="135" y="30" width="12" height="12" rx="2"/></svg></div>
+    </div>
+  </a>
+</li>
+<li data-wp="98" data-damage="384.9" data-shield="202.1" data-hyperdrive="637.8" data-manoeuvrability="449.8" data-jump="1807" data-slots="66" data-class="A" data-colour="White" data-shape="folding">
+  <a class="card" href="wp98/">
+    <img src="wp98/wp98_thumb.jpg" width="640" height="360" loading="lazy" alt="">
+    <div class="card-body">
+      <p class="card-number">Waypoint 98</p>
+      <h3>Rubritu-Etch</h3>
+      <p class="card-ship">β-Crimson <span class="class-change">A &rarr; S</span></p>
+      <p class="card-data"><span>960,586 LY</span> <span>+1,807 LY</span></p>
+      <div class="card-slots"><svg class="slot-grid" viewBox="-1 -1 149 44" width="149" height="44" role="img" aria-label="Supercharged slots: row 1: 2 · row 2: 5, 8 · row 3: 1"><title>Supercharged slots: row 1: 2 · row 2: 5, 8 · row 3: 1</title><rect class="slot" x="0" y="0" width="12" height="12" rx="2"/><rect class="slot-on" x="15" y="0" width="12" height="12" rx="2"/><rect class="slot" x="30" y="0" width="12" height="12" rx="2"/><rect class="slot" x="45" y="0" width="12" height="12" rx="2"/><rect class="slot" x="60" y="0" width="12" height="12" rx="2"/><rect class="slot" x="75" y="0" width="12" height="12" rx="2"/><rect class="slot" x="90" y="0" width="12" height="12" rx="2"/><rect class="slot" x="105" y="0" width="12" height="12" rx="2"/><rect class="slot" x="120" y="0" width="12" height="12" rx="2"/><rect class="slot" x="135" y="0" width="12" height="12" rx="2"/><rect class="slot" x="0" y="15" width="12" height="12" rx="2"/><rect class="slot" x="15" y="15" width="12" height="12" rx="2"/><rect class="slot" x="30" y="15" width="12" height="12" rx="2"/><rect class="slot" x="45" y="15" width="12" height="12" rx="2"/><rect class="slot-on" x="60" y="15" width="12" height="12" rx="2"/><rect class="slot" x="75" y="15" width="12" height="12" rx="2"/><rect class="slot" x="90" y="15" width="12" height="12" rx="2"/><rect class="slot-on" x="105" y="15" width="12" height="12" rx="2"/><rect class="slot" x="120" y="15" width="12" height="12" rx="2"/><rect class="slot" x="135" y="15" width="12" height="12" rx="2"/><rect class="slot-on" x="0" y="30" width="12" height="12" rx="2"/><rect class="slot" x="15" y="30" width="12" height="12" rx="2"/><rect class="slot" x="30" y="30" width="12" height="12" rx="2"/><rect class="slot" x="45" y="30" width="12" height="12" rx="2"/><rect class="slot" x="60" y="30" width="12" height="12" rx="2"/><rect class="slot" x="75" y="30" width="12" height="12" rx="2"/><rect class="slot" x="90" y="30" width="12" height="12" rx="2"/><rect class="slot" x="105" y="30" width="12" height="12" rx="2"/><rect class="slot" x="120" y="30" width="12" height="12" rx="2"/><rect class="slot" x="135" y="30" width="12" height="12" rx="2"/></svg></div>
+    </div>
+  </a>
+</li>
+<li data-wp="97" data-damage="413.9" data-shield="200.2" data-hyperdrive="638.9" data-manoeuvrability="486.3" data-jump="1992" data-slots="61" data-class="C" data-colour="White" data-shape="boxed">
+  <a class="card" href="wp97/">
+    <img src="wp97/wp97_thumb.jpg" width="640" height="360" loading="lazy" alt="">
+    <div class="card-body">
+      <p class="card-number">Waypoint 97</p>
+      <h3>Etwooler</h3>
+      <p class="card-ship">Aeron-υ <span class="class-change">C &rarr; S</span></p>
+      <p class="card-data"><span>962,393 LY</span> <span>+1,992 LY</span></p>
+      <div class="card-slots"><svg class="slot-grid" viewBox="-1 -1 149 44" width="149" height="44" role="img" aria-label="Supercharged slots: row 2: 3, 6, 10 · row 3: 6"><title>Supercharged slots: row 2: 3, 6, 10 · row 3: 6</title><rect class="slot" x="0" y="0" width="12" height="12" rx="2"/><rect class="slot" x="15" y="0" width="12" height="12" rx="2"/><rect class="slot" x="30" y="0" width="12" height="12" rx="2"/><rect class="slot" x="45" y="0" width="12" height="12" rx="2"/><rect class="slot" x="60" y="0" width="12" height="12" rx="2"/><rect class="slot" x="75" y="0" width="12" height="12" rx="2"/><rect class="slot" x="90" y="0" width="12" height="12" rx="2"/><rect class="slot" x="105" y="0" width="12" height="12" rx="2"/><rect class="slot" x="120" y="0" width="12" height="12" rx="2"/><rect class="slot" x="135" y="0" width="12" height="12" rx="2"/><rect class="slot" x="0" y="15" width="12" height="12" rx="2"/><rect class="slot" x="15" y="15" width="12" height="12" rx="2"/><rect class="slot-on" x="30" y="15" width="12" height="12" rx="2"/><rect class="slot" x="45" y="15" width="12" height="12" rx="2"/><rect class="slot" x="60" y="15" width="12" height="12" rx="2"/><rect class="slot-on" x="75" y="15" width="12" height="12" rx="2"/><rect class="slot" x="90" y="15" width="12" height="12" rx="2"/><rect class="slot" x="105" y="15" width="12" height="12" rx="2"/><rect class="slot" x="120" y="15" width="12" height="12" rx="2"/><rect class="slot-on" x="135" y="15" width="12" height="12" rx="2"/><rect class="slot" x="0" y="30" width="12" height="12" rx="2"/><rect class="slot" x="15" y="30" width="12" height="12" rx="2"/><rect class="slot" x="30" y="30" width="12" height="12" rx="2"/><rect class="slot" x="45" y="30" width="12" height="12" rx="2"/><rect class="slot" x="60" y="30" width="12" height="12" rx="2"/><rect class="slot-on" x="75" y="30" width="12" height="12" rx="2"/><rect class="slot" x="90" y="30" width="12" height="12" rx="2"/><rect class="slot" x="105" y="30" width="12" height="12" rx="2"/><rect class="slot" x="120" y="30" width="12" height="12" rx="2"/><rect class="slot" x="135" y="30" width="12" height="12" rx="2"/></svg></div>
+    </div>
+  </a>
+</li>
+<li data-wp="96" data-damage="337.7" data-shield="205.5" data-hyperdrive="646.5" data-manoeuvrability="452.8" data-jump="2070" data-slots="59" data-class="C" data-colour="Red" data-shape="x-type">
+  <a class="card" href="wp96/">
+    <img src="wp96/wp96_thumb.jpg" width="640" height="360" loading="lazy" alt="">
+    <div class="card-body">
+      <p class="card-number">Waypoint 96</p>
+      <h3>Urgeli-Top</h3>
+      <p class="card-ship">ι-Salvaged <span class="class-change">C &rarr; S</span></p>
+      <p class="card-data"><span>964,385 LY</span> <span>+2,070 LY</span></p>
+      <div class="card-slots"><svg class="slot-grid" viewBox="-1 -1 149 44" width="149" height="44" role="img" aria-label="Supercharged slots: row 1: 6, 7 · row 2: 4 · row 3: 1"><title>Supercharged slots: row 1: 6, 7 · row 2: 4 · row 3: 1</title><rect class="slot" x="0" y="0" width="12" height="12" rx="2"/><rect class="slot" x="15" y="0" width="12" height="12" rx="2"/><rect class="slot" x="30" y="0" width="12" height="12" rx="2"/><rect class="slot" x="45" y="0" width="12" height="12" rx="2"/><rect class="slot" x="60" y="0" width="12" height="12" rx="2"/><rect class="slot-on" x="75" y="0" width="12" height="12" rx="2"/><rect class="slot-on" x="90" y="0" width="12" height="12" rx="2"/><rect class="slot" x="105" y="0" width="12" height="12" rx="2"/><rect class="slot" x="120" y="0" width="12" height="12" rx="2"/><rect class="slot" x="135" y="0" width="12" height="12" rx="2"/><rect class="slot" x="0" y="15" width="12" height="12" rx="2"/><rect class="slot" x="15" y="15" width="12" height="12" rx="2"/><rect class="slot" x="30" y="15" width="12" height="12" rx="2"/><rect class="slot-on" x="45" y="15" width="12" height="12" rx="2"/><rect class="slot" x="60" y="15" width="12" height="12" rx="2"/><rect class="slot" x="75" y="15" width="12" height="12" rx="2"/><rect class="slot" x="90" y="15" width="12" height="12" rx="2"/><rect class="slot" x="105" y="15" width="12" height="12" rx="2"/><rect class="slot" x="120" y="15" width="12" height="12" rx="2"/><rect class="slot" x="135" y="15" width="12" height="12" rx="2"/><rect class="slot-on" x="0" y="30" width="12" height="12" rx="2"/><rect class="slot" x="15" y="30" width="12" height="12" rx="2"/><rect class="slot" x="30" y="30" width="12" height="12" rx="2"/><rect class="slot" x="45" y="30" width="12" height="12" rx="2"/><rect class="slot" x="60" y="30" width="12" height="12" rx="2"/><rect class="slot" x="75" y="30" width="12" height="12" rx="2"/><rect class="slot" x="90" y="30" width="12" height="12" rx="2"/><rect class="slot" x="105" y="30" width="12" height="12" rx="2"/><rect class="slot" x="120" y="30" width="12" height="12" rx="2"/><rect class="slot" x="135" y="30" width="12" height="12" rx="2"/></svg></div>
+    </div>
+  </a>
+</li>
+<li data-wp="95" data-damage="390.9" data-shield="193.9" data-hyperdrive="647.5" data-manoeuvrability="474.1" data-jump="2032" data-slots="55" data-class="C" data-colour="Black" data-shape="folding">
   <a class="card" href="wp95/">
     <img src="wp95/wp95_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -60,7 +144,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="94" data-damage="360.1" data-shield="195.2" data-hyperdrive="655.7" data-manoeuvrability="474.8" data-jump="1768" data-slots="61" data-class="C" data-colour="Yellow" data-shape="boxed">
   <a class="card" href="wp94/">
     <img src="wp94/wp94_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -72,7 +156,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="93" data-damage="387.0" data-shield="204.6" data-hyperdrive="647.0" data-manoeuvrability="464.6" data-jump="1889" data-slots="64" data-class="B" data-colour="Orange" data-shape="x-type">
   <a class="card" href="wp93/">
     <img src="wp93/wp93_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -84,7 +168,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="92" data-damage="347.3" data-shield="192.8" data-hyperdrive="635.7" data-manoeuvrability="432.5" data-jump="1610" data-slots="59" data-class="C" data-colour="Orange" data-shape="horizontal">
   <a class="card" href="wp92/">
     <img src="wp92/wp92_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -96,7 +180,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="91" data-damage="357.2" data-shield="193.7" data-hyperdrive="637.6" data-manoeuvrability="467.9" data-jump="1911" data-slots="67" data-class="C" data-colour="Red" data-shape="horizontal">
   <a class="card" href="wp91/">
     <img src="wp91/wp91_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -108,7 +192,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="90" data-damage="386.5" data-shield="205.6" data-hyperdrive="645.6" data-manoeuvrability="448.9" data-jump="2009" data-slots="68" data-class="A" data-colour="Orange" data-shape="boxed">
   <a class="card" href="wp90/">
     <img src="wp90/wp90_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -120,7 +204,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="89" data-damage="326.2" data-shield="189.7" data-hyperdrive="649.9" data-manoeuvrability="461.5" data-jump="1771" data-slots="61" data-class="B" data-colour="Black" data-shape="horizontal">
   <a class="card" href="wp89/">
     <img src="wp89/wp89_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -132,7 +216,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="88" data-damage="344.8" data-shield="194.8" data-hyperdrive="655.2" data-manoeuvrability="446.6" data-jump="2022" data-slots="55" data-class="C" data-colour="Orange" data-shape="boxed">
   <a class="card" href="wp88/">
     <img src="wp88/wp88_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -144,7 +228,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="87" data-damage="356.4" data-shield="189.1" data-hyperdrive="660.6" data-manoeuvrability="442.9" data-jump="1838" data-slots="54" data-class="C" data-colour="Red" data-shape="horizontal">
   <a class="card" href="wp87/">
     <img src="wp87/wp87_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -156,7 +240,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="86" data-damage="420.3" data-shield="193.2" data-hyperdrive="640.2" data-manoeuvrability="494.3" data-jump="2048" data-slots="68" data-class="A" data-colour="Red" data-shape="horizontal">
   <a class="card" href="wp86/">
     <img src="wp86/wp86_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -168,7 +252,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="85" data-damage="346.3" data-shield="205.1" data-hyperdrive="637.3" data-manoeuvrability="471.8" data-jump="2050" data-slots="54" data-class="B" data-colour="Black" data-shape="horizontal">
   <a class="card" href="wp85/">
     <img src="wp85/wp85_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -180,7 +264,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="84" data-damage="371.9" data-shield="203.8" data-hyperdrive="652.4" data-manoeuvrability="484.5" data-jump="2012" data-slots="59" data-class="C" data-colour="Black" data-shape="horizontal">
   <a class="card" href="wp84/">
     <img src="wp84/wp84_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -192,7 +276,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="83" data-damage="342.0" data-shield="195.1" data-hyperdrive="657.5" data-manoeuvrability="453.6" data-jump="1919" data-slots="64" data-class="B" data-colour="Black" data-shape="x-type">
   <a class="card" href="wp83/">
     <img src="wp83/wp83_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -204,7 +288,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="82" data-damage="378.1" data-shield="203.5" data-hyperdrive="643.1" data-manoeuvrability="460.7" data-jump="2057" data-slots="68" data-class="A" data-colour="Orange" data-shape="x-type">
   <a class="card" href="wp82/">
     <img src="wp82/wp82_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -216,7 +300,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="81" data-damage="418.6" data-shield="190.7" data-hyperdrive="646.1" data-manoeuvrability="488.7" data-jump="1964" data-slots="66" data-class="B" data-colour="Yellow" data-shape="x-type">
   <a class="card" href="wp81/">
     <img src="wp81/wp81_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -228,7 +312,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="80" data-damage="336.6" data-shield="202.1" data-hyperdrive="647.0" data-manoeuvrability="462.1" data-jump="2016" data-slots="56" data-class="C" data-colour="Black" data-shape="x-type">
   <a class="card" href="wp80/">
     <img src="wp80/wp80_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -240,7 +324,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="79" data-damage="386.4" data-shield="195.3" data-hyperdrive="647.5" data-manoeuvrability="456.6" data-jump="1946" data-slots="59" data-class="B" data-colour="Orange" data-shape="x-type">
   <a class="card" href="wp79/">
     <img src="wp79/wp79_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -252,7 +336,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="78" data-damage="455.3" data-shield="204.8" data-hyperdrive="646.3" data-manoeuvrability="474.2" data-jump="2029" data-slots="67" data-class="A" data-colour="Orange" data-shape="x-type">
   <a class="card" href="wp78/">
     <img src="wp78/wp78_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -264,7 +348,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="77" data-damage="334.7" data-shield="192.5" data-hyperdrive="644.6" data-manoeuvrability="448.9" data-jump="2068" data-slots="58" data-class="C" data-colour="Orange" data-shape="x-type">
   <a class="card" href="wp77/">
     <img src="wp77/wp77_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -276,7 +360,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="76" data-damage="361.7" data-shield="201.7" data-hyperdrive="642.9" data-manoeuvrability="460.4" data-jump="2056" data-slots="63" data-class="B" data-colour="Blue" data-shape="horizontal">
   <a class="card" href="wp76/">
     <img src="wp76/wp76_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -288,7 +372,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="75" data-damage="361.2" data-shield="202.4" data-hyperdrive="656.7" data-manoeuvrability="461.9" data-jump="1543" data-slots="68" data-class="A" data-colour="Black" data-shape="folding">
   <a class="card" href="wp75/">
     <img src="wp75/wp75_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -300,7 +384,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="74" data-damage="363.3" data-shield="203.7" data-hyperdrive="640.4" data-manoeuvrability="451.9" data-jump="1647" data-slots="61" data-class="C" data-colour="Orange" data-shape="horizontal">
   <a class="card" href="wp74/">
     <img src="wp74/wp74_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -312,7 +396,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="73" data-damage="370.8" data-shield="196.9" data-hyperdrive="634.3" data-manoeuvrability="471.0" data-jump="1768" data-slots="54" data-class="C" data-colour="Black" data-shape="x-type">
   <a class="card" href="wp73/">
     <img src="wp73/wp73_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -324,7 +408,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="72" data-damage="375.8" data-shield="202.7" data-hyperdrive="657.4" data-manoeuvrability="472.1" data-jump="1715" data-slots="67" data-class="A" data-colour="Red" data-shape="horizontal">
   <a class="card" href="wp72/">
     <img src="wp72/wp72_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -336,7 +420,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="71" data-damage="383.4" data-shield="204.8" data-hyperdrive="641.4" data-manoeuvrability="464.9" data-jump="1976" data-slots="67" data-class="A" data-colour="Orange" data-shape="x-type">
   <a class="card" href="wp71/">
     <img src="wp71/wp71_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -348,7 +432,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="70" data-damage="361.8" data-shield="198.7" data-hyperdrive="651.9" data-manoeuvrability="468.7" data-jump="2015" data-slots="54" data-class="C" data-colour="Black" data-shape="boxed">
   <a class="card" href="wp70/">
     <img src="wp70/wp70_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -360,7 +444,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="69" data-damage="391.1" data-shield="205.8" data-hyperdrive="637.7" data-manoeuvrability="477.5" data-jump="2048" data-slots="55" data-class="C" data-colour="White" data-shape="horizontal">
   <a class="card" href="wp69/">
     <img src="wp69/wp69_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -372,7 +456,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="68" data-damage="394.7" data-shield="196.7" data-hyperdrive="639.8" data-manoeuvrability="483.9" data-jump="2024" data-slots="61" data-class="B" data-colour="Black" data-shape="folding">
   <a class="card" href="wp68/">
     <img src="wp68/wp68_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -384,7 +468,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="67" data-damage="388.7" data-shield="194.5" data-hyperdrive="638.5" data-manoeuvrability="479.6" data-jump="1926" data-slots="54" data-class="C" data-colour="Black" data-shape="x-type">
   <a class="card" href="wp67/">
     <img src="wp67/wp67_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -396,7 +480,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="66" data-damage="374.5" data-shield="189.4" data-hyperdrive="643.1" data-manoeuvrability="468.9" data-jump="1807" data-slots="68" data-class="A" data-colour="Blue" data-shape="horizontal">
   <a class="card" href="wp66/">
     <img src="wp66/wp66_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -408,7 +492,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="65" data-damage="401.0" data-shield="200.0" data-hyperdrive="639.8" data-manoeuvrability="478.1" data-jump="1746" data-slots="56" data-class="C" data-colour="Red" data-shape="folding">
   <a class="card" href="wp65/">
     <img src="wp65/wp65_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -420,7 +504,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="64" data-damage="365.4" data-shield="202.3" data-hyperdrive="651.0" data-manoeuvrability="484.6" data-jump="2016" data-slots="63" data-class="B" data-colour="Black" data-shape="horizontal">
   <a class="card" href="wp64/">
     <img src="wp64/wp64_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -432,7 +516,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="63" data-damage="397.5" data-shield="199.7" data-hyperdrive="651.9" data-manoeuvrability="470.4" data-jump="1595" data-slots="56" data-class="C" data-colour="Orange" data-shape="horizontal">
   <a class="card" href="wp63/">
     <img src="wp63/wp63_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -444,7 +528,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="62" data-damage="339.7" data-shield="198.8" data-hyperdrive="659.6" data-manoeuvrability="437.5" data-jump="1815" data-slots="54" data-class="C" data-colour="Orange" data-shape="upright">
   <a class="card" href="wp62/">
     <img src="wp62/wp62_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -456,7 +540,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="61" data-damage="369.0" data-shield="204.7" data-hyperdrive="641.5" data-manoeuvrability="489.6" data-jump="1913" data-slots="64" data-class="B" data-colour="Blue" data-shape="folding">
   <a class="card" href="wp61/">
     <img src="wp61/wp61_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -468,7 +552,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="60" data-damage="339.6" data-shield="195.3" data-hyperdrive="660.2" data-manoeuvrability="430.5" data-jump="1998" data-slots="55" data-class="C" data-colour="Orange" data-shape="boxed">
   <a class="card" href="wp60/">
     <img src="wp60/wp60_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -480,7 +564,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="59" data-damage="350.4" data-shield="196.5" data-hyperdrive="656.9" data-manoeuvrability="467.6" data-jump="1996" data-slots="57" data-class="C" data-colour="Blue" data-shape="upright">
   <a class="card" href="wp59/">
     <img src="wp59/wp59_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -492,7 +576,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="58" data-damage="405.5" data-shield="204.8" data-hyperdrive="642.4" data-manoeuvrability="480.8" data-jump="2019" data-slots="64" data-class="B" data-colour="Orange" data-shape="horizontal">
   <a class="card" href="wp58/">
     <img src="wp58/wp58_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -504,7 +588,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="57" data-damage="357.6" data-shield="205.3" data-hyperdrive="643.7" data-manoeuvrability="488.5" data-jump="1918" data-slots="55" data-class="C" data-colour="White" data-shape="horizontal">
   <a class="card" href="wp57/">
     <img src="wp57/wp57_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -516,7 +600,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="56" data-damage="337.2" data-shield="189.6" data-hyperdrive="647.6" data-manoeuvrability="442.1" data-jump="2028" data-slots="61" data-class="B" data-colour="Black" data-shape="x-type">
   <a class="card" href="wp56/">
     <img src="wp56/wp56_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -528,7 +612,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="55" data-damage="409.4" data-shield="202.1" data-hyperdrive="658.7" data-manoeuvrability="475.9" data-jump="2029" data-slots="68" data-class="A" data-colour="Red" data-shape="horizontal">
   <a class="card" href="wp55/">
     <img src="wp55/wp55_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -540,7 +624,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="54" data-damage="382.3" data-shield="193.6" data-hyperdrive="632.1" data-manoeuvrability="452.6" data-jump="1916" data-slots="65" data-class="B" data-colour="Green" data-shape="folding">
   <a class="card" href="wp54/">
     <img src="wp54/wp54_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -552,7 +636,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="53" data-damage="424.0" data-shield="196.1" data-hyperdrive="641.1" data-manoeuvrability="469.2" data-jump="2008" data-slots="65" data-class="C" data-colour="Orange" data-shape="horizontal">
   <a class="card" href="wp53/">
     <img src="wp53/wp53_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -564,7 +648,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="52" data-damage="378.0" data-shield="205.0" data-hyperdrive="651.5" data-manoeuvrability="464.8" data-jump="1983" data-slots="54" data-class="C" data-colour="Orange" data-shape="horizontal">
   <a class="card" href="wp52/">
     <img src="wp52/wp52_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -576,7 +660,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="51" data-damage="353.0" data-shield="195.3" data-hyperdrive="640.6" data-manoeuvrability="470.8" data-jump="1978" data-slots="66" data-class="B" data-colour="Red" data-shape="horizontal">
   <a class="card" href="wp51/">
     <img src="wp51/wp51_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -588,7 +672,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="50" data-damage="397.2" data-shield="205.2" data-hyperdrive="634.8" data-manoeuvrability="482.3" data-jump="1966" data-slots="61" data-class="C" data-colour="Green" data-shape="horizontal">
   <a class="card" href="wp50/">
     <img src="wp50/wp50_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -600,7 +684,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="49" data-damage="359.1" data-shield="193.6" data-hyperdrive="657.4" data-manoeuvrability="453.0" data-jump="1945" data-slots="65" data-class="A" data-colour="Black" data-shape="x-type">
   <a class="card" href="wp49/">
     <img src="wp49/wp49_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -612,7 +696,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="48" data-damage="462.5" data-shield="204.7" data-hyperdrive="658.9" data-manoeuvrability="510.8" data-jump="1940" data-slots="68" data-class="C" data-colour="Green" data-shape="horizontal">
   <a class="card" href="wp48/">
     <img src="wp48/wp48_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -624,7 +708,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="47" data-damage="432.2" data-shield="202.8" data-hyperdrive="644.3" data-manoeuvrability="479.5" data-jump="2000" data-slots="66" data-class="A" data-colour="Orange" data-shape="boxed">
   <a class="card" href="wp47/">
     <img src="wp47/wp47_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -636,7 +720,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="46" data-damage="340.4" data-shield="192.3" data-hyperdrive="634.1" data-manoeuvrability="436.3" data-jump="1815" data-slots="55" data-class="C" data-colour="Orange" data-shape="folding">
   <a class="card card-highlight" href="wp46/">
     <img src="wp46/wp46_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -648,7 +732,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="45" data-damage="356.9" data-shield="193.7" data-hyperdrive="634.7" data-manoeuvrability="473.2" data-jump="2043" data-slots="63" data-class="B" data-colour="Red" data-shape="x-type">
   <a class="card" href="wp45/">
     <img src="wp45/wp45_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -660,7 +744,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="44" data-damage="371.3" data-shield="199.4" data-hyperdrive="633.5" data-manoeuvrability="484.9" data-jump="2064" data-slots="59" data-class="C" data-colour="White" data-shape="x-type">
   <a class="card" href="wp44/">
     <img src="wp44/wp44_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -672,7 +756,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="43" data-damage="432.5" data-shield="198.7" data-hyperdrive="656.4" data-manoeuvrability="488.3" data-jump="2055" data-slots="65" data-class="A" data-colour="Black" data-shape="boxed">
   <a class="card" href="wp43/">
     <img src="wp43/wp43_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -684,7 +768,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="42" data-damage="370.8" data-shield="198.3" data-hyperdrive="653.2" data-manoeuvrability="466.8" data-jump="1934" data-slots="63" data-class="B" data-colour="Yellow" data-shape="folding">
   <a class="card card-highlight" href="wp42/">
     <img src="wp42/wp42_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -696,7 +780,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="41" data-damage="348.4" data-shield="193.0" data-hyperdrive="656.8" data-manoeuvrability="441.4" data-jump="1905" data-slots="59" data-class="C" data-colour="Green" data-shape="horizontal">
   <a class="card" href="wp41/">
     <img src="wp41/wp41_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -708,7 +792,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="40" data-damage="439.5" data-shield="203.5" data-hyperdrive="646.7" data-manoeuvrability="472.4" data-jump="2035" data-slots="67" data-class="C" data-colour="White" data-shape="horizontal">
   <a class="card" href="wp40/">
     <img src="wp40/wp40_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -720,7 +804,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="39" data-damage="413.9" data-shield="190.8" data-hyperdrive="647.8" data-manoeuvrability="487.7" data-jump="1941" data-slots="59" data-class="B" data-colour="Blue" data-shape="upright">
   <a class="card" href="wp39/">
     <img src="wp39/wp39_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -732,7 +816,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="38" data-damage="350.9" data-shield="231.4" data-hyperdrive="641.3" data-manoeuvrability="438.0" data-jump="1989" data-slots="65" data-class="B" data-colour="Yellow" data-shape="horizontal">
   <a class="card" href="wp38/">
     <img src="wp38/wp38_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -744,7 +828,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="37" data-damage="409.8" data-shield="191.1" data-hyperdrive="653.7" data-manoeuvrability="461.5" data-jump="4129" data-slots="56" data-class="C" data-colour="Orange" data-shape="horizontal">
   <a class="card" href="wp37/">
     <img src="wp37/wp37_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -756,7 +840,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="36" data-damage="395.6" data-shield="205.1" data-hyperdrive="638.3" data-manoeuvrability="492.9" data-jump="3903" data-slots="56" data-class="C" data-colour="Black" data-shape="x-type">
   <a class="card" href="wp36/">
     <img src="wp36/wp36_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -768,7 +852,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="35" data-damage="430.7" data-shield="190.9" data-hyperdrive="650.6" data-manoeuvrability="476.1" data-jump="2067" data-slots="65" data-class="B" data-colour="Yellow" data-shape="boxed">
   <a class="card" href="wp35/">
     <img src="wp35/wp35_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -780,7 +864,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="34" data-damage="405.3" data-shield="201.2" data-hyperdrive="645.9" data-manoeuvrability="482.9" data-jump="2049" data-slots="59" data-class="C" data-colour="Yellow" data-shape="horizontal">
   <a class="card" href="wp34/">
     <img src="wp34/wp34_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -792,7 +876,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="33" data-damage="413.7" data-shield="196.2" data-hyperdrive="648.4" data-manoeuvrability="481.2" data-jump="1816" data-slots="65" data-class="C" data-colour="White" data-shape="horizontal">
   <a class="card" href="wp33/">
     <img src="wp33/wp33_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -804,7 +888,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="32" data-damage="352.4" data-shield="191.5" data-hyperdrive="660.2" data-manoeuvrability="437.9" data-jump="1871" data-slots="56" data-class="C" data-colour="Orange" data-shape="horizontal">
   <a class="card" href="wp32/">
     <img src="wp32/wp32_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -816,7 +900,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="31" data-damage="381.7" data-shield="189.4" data-hyperdrive="650.2" data-manoeuvrability="470.0" data-jump="2061" data-slots="68" data-class="A" data-colour="Yellow" data-shape="x-type">
   <a class="card" href="wp31/">
     <img src="wp31/wp31_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -828,7 +912,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="30" data-damage="373.1" data-shield="200.8" data-hyperdrive="656.2" data-manoeuvrability="476.6" data-jump="1989" data-slots="58" data-class="C" data-colour="Orange" data-shape="horizontal">
   <a class="card" href="wp30/">
     <img src="wp30/wp30_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -840,7 +924,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="29" data-damage="390.1" data-shield="192.0" data-hyperdrive="641.4" data-manoeuvrability="486.3" data-jump="1971" data-slots="68" data-class="A" data-colour="Black" data-shape="horizontal">
   <a class="card" href="wp29/">
     <img src="wp29/wp29_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -852,7 +936,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="28" data-damage="407.3" data-shield="197.8" data-hyperdrive="645.0" data-manoeuvrability="484.3" data-jump="2043" data-slots="59" data-class="C" data-colour="Black" data-shape="x-type">
   <a class="card" href="wp28/">
     <img src="wp28/wp28_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -864,7 +948,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="27" data-damage="407.6" data-shield="202.3" data-hyperdrive="644.2" data-manoeuvrability="470.3" data-jump="1820" data-slots="57" data-class="C" data-colour="Orange" data-shape="boxed">
   <a class="card" href="wp27/">
     <img src="wp27/wp27_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -876,7 +960,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="26" data-damage="423.6" data-shield="190.8" data-hyperdrive="657.2" data-manoeuvrability="442.7" data-jump="2046" data-slots="66" data-class="A" data-colour="Orange" data-shape="horizontal">
   <a class="card" href="wp26/">
     <img src="wp26/wp26_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -888,7 +972,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="25" data-damage="400.7" data-shield="194.4" data-hyperdrive="659.3" data-manoeuvrability="486.5" data-jump="1874" data-slots="59" data-class="C" data-colour="Green" data-shape="upright">
   <a class="card" href="wp25/">
     <img src="wp25/wp25_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -900,7 +984,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="24" data-damage="401.3" data-shield="194.8" data-hyperdrive="652.3" data-manoeuvrability="475.0" data-jump="1970" data-slots="68" data-class="A" data-colour="Black" data-shape="boxed">
   <a class="card" href="wp24/">
     <img src="wp24/wp24_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -912,7 +996,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="23" data-damage="397.4" data-shield="205.5" data-hyperdrive="631.7" data-manoeuvrability="498.0" data-jump="1839" data-slots="66" data-class="B" data-colour="Green" data-shape="folding">
   <a class="card" href="wp23/">
     <img src="wp23/wp23_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -924,7 +1008,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="22" data-damage="403.5" data-shield="206.0" data-hyperdrive="648.6" data-manoeuvrability="502.4" data-jump="2020" data-slots="54" data-class="C" data-colour="White" data-shape="upright">
   <a class="card" href="wp22/">
     <img src="wp22/wp22_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -936,7 +1020,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="21" data-damage="339.5" data-shield="199.8" data-hyperdrive="638.4" data-manoeuvrability="472.5" data-jump="1841" data-slots="54" data-class="C" data-colour="Yellow" data-shape="horizontal">
   <a class="card" href="wp21/">
     <img src="wp21/wp21_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -948,7 +1032,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="20" data-damage="405.3" data-shield="195.9" data-hyperdrive="648.3" data-manoeuvrability="475.7" data-jump="2042" data-slots="61" data-class="B" data-colour="Red" data-shape="horizontal">
   <a class="card" href="wp20/">
     <img src="wp20/wp20_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -960,7 +1044,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="19" data-damage="374.0" data-shield="191.3" data-hyperdrive="639.7" data-manoeuvrability="457.7" data-jump="1968" data-slots="65" data-class="B" data-colour="Yellow" data-shape="upright">
   <a class="card" href="wp19/">
     <img src="wp19/wp19_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -972,7 +1056,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="18" data-damage="358.8" data-shield="193.4" data-hyperdrive="659.8" data-manoeuvrability="443.1" data-jump="1863" data-slots="58" data-class="C" data-colour="Orange" data-shape="x-type">
   <a class="card" href="wp18/">
     <img src="wp18/wp18_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -984,7 +1068,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="17" data-damage="373.3" data-shield="201.4" data-hyperdrive="654.8" data-manoeuvrability="488.6" data-jump="2058" data-slots="58" data-class="C" data-colour="Blue" data-shape="upright">
   <a class="card" href="wp17/">
     <img src="wp17/wp17_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -996,7 +1080,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="16" data-damage="390.2" data-shield="199.5" data-hyperdrive="642.7" data-manoeuvrability="485.9" data-jump="2050" data-slots="54" data-class="C" data-colour="Black" data-shape="boxed">
   <a class="card" href="wp16/">
     <img src="wp16/wp16_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1008,7 +1092,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="15" data-damage="406.8" data-shield="196.9" data-hyperdrive="652.1" data-manoeuvrability="472.3" data-jump="1979" data-slots="63" data-class="B" data-colour="Green" data-shape="upright">
   <a class="card" href="wp15/">
     <img src="wp15/wp15_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1020,7 +1104,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="14" data-damage="356.1" data-shield="203.3" data-hyperdrive="642.9" data-manoeuvrability="467.8" data-jump="1993" data-slots="55" data-class="C" data-colour="Black" data-shape="x-type">
   <a class="card" href="wp14/">
     <img src="wp14/wp14_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1032,7 +1116,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="13" data-damage="386.0" data-shield="198.2" data-hyperdrive="648.1" data-manoeuvrability="480.3" data-jump="1903" data-slots="59" data-class="C" data-colour="Black" data-shape="x-type">
   <a class="card" href="wp13/">
     <img src="wp13/wp13_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1044,7 +1128,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="12" data-damage="339.0" data-shield="189.5" data-hyperdrive="649.6" data-manoeuvrability="462.0" data-jump="4006" data-slots="57" data-class="C" data-colour="White" data-shape="x-type">
   <a class="card" href="wp12/">
     <img src="wp12/wp12_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1056,7 +1140,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="11" data-damage="363.7" data-shield="197.7" data-hyperdrive="654.0" data-manoeuvrability="457.8" data-jump="2040" data-slots="59" data-class="C" data-colour="Green" data-shape="boxed">
   <a class="card" href="wp11/">
     <img src="wp11/wp11_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1068,7 +1152,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="10" data-damage="449.0" data-shield="193.5" data-hyperdrive="656.9" data-manoeuvrability="470.7" data-jump="1867" data-slots="67" data-class="A" data-colour="Red" data-shape="x-type">
   <a class="card" href="wp10/">
     <img src="wp10/wp10_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1080,7 +1164,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="9" data-damage="382.4" data-shield="199.1" data-hyperdrive="633.4" data-manoeuvrability="457.1" data-jump="1862" data-slots="59" data-class="B" data-colour="Orange" data-shape="x-type">
   <a class="card" href="wp09/">
     <img src="wp09/wp09_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1092,7 +1176,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="8" data-damage="327.3" data-shield="190.4" data-hyperdrive="659.6" data-manoeuvrability="468.8" data-jump="3746" data-slots="66" data-class="B" data-colour="Black" data-shape="folding">
   <a class="card" href="wp08/">
     <img src="wp08/wp08_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1104,7 +1188,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="7" data-damage="393.4" data-shield="192.5" data-hyperdrive="652.7" data-manoeuvrability="482.9" data-jump="2069" data-slots="65" data-class="B" data-colour="Blue" data-shape="x-type">
   <a class="card" href="wp07/">
     <img src="wp07/wp07_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1116,7 +1200,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="6" data-damage="344.0" data-shield="205.5" data-hyperdrive="655.3" data-manoeuvrability="467.5" data-jump="1984" data-slots="63" data-class="B" data-colour="Black" data-shape="folding">
   <a class="card" href="wp06/">
     <img src="wp06/wp06_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1128,7 +1212,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="5" data-damage="431.5" data-shield="199.3" data-hyperdrive="660.7" data-manoeuvrability="474.9" data-jump="1994" data-slots="63" data-class="B" data-colour="Black" data-shape="x-type">
   <a class="card" href="wp05/">
     <img src="wp05/wp05_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1140,7 +1224,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="4" data-damage="345" data-shield="190" data-hyperdrive="631" data-manoeuvrability="461" data-jump="2380" data-slots="56" data-class="C" data-colour="Green" data-shape="folding">
   <a class="card" href="wp04/">
     <img src="wp04/wp04_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1152,7 +1236,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="3" data-damage="354.0" data-shield="203.1" data-hyperdrive="660.1" data-manoeuvrability="474.3" data-jump="1956" data-slots="59" data-class="C" data-colour="Black" data-shape="folding">
   <a class="card" href="wp03/">
     <img src="wp03/wp03_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1164,7 +1248,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="2" data-damage="392.4" data-shield="204.2" data-hyperdrive="636.1" data-manoeuvrability="473.0" data-jump="1847" data-slots="59" data-class="C" data-colour="Orange" data-shape="x-type">
   <a class="card" href="wp02/">
     <img src="wp02/wp02_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1176,7 +1260,7 @@
     </div>
   </a>
 </li>
-<li>
+<li data-wp="1" data-damage="414.4" data-shield="192.8" data-hyperdrive="657.0" data-manoeuvrability="477.6" data-jump="0" data-slots="54" data-class="C" data-colour="Red" data-shape="horizontal">
   <a class="card" href="wp01/">
     <img src="wp01/wp01_thumb.jpg" width="640" height="360" loading="lazy" alt="">
     <div class="card-body">
@@ -1209,5 +1293,6 @@
   </div>
 </div>
 <script src="assets/consent.js" data-gtm-id="GTM-WTL7LBSL" defer></script>
+<script src="assets/cards.js" defer></script>
 </body>
 </html>
