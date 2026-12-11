@@ -108,5 +108,11 @@ logged one waypoint at a time.
 | [101](wp101/) | Oanseo-Fulia XVII | 954,619 | 1,997 | B-class, 37+25 slots | Crimson-v |
 | [102](wp102/) | Lilyonk-Yelen VI | 952,601 | 2,018 | C-class, 37+26 slots | Crimson-κσ |
 | [103](wp103/) | Avitsii X | 950,635 | 1,966 | B-class, 37+26 slots | Flame-οψ |
+| [104](wp104/) | Eweste-Asga VIII | 948,660 | 1,975 | C-class, 33+23 slots | Reforged-σο |
+| [105](wp105/) | Himbaye-Abaet | 946,835 | 1,825 | C-class, 35+24 slots | α-Fire |
+| [106](wp106/) | Ryazin | 944,926 | 1,909 | B-class, 36+25 slots | Blessing-oy |
+| [107](wp107/) | Beijin-Zur XIV | 943,073 | 1,853 | C-class, 35+24 slots | Burned-ξκ |
+| [108](wp108/) | Kottinnsi | 941,002 | 2,071 | C-class, 33+23 slots | Reforged-ιλ |
+| [109](wp109/) | Yackelp-Tutsda | 938,970 | 2,032 | C-class, 32+22 slots | Blessed-T-2 |
 
 Data lives in [`waypoints.json`](waypoints.json).

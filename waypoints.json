@@ -4128,5 +4128,257 @@
       [2, 6],
       [2, 9]
     ]
+  },
+  {
+    "wp": 104,
+    "system": "Eweste-Asga VIII",
+    "galaxy": "Euclid",
+    "ly_from_core": 948660,
+    "planet_coords": "-27.68, +97.45",
+    "glyphs": "116063687690",
+    "found": {
+      "class": "C",
+      "slots": "33+23"
+    },
+    "s_class": {
+      "name": "Reforged-σο",
+      "damage": 371.9,
+      "shield": 197.7,
+      "hyperdrive": 653.2,
+      "manoeuvrability": 457.9
+    },
+    "colours": "Red hull, black wings and nose, cream roof panel and fins",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Reforged-ζ.",
+    "main_colour": "Red",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 8],
+      [2, 3],
+      [2, 5],
+      [3, 10]
+    ]
+  },
+  {
+    "wp": 105,
+    "system": "Himbaye-Abaet",
+    "galaxy": "Euclid",
+    "ly_from_core": 946835,
+    "planet_coords": "-32.94, -177.70",
+    "glyphs": "60176368468C",
+    "found": {
+      "class": "C",
+      "slots": "35+24"
+    },
+    "s_class": {
+      "name": "α-Fire",
+      "damage": 387.2,
+      "shield": 192.8,
+      "hyperdrive": 632.6,
+      "manoeuvrability": 483.1
+    },
+    "colours": "Red hull, cyan accent striping, black nose with red tri-arm emblem",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as β-Remnant.",
+    "main_colour": "Red",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 7],
+      [2, 2],
+      [2, 4],
+      [3, 1]
+    ]
+  },
+  {
+    "wp": 106,
+    "system": "Ryazin",
+    "galaxy": "Euclid",
+    "ly_from_core": 944926,
+    "planet_coords": "+66.34, -146.26",
+    "glyphs": "30C463681689",
+    "found": {
+      "class": "B",
+      "slots": "36+25"
+    },
+    "s_class": {
+      "name": "Blessing-oy",
+      "damage": 397.9,
+      "shield": 203.4,
+      "hyperdrive": 643.4,
+      "manoeuvrability": 490.9
+    },
+    "colours": "Black hull, blue-purple accents, red glowing nose ring and trim",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Shard-WP0-6.",
+    "main_colour": "Black",
+    "structure": "x-type",
+    "supercharged": "2 side-by-side pairs",
+    "supercharged_slots": [
+      [2, 5],
+      [2, 6],
+      [3, 7],
+      [3, 8]
+    ]
+  },
+  {
+    "wp": 107,
+    "system": "Beijin-Zur XIV",
+    "galaxy": "Euclid",
+    "ly_from_core": 943073,
+    "planet_coords": "-64.29, -94.06",
+    "glyphs": "50D56367E686",
+    "found": {
+      "class": "C",
+      "slots": "35+24"
+    },
+    "s_class": {
+      "name": "Burned-ξκ",
+      "damage": 407.6,
+      "shield": 204.8,
+      "hyperdrive": 658.4,
+      "manoeuvrability": 496.4
+    },
+    "colours": "Black hull, pale teal wing panels, glowing orange-red engine core",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ζ-Flameborn.",
+    "main_colour": "Black",
+    "structure": "x-type",
+    "supercharged": "2 stacked pairs",
+    "supercharged_slots": [
+      [1, 4],
+      [2, 4],
+      [2, 10],
+      [3, 10]
+    ]
+  },
+  {
+    "wp": 108,
+    "system": "Kottinnsi",
+    "galaxy": "Euclid",
+    "ly_from_core": 941002,
+    "planet_coords": "-34.77, +121.64",
+    "glyphs": "40B66367A682",
+    "found": {
+      "class": "C",
+      "slots": "33+23"
+    },
+    "s_class": {
+      "name": "Reforged-ιλ",
+      "damage": 363.7,
+      "shield": 194.6,
+      "hyperdrive": 635.8,
+      "manoeuvrability": 464.4
+    },
+    "colours": "Black hull, orange wings and roof panels, glowing red-orange triangle nose",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Fragment-G/N21/X.",
+    "main_colour": "Black",
+    "structure": "horizontal",
+    "supercharged": "3 in a row plus 1 apart",
+    "supercharged_slots": [
+      [2, 2],
+      [2, 3],
+      [2, 4],
+      [3, 6]
+    ]
+  },
+  {
+    "wp": 109,
+    "system": "Yackelp-Tutsda",
+    "galaxy": "Euclid",
+    "ly_from_core": 938970,
+    "planet_coords": "-0.34, +147.08",
+    "glyphs": "521B6367667E",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Blessed-T-2",
+      "damage": 338.1,
+      "shield": 204.4,
+      "hyperdrive": 636.7,
+      "manoeuvrability": 462.1
+    },
+    "colours": "Black hull, blue trim, red stripes, glowing red nose bar",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as x-Shard.",
+    "main_colour": "Black",
+    "structure": "horizontal",
+    "supercharged": "3 in an L plus 1 apart",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 2],
+      [2, 7],
+      [3, 1]
+    ]
   }
 ]
