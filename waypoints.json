@@ -4380,5 +4380,173 @@
       [2, 7],
       [3, 1]
     ]
+  },
+  {
+    "wp": 110,
+    "system": "Apostj-Nose XIX",
+    "galaxy": "Euclid",
+    "ly_from_core": 936988,
+    "planet_coords": "-66.38, -123.70",
+    "glyphs": "212E6367367B",
+    "found": {
+      "class": "C",
+      "slots": "36+25"
+    },
+    "s_class": {
+      "name": "Glass Soul-63K-26G/7",
+      "damage": 374.2,
+      "shield": 196.1,
+      "hyperdrive": 659.9,
+      "manoeuvrability": 464.0
+    },
+    "colours": "Orange hull, black wings, red accents and nose glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Reborn-V/65R-99A.",
+    "main_colour": "Orange",
+    "structure": "horizontal",
+    "supercharged": "3 in an L plus 1 apart",
+    "supercharged_slots": [
+      [1, 6],
+      [2, 5],
+      [2, 6],
+      [2, 10]
+    ]
+  },
+  {
+    "wp": 111,
+    "system": "Duenotri",
+    "galaxy": "Euclid",
+    "ly_from_core": 935174,
+    "planet_coords": "-62.57, +160.89",
+    "glyphs": "20E36266F678",
+    "found": {
+      "class": "C",
+      "slots": "33+22"
+    },
+    "s_class": {
+      "name": "α-Flame",
+      "damage": 336.4,
+      "shield": 198.5,
+      "hyperdrive": 658.5,
+      "manoeuvrability": 447.6
+    },
+    "colours": "Blue hull, white wings, black nose block, red trim",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Hunter-J-9P/67I.",
+    "main_colour": "Blue",
+    "structure": "x-type",
+    "supercharged": "3 in an L plus 1 apart",
+    "supercharged_slots": [
+      [1, 2],
+      [2, 1],
+      [2, 2],
+      [2, 10]
+    ]
+  },
+  {
+    "wp": 112,
+    "system": "Remyach XV",
+    "galaxy": "Euclid",
+    "ly_from_core": 933282,
+    "planet_coords": "-20.58, +50.64",
+    "glyphs": "40086266C674",
+    "found": {
+      "class": "B",
+      "slots": "35+24"
+    },
+    "s_class": {
+      "name": "Recovered-5B/H8/2",
+      "damage": 387.8,
+      "shield": 197.1,
+      "hyperdrive": 636.1,
+      "manoeuvrability": 472.7
+    },
+    "colours": "Orange hull, black body, glowing red triangle nose",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Salvaged-μ.",
+    "main_colour": "Orange",
+    "structure": "boxed",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 3],
+      [2, 2],
+      [2, 4],
+      [2, 7]
+    ]
+  },
+  {
+    "wp": 113,
+    "system": "Omplim-Nato",
+    "galaxy": "Euclid",
+    "ly_from_core": 931338,
+    "planet_coords": "-15.09, -172.45",
+    "glyphs": "40EC62669671",
+    "found": {
+      "class": "B",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "Burned-ω",
+      "damage": 352.9,
+      "shield": 196.9,
+      "hyperdrive": 634.4,
+      "manoeuvrability": 439.7
+    },
+    "colours": "Orange and black hull, gunmetal wings, red nose line",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Salvaged-λι.",
+    "main_colour": "Orange",
+    "structure": "folding",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 2],
+      [2, 3],
+      [2, 7],
+      [3, 9]
+    ]
   }
 ]

@@ -5,13 +5,45 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-11T05:25:45+00:00</updated>
+  <updated>2026-12-11T07:09:55+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 113: Omplim-Nato</title>
+    <link href="https://rimtocore.pelicanism.com/wp113/"/>
+    <id>https://rimtocore.pelicanism.com/wp113/</id>
+    <updated>2026-12-11T07:09:55+00:00</updated>
+    <summary>The Burned-ω at Omplim-Nato, 931,338 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp113/wp113_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Burned-ω at Omplim-Nato&quot;&gt;&lt;/p&gt;&lt;p&gt;931,338 LY from the core, 1,944 LY closer. Found B-class, 37+26 slots, upgraded to S-class as the Burned-ω.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 112: Remyach XV</title>
+    <link href="https://rimtocore.pelicanism.com/wp112/"/>
+    <id>https://rimtocore.pelicanism.com/wp112/</id>
+    <updated>2026-12-11T07:09:55+00:00</updated>
+    <summary>The Recovered-5B/H8/2 at Remyach XV, 933,282 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp112/wp112_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Recovered-5B/H8/2 at Remyach XV&quot;&gt;&lt;/p&gt;&lt;p&gt;933,282 LY from the core, 1,892 LY closer. Found B-class, 35+24 slots, upgraded to S-class as the Recovered-5B/H8/2.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 111: Duenotri</title>
+    <link href="https://rimtocore.pelicanism.com/wp111/"/>
+    <id>https://rimtocore.pelicanism.com/wp111/</id>
+    <updated>2026-12-11T07:09:55+00:00</updated>
+    <summary>The α-Flame at Duenotri, 935,174 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp111/wp111_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: α-Flame at Duenotri&quot;&gt;&lt;/p&gt;&lt;p&gt;935,174 LY from the core, 1,814 LY closer. Found C-class, 33+22 slots, upgraded to S-class as the α-Flame.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 110: Apostj-Nose XIX</title>
+    <link href="https://rimtocore.pelicanism.com/wp110/"/>
+    <id>https://rimtocore.pelicanism.com/wp110/</id>
+    <updated>2026-12-11T07:09:55+00:00</updated>
+    <summary>The Glass Soul-63K-26G/7 at Apostj-Nose XIX, 936,988 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp110/wp110_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Glass Soul-63K-26G/7 at Apostj-Nose XIX&quot;&gt;&lt;/p&gt;&lt;p&gt;936,988 LY from the core, 1,982 LY closer. Found C-class, 36+25 slots, upgraded to S-class as the Glass Soul-63K-26G/7.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 109: Yackelp-Tutsda</title>
     <link href="https://rimtocore.pelicanism.com/wp109/"/>
     <id>https://rimtocore.pelicanism.com/wp109/</id>
-    <updated>2026-12-11T05:25:45+00:00</updated>
+    <updated>2026-12-11T16:25:57+11:00</updated>
     <summary>The Blessed-T-2 at Yackelp-Tutsda, 938,970 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp109/wp109_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Blessed-T-2 at Yackelp-Tutsda&quot;&gt;&lt;/p&gt;&lt;p&gt;938,970 LY from the core, 2,032 LY closer. Found C-class, 32+22 slots, upgraded to S-class as the Blessed-T-2.&lt;/p&gt;</content>
   </entry>
@@ -19,7 +51,7 @@
     <title>Waypoint 108: Kottinnsi</title>
     <link href="https://rimtocore.pelicanism.com/wp108/"/>
     <id>https://rimtocore.pelicanism.com/wp108/</id>
-    <updated>2026-12-11T05:25:45+00:00</updated>
+    <updated>2026-12-11T16:25:57+11:00</updated>
     <summary>The Reforged-ιλ at Kottinnsi, 941,002 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp108/wp108_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Reforged-ιλ at Kottinnsi&quot;&gt;&lt;/p&gt;&lt;p&gt;941,002 LY from the core, 2,071 LY closer. Found C-class, 33+23 slots, upgraded to S-class as the Reforged-ιλ.&lt;/p&gt;</content>
   </entry>
@@ -27,7 +59,7 @@
     <title>Waypoint 107: Beijin-Zur XIV</title>
     <link href="https://rimtocore.pelicanism.com/wp107/"/>
     <id>https://rimtocore.pelicanism.com/wp107/</id>
-    <updated>2026-12-11T05:25:45+00:00</updated>
+    <updated>2026-12-11T16:25:57+11:00</updated>
     <summary>The Burned-ξκ at Beijin-Zur XIV, 943,073 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp107/wp107_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Burned-ξκ at Beijin-Zur XIV&quot;&gt;&lt;/p&gt;&lt;p&gt;943,073 LY from the core, 1,853 LY closer. Found C-class, 35+24 slots, upgraded to S-class as the Burned-ξκ.&lt;/p&gt;</content>
   </entry>
@@ -35,7 +67,7 @@
     <title>Waypoint 106: Ryazin</title>
     <link href="https://rimtocore.pelicanism.com/wp106/"/>
     <id>https://rimtocore.pelicanism.com/wp106/</id>
-    <updated>2026-12-11T05:25:45+00:00</updated>
+    <updated>2026-12-11T16:25:57+11:00</updated>
     <summary>The Blessing-oy at Ryazin, 944,926 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp106/wp106_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Blessing-oy at Ryazin&quot;&gt;&lt;/p&gt;&lt;p&gt;944,926 LY from the core, 1,909 LY closer. Found B-class, 36+25 slots, upgraded to S-class as the Blessing-oy.&lt;/p&gt;</content>
   </entry>
@@ -43,7 +75,7 @@
     <title>Waypoint 105: Himbaye-Abaet</title>
     <link href="https://rimtocore.pelicanism.com/wp105/"/>
     <id>https://rimtocore.pelicanism.com/wp105/</id>
-    <updated>2026-12-11T05:25:45+00:00</updated>
+    <updated>2026-12-11T16:25:57+11:00</updated>
     <summary>The α-Fire at Himbaye-Abaet, 946,835 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp105/wp105_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: α-Fire at Himbaye-Abaet&quot;&gt;&lt;/p&gt;&lt;p&gt;946,835 LY from the core, 1,825 LY closer. Found C-class, 35+24 slots, upgraded to S-class as the α-Fire.&lt;/p&gt;</content>
   </entry>
@@ -51,7 +83,7 @@
     <title>Waypoint 104: Eweste-Asga VIII</title>
     <link href="https://rimtocore.pelicanism.com/wp104/"/>
     <id>https://rimtocore.pelicanism.com/wp104/</id>
-    <updated>2026-12-11T05:25:45+00:00</updated>
+    <updated>2026-12-11T16:25:57+11:00</updated>
     <summary>The Reforged-σο at Eweste-Asga VIII, 948,660 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp104/wp104_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Reforged-σο at Eweste-Asga VIII&quot;&gt;&lt;/p&gt;&lt;p&gt;948,660 LY from the core, 1,975 LY closer. Found C-class, 33+23 slots, upgraded to S-class as the Reforged-σο.&lt;/p&gt;</content>
   </entry>
@@ -214,37 +246,5 @@
     <updated>2026-12-09T13:20:25+11:00</updated>
     <summary>The Shard-λ at Oogism VIII, 987,403 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp84/wp84_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Shard-λ at Oogism VIII&quot;&gt;&lt;/p&gt;&lt;p&gt;987,403 LY from the core, 2,012 LY closer. Found C-class, 35+24 slots, upgraded to S-class as the Shard-λ.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 83: Gogwach IV</title>
-    <link href="https://rimtocore.pelicanism.com/wp83/"/>
-    <id>https://rimtocore.pelicanism.com/wp83/</id>
-    <updated>2026-12-09T13:20:25+11:00</updated>
-    <summary>The Flame-ρπ at Gogwach IV, 989,415 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp83/wp83_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Flame-ρπ at Gogwach IV&quot;&gt;&lt;/p&gt;&lt;p&gt;989,415 LY from the core, 1,919 LY closer. Found B-class, 38+26 slots, upgraded to S-class as the Flame-ρπ.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 82: Lamayo-Gamig</title>
-    <link href="https://rimtocore.pelicanism.com/wp82/"/>
-    <id>https://rimtocore.pelicanism.com/wp82/</id>
-    <updated>2026-12-09T10:40:56+11:00</updated>
-    <summary>The Glass Soul-ξ at Lamayo-Gamig, 991,334 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp82/wp82_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Glass Soul-ξ at Lamayo-Gamig&quot;&gt;&lt;/p&gt;&lt;p&gt;991,334 LY from the core, 2,057 LY closer. Found A-class, 40+28 slots, upgraded to S-class as the Glass Soul-ξ.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 81: Higariwo</title>
-    <link href="https://rimtocore.pelicanism.com/wp81/"/>
-    <id>https://rimtocore.pelicanism.com/wp81/</id>
-    <updated>2026-12-08T19:53:12+11:00</updated>
-    <summary>The ζ-Fire at Higariwo, 993,391 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp81/wp81_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ζ-Fire at Higariwo&quot;&gt;&lt;/p&gt;&lt;p&gt;993,391 LY from the core, 1,964 LY closer. Found B-class, 39+27 slots, upgraded to S-class as the ζ-Fire.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 80: Swickwar</title>
-    <link href="https://rimtocore.pelicanism.com/wp80/"/>
-    <id>https://rimtocore.pelicanism.com/wp80/</id>
-    <updated>2026-12-08T19:53:12+11:00</updated>
-    <summary>The Hunter-T-O13 at Swickwar, 995,355 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp80/wp80_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Hunter-T-O13 at Swickwar&quot;&gt;&lt;/p&gt;&lt;p&gt;995,355 LY from the core, 2,016 LY closer. Found C-class, 33+23 slots, upgraded to S-class as the Hunter-T-O13.&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -114,5 +114,9 @@ logged one waypoint at a time.
 | [107](wp107/) | Beijin-Zur XIV | 943,073 | 1,853 | C-class, 35+24 slots | Burned-ξκ |
 | [108](wp108/) | Kottinnsi | 941,002 | 2,071 | C-class, 33+23 slots | Reforged-ιλ |
 | [109](wp109/) | Yackelp-Tutsda | 938,970 | 2,032 | C-class, 32+22 slots | Blessed-T-2 |
+| [110](wp110/) | Apostj-Nose XIX | 936,988 | 1,982 | C-class, 36+25 slots | Glass Soul-63K-26G/7 |
+| [111](wp111/) | Duenotri | 935,174 | 1,814 | C-class, 33+22 slots | α-Flame |
+| [112](wp112/) | Remyach XV | 933,282 | 1,892 | B-class, 35+24 slots | Recovered-5B/H8/2 |
+| [113](wp113/) | Omplim-Nato | 931,338 | 1,944 | B-class, 37+26 slots | Burned-ω |
 
 Data lives in [`waypoints.json`](waypoints.json).
