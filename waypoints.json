@@ -4548,5 +4548,215 @@
       [2, 7],
       [3, 9]
     ]
+  },
+  {
+    "wp": 114,
+    "system": "Makhro-Nikyer XI",
+    "galaxy": "Euclid",
+    "ly_from_core": 929268,
+    "planet_coords": "+21.01, -146.38",
+    "glyphs": "21986266566D",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Blessed-υθ",
+      "damage": 340.8,
+      "shield": 201.5,
+      "hyperdrive": 657.0,
+      "manoeuvrability": 468.5
+    },
+    "colours": "Yellow and blue hull, black nose, red glow line",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Hope-μ.",
+    "main_colour": "Yellow",
+    "structure": "horizontal",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 1],
+      [3, 1],
+      [3, 9]
+    ]
+  },
+  {
+    "wp": 115,
+    "system": "Hibari-Hidam",
+    "galaxy": "Euclid",
+    "ly_from_core": 927217,
+    "planet_coords": "+58.79, +175.83",
+    "glyphs": "300D62662669",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Reforged-ηυ",
+      "damage": 357.1,
+      "shield": 194.4,
+      "hyperdrive": 649.5,
+      "manoeuvrability": 461.1
+    },
+    "colours": "Black hull and wings, blue nose, red accent lines",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Blessing-ξ.",
+    "main_colour": "Black",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 3],
+      [2, 1],
+      [2, 7],
+      [3, 10]
+    ]
+  },
+  {
+    "wp": 116,
+    "system": "Kondrovs",
+    "galaxy": "Euclid",
+    "ly_from_core": 925160,
+    "planet_coords": "+72.59, -39.24",
+    "glyphs": "22276265F665",
+    "found": {
+      "class": "B",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "Shard-υσ",
+      "damage": 355.2,
+      "shield": 200.0,
+      "hyperdrive": 639.1,
+      "manoeuvrability": 466.1
+    },
+    "colours": "Black hull and wings, orange panels, red nose line",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Shard-μυ.",
+    "main_colour": "Black",
+    "structure": "folding",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [2, 2],
+      [2, 3],
+      [2, 9],
+      [3, 6]
+    ]
+  },
+  {
+    "wp": 117,
+    "system": "Goborig",
+    "galaxy": "Euclid",
+    "ly_from_core": 923140,
+    "planet_coords": "+72.71, +22.98",
+    "glyphs": "10E96265B662",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Fire-YM1/R",
+      "damage": 351.8,
+      "shield": 203.2,
+      "hyperdrive": 659.1,
+      "manoeuvrability": 481.7
+    },
+    "colours": "Green hull, yellow spine, grey wings, red nose line",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Flame-ι.",
+    "main_colour": "Green",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 1],
+      [3, 3],
+      [3, 10]
+    ]
+  },
+  {
+    "wp": 118,
+    "system": "Yugninga I",
+    "galaxy": "Euclid",
+    "ly_from_core": 921104,
+    "planet_coords": "-22.42, +113.08",
+    "glyphs": "110A6265865E",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "γ-Salvaged",
+      "damage": 393.6,
+      "shield": 203.9,
+      "hyperdrive": 640.5,
+      "manoeuvrability": 481.2
+    },
+    "colours": "Black hull and wings, orange wing panels, yellow cockpit blocks, red nose line",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Reborn-π.",
+    "main_colour": "Black",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 7],
+      [2, 1],
+      [2, 10],
+      [3, 6]
+    ]
   }
 ]

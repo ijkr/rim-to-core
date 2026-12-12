@@ -118,5 +118,10 @@ logged one waypoint at a time.
 | [111](wp111/) | Duenotri | 935,174 | 1,814 | C-class, 33+22 slots | α-Flame |
 | [112](wp112/) | Remyach XV | 933,282 | 1,892 | B-class, 35+24 slots | Recovered-5B/H8/2 |
 | [113](wp113/) | Omplim-Nato | 931,338 | 1,944 | B-class, 37+26 slots | Burned-ω |
+| [114](wp114/) | Makhro-Nikyer XI | 929,268 | 2,070 | C-class, 32+22 slots | Blessed-υθ |
+| [115](wp115/) | Hibari-Hidam | 927,217 | 2,051 | C-class, 32+22 slots | Reforged-ηυ |
+| [116](wp116/) | Kondrovs | 925,160 | 2,057 | B-class, 39+27 slots | Shard-υσ |
+| [117](wp117/) | Goborig | 923,140 | 2,020 | C-class, 32+22 slots | Fire-YM1/R |
+| [118](wp118/) | Yugninga I | 921,104 | 2,036 | A-class, 40+28 slots | γ-Salvaged |
 
 Data lives in [`waypoints.json`](waypoints.json).
