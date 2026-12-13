@@ -4926,5 +4926,47 @@
       [2, 1],
       [2, 7]
     ]
+  },
+  {
+    "wp": 123,
+    "system": "Itamil-Syv",
+    "galaxy": "Euclid",
+    "ly_from_core": 911124,
+    "planet_coords": "-26.64, -132.59",
+    "glyphs": "10A86264664D",
+    "found": {
+      "class": "B",
+      "slots": "38+27"
+    },
+    "s_class": {
+      "name": "Crimson-ψ",
+      "damage": 421.0,
+      "shield": 199.6,
+      "hyperdrive": 650.8,
+      "manoeuvrability": 484.7
+    },
+    "colours": "Charcoal-black hull with white stripes, red accents, yellow trim",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as φ-Hope.",
+    "main_colour": "Black",
+    "structure": "horizontal",
+    "supercharged": "T-shape",
+    "supercharged_slots": [
+      [2, 7],
+      [2, 8],
+      [2, 9],
+      [3, 8]
+    ]
   }
 ]

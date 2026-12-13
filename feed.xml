@@ -5,13 +5,21 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-13T02:55:19+00:00</updated>
+  <updated>2026-12-13T03:23:11+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 123: Itamil-Syv</title>
+    <link href="https://rimtocore.pelicanism.com/wp123/"/>
+    <id>https://rimtocore.pelicanism.com/wp123/</id>
+    <updated>2026-12-13T03:23:11+00:00</updated>
+    <summary>The Crimson-ψ at Itamil-Syv, 911,124 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp123/wp123_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Crimson-ψ at Itamil-Syv&quot;&gt;&lt;/p&gt;&lt;p&gt;911,124 LY from the core, 1,958 LY closer. Found B-class, 38+27 slots, upgraded to S-class as the Crimson-ψ.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 122: Izawan-Gerti</title>
     <link href="https://rimtocore.pelicanism.com/wp122/"/>
     <id>https://rimtocore.pelicanism.com/wp122/</id>
-    <updated>2026-12-13T02:55:19+00:00</updated>
+    <updated>2026-12-13T13:55:39+11:00</updated>
     <summary>The β-Aeron at Izawan-Gerti, 913,082 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp122/wp122_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: β-Aeron at Izawan-Gerti&quot;&gt;&lt;/p&gt;&lt;p&gt;913,082 LY from the core, 2,031 LY closer. Found C-class, 32+22 slots, upgraded to S-class as the β-Aeron.&lt;/p&gt;</content>
   </entry>
@@ -19,7 +27,7 @@
     <title>Waypoint 121: Rixoisa-Ogan I</title>
     <link href="https://rimtocore.pelicanism.com/wp121/"/>
     <id>https://rimtocore.pelicanism.com/wp121/</id>
-    <updated>2026-12-13T02:55:19+00:00</updated>
+    <updated>2026-12-13T13:55:39+11:00</updated>
     <summary>The Blessing-9/K/43W at Rixoisa-Ogan I, 915,113 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp121/wp121_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Blessing-9/K/43W at Rixoisa-Ogan I&quot;&gt;&lt;/p&gt;&lt;p&gt;915,113 LY from the core, 1,910 LY closer. Found A-class, 40+28 slots, upgraded to S-class as the Blessing-9/K/43W.&lt;/p&gt;</content>
   </entry>
@@ -27,7 +35,7 @@
     <title>Waypoint 120: Suqiao</title>
     <link href="https://rimtocore.pelicanism.com/wp120/"/>
     <id>https://rimtocore.pelicanism.com/wp120/</id>
-    <updated>2026-12-13T02:55:19+00:00</updated>
+    <updated>2026-12-13T13:55:39+11:00</updated>
     <summary>The Hunter-xι at Suqiao, 917,023 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp120/wp120_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Hunter-xι at Suqiao&quot;&gt;&lt;/p&gt;&lt;p&gt;917,023 LY from the core, 2,051 LY closer. Found A-class, 40+28 slots, upgraded to S-class as the Hunter-xι.&lt;/p&gt;</content>
   </entry>
@@ -35,7 +43,7 @@
     <title>Waypoint 119: Semdonq-Afs</title>
     <link href="https://rimtocore.pelicanism.com/wp119/"/>
     <id>https://rimtocore.pelicanism.com/wp119/</id>
-    <updated>2026-12-13T02:55:19+00:00</updated>
+    <updated>2026-12-13T13:55:39+11:00</updated>
     <summary>The ε-Shard at Semdonq-Afs, 919,074 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp119/wp119_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ε-Shard at Semdonq-Afs&quot;&gt;&lt;/p&gt;&lt;p&gt;919,074 LY from the core, 2,030 LY closer. Found C-class, 33+22 slots, upgraded to S-class as the ε-Shard.&lt;/p&gt;</content>
   </entry>
@@ -238,13 +246,5 @@
     <updated>2026-12-10T07:28:24+11:00</updated>
     <summary>The Hope-α at Duhshy-Rumaz, 968,487 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp94/wp94_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Hope-α at Duhshy-Rumaz&quot;&gt;&lt;/p&gt;&lt;p&gt;968,487 LY from the core, 1,768 LY closer. Found C-class, 36+25 slots, upgraded to S-class as the Hope-α.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 93: Hyperit-Slet XV</title>
-    <link href="https://rimtocore.pelicanism.com/wp93/"/>
-    <id>https://rimtocore.pelicanism.com/wp93/</id>
-    <updated>2026-12-10T07:28:24+11:00</updated>
-    <summary>The Salvaged-4/8/C36 at Hyperit-Slet XV, 970,255 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp93/wp93_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Salvaged-4/8/C36 at Hyperit-Slet XV&quot;&gt;&lt;/p&gt;&lt;p&gt;970,255 LY from the core, 1,889 LY closer. Found B-class, 38+26 slots, upgraded to S-class as the Salvaged-4/8/C36.&lt;/p&gt;</content>
   </entry>
 </feed>

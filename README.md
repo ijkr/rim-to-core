@@ -127,5 +127,6 @@ logged one waypoint at a time.
 | [120](wp120/) | Suqiao | 917,023 | 2,051 | A-class, 40+28 slots | Hunter-xι |
 | [121](wp121/) | Rixoisa-Ogan I | 915,113 | 1,910 | A-class, 40+28 slots | Blessing-9/K/43W |
 | [122](wp122/) | Izawan-Gerti | 913,082 | 2,031 | C-class, 32+22 slots | β-Aeron |
+| [123](wp123/) | Itamil-Syv | 911,124 | 1,958 | B-class, 38+27 slots | Crimson-ψ |
 
 Data lives in [`waypoints.json`](waypoints.json).
