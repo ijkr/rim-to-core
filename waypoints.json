@@ -4666,7 +4666,7 @@
     "posted": false,
     "notes": "Found as Shard-μυ.",
     "main_colour": "Black",
-    "structure": "folding",
+    "structure": "horizontal",
     "supercharged": "2 together, 2 apart",
     "supercharged_slots": [
       [2, 2],
@@ -4757,6 +4757,174 @@
       [2, 1],
       [2, 10],
       [3, 6]
+    ]
+  },
+  {
+    "wp": 119,
+    "system": "Semdonq-Afs",
+    "galaxy": "Euclid",
+    "ly_from_core": 919074,
+    "planet_coords": "-44.58, -163.15",
+    "glyphs": "31F86265465A",
+    "found": {
+      "class": "C",
+      "slots": "33+22"
+    },
+    "s_class": {
+      "name": "ε-Shard",
+      "damage": 383.9,
+      "shield": 200.1,
+      "hyperdrive": 660.3,
+      "manoeuvrability": 494.9
+    },
+    "colours": "Yellow hull, red top hatch, black nose, red underside",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as η-Reforged.",
+    "main_colour": "Yellow",
+    "structure": "boxed",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 8],
+      [2, 2],
+      [2, 7],
+      [3, 10]
+    ]
+  },
+  {
+    "wp": 120,
+    "system": "Suqiao",
+    "galaxy": "Euclid",
+    "ly_from_core": 917023,
+    "planet_coords": "-42.50, -45.73",
+    "glyphs": "616762650657",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "Hunter-xι",
+      "damage": 393.3,
+      "shield": 199.0,
+      "hyperdrive": 635.7,
+      "manoeuvrability": 479.3
+    },
+    "colours": "Black hull and wings, red glowing nose chevron, white engine pods",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ψ-Fragment.",
+    "main_colour": "Black",
+    "structure": "folding",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 1],
+      [2, 6],
+      [2, 9],
+      [2, 10]
+    ]
+  },
+  {
+    "wp": 121,
+    "system": "Rixoisa-Ogan I",
+    "galaxy": "Euclid",
+    "ly_from_core": 915113,
+    "planet_coords": "-3.74, +129.11",
+    "glyphs": "10A06264D654",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "Blessing-9/K/43W",
+      "damage": 345.6,
+      "shield": 205.4,
+      "hyperdrive": 632.8,
+      "manoeuvrability": 475.7
+    },
+    "colours": "Yellow-orange hull, green nose block, black nose",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Flameborn-φδ.",
+    "main_colour": "Yellow",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 1],
+      [1, 7],
+      [2, 10],
+      [3, 1]
+    ]
+  },
+  {
+    "wp": 122,
+    "system": "Izawan-Gerti",
+    "galaxy": "Euclid",
+    "ly_from_core": 913082,
+    "planet_coords": "-29.93, -38.69",
+    "glyphs": "317362649650",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "β-Aeron",
+      "damage": 383.2,
+      "shield": 196.8,
+      "hyperdrive": 639.5,
+      "manoeuvrability": 460.1
+    },
+    "colours": "Orange hull and wings, white underwings, black rear block, blue front intakes",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Hope-ι.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 3],
+      [1, 4],
+      [2, 1],
+      [2, 7]
     ]
   }
 ]

@@ -123,5 +123,9 @@ logged one waypoint at a time.
 | [116](wp116/) | Kondrovs | 925,160 | 2,057 | B-class, 39+27 slots | Shard-υσ |
 | [117](wp117/) | Goborig | 923,140 | 2,020 | C-class, 32+22 slots | Fire-YM1/R |
 | [118](wp118/) | Yugninga I | 921,104 | 2,036 | A-class, 40+28 slots | γ-Salvaged |
+| [119](wp119/) | Semdonq-Afs | 919,074 | 2,030 | C-class, 33+22 slots | ε-Shard |
+| [120](wp120/) | Suqiao | 917,023 | 2,051 | A-class, 40+28 slots | Hunter-xι |
+| [121](wp121/) | Rixoisa-Ogan I | 915,113 | 1,910 | A-class, 40+28 slots | Blessing-9/K/43W |
+| [122](wp122/) | Izawan-Gerti | 913,082 | 2,031 | C-class, 32+22 slots | β-Aeron |
 
 Data lives in [`waypoints.json`](waypoints.json).
