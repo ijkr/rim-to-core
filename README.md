@@ -128,5 +128,10 @@ logged one waypoint at a time.
 | [121](wp121/) | Rixoisa-Ogan I | 915,113 | 1,910 | A-class, 40+28 slots | Blessing-9/K/43W |
 | [122](wp122/) | Izawan-Gerti | 913,082 | 2,031 | C-class, 32+22 slots | β-Aeron |
 | [123](wp123/) | Itamil-Syv | 911,124 | 1,958 | B-class, 38+27 slots | Crimson-ψ |
+| [124](wp124/) | Koshyuanj XII | 909,090 | 2,034 | A-class, 40+28 slots | Fire-θψ |
+| [125](wp125/) | Ilyuch-Alyk | 907,088 | 2,002 | B-class, 39+27 slots | Blessed-κ |
+| [126](wp126/) | Omnariu | 905,249 | 1,839 | B-class, 38+26 slots | Crimson-GJ5/3 |
+| [127](wp127/) | Dubovk IV | 903,193 | 2,056 | B-class, 36+25 slots | Blessed-δ |
+| [128](wp128/) | Exleycia | 901,337 | 1,856 | B-class, 38+26 slots | ψ-Crimson |
 
 Data lives in [`waypoints.json`](waypoints.json).

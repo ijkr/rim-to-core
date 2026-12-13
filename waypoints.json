@@ -4582,7 +4582,7 @@
     "posted": false,
     "notes": "Found as Hope-μ.",
     "main_colour": "Yellow",
-    "structure": "horizontal",
+    "structure": "boxed",
     "supercharged": "2 together, 2 apart",
     "supercharged_slots": [
       [1, 5],
@@ -4708,7 +4708,7 @@
     "posted": false,
     "notes": "Found as Flame-ι.",
     "main_colour": "Green",
-    "structure": "horizontal",
+    "structure": "x-type",
     "supercharged": "Scattered",
     "supercharged_slots": [
       [1, 5],
@@ -4967,6 +4967,216 @@
       [2, 8],
       [2, 9],
       [3, 8]
+    ]
+  },
+  {
+    "wp": 124,
+    "system": "Koshyuanj XII",
+    "galaxy": "Euclid",
+    "ly_from_core": 909090,
+    "planet_coords": "-23.45, -70.07",
+    "glyphs": "51F262642649",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "Fire-θψ",
+      "damage": 398.2,
+      "shield": 204.7,
+      "hyperdrive": 658.6,
+      "manoeuvrability": 483.3
+    },
+    "colours": "Black hull, periwinkle-blue wings and engine pods, red glow strip",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Recovered-σμ.",
+    "main_colour": "Black",
+    "structure": "folding",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [2, 4],
+      [2, 7],
+      [2, 10],
+      [3, 6]
+    ]
+  },
+  {
+    "wp": 125,
+    "system": "Ilyuch-Alyk",
+    "galaxy": "Euclid",
+    "ly_from_core": 907088,
+    "planet_coords": "+35.08, +22.03",
+    "glyphs": "21546163E646",
+    "found": {
+      "class": "B",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "Blessed-κ",
+      "damage": 377.8,
+      "shield": 198.2,
+      "hyperdrive": 642.2,
+      "manoeuvrability": 451.2
+    },
+    "colours": "Orange hull and wings, black rear block, grey-white engine pods, red glow triangle",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Recovered-ξ.",
+    "main_colour": "Orange",
+    "structure": "folding",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 4],
+      [1, 5],
+      [2, 6],
+      [2, 9]
+    ]
+  },
+  {
+    "wp": 126,
+    "system": "Omnariu",
+    "galaxy": "Euclid",
+    "ly_from_core": 905249,
+    "planet_coords": "+11.87, -99.59",
+    "glyphs": "21136163B643",
+    "found": {
+      "class": "B",
+      "slots": "38+26"
+    },
+    "s_class": {
+      "name": "Crimson-GJ5/3",
+      "damage": 392.2,
+      "shield": 201.7,
+      "hyperdrive": 646.0,
+      "manoeuvrability": 484.6
+    },
+    "colours": "Black hull, red wings and top panel, white trim, red glow strip",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Recovered-TM6/I-FE4.",
+    "main_colour": "Black",
+    "structure": "boxed",
+    "supercharged": "2 stacked pairs",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 5],
+      [2, 8],
+      [3, 8]
+    ]
+  },
+  {
+    "wp": 127,
+    "system": "Dubovk IV",
+    "galaxy": "Euclid",
+    "ly_from_core": 903193,
+    "planet_coords": "+28.69, +124.92",
+    "glyphs": "51D36163763F",
+    "found": {
+      "class": "B",
+      "slots": "36+25"
+    },
+    "s_class": {
+      "name": "Blessed-δ",
+      "damage": 390.1,
+      "shield": 195.2,
+      "hyperdrive": 642.9,
+      "manoeuvrability": 461.0
+    },
+    "colours": "Orange hull and wings, black rear block with red tri-glow, white-grey top, blue underside",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Aeron-δ.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 4],
+      [2, 1],
+      [2, 6],
+      [2, 7]
+    ]
+  },
+  {
+    "wp": 128,
+    "system": "Exleycia",
+    "galaxy": "Euclid",
+    "ly_from_core": 901337,
+    "planet_coords": "+40.18, -3.55",
+    "glyphs": "315A6163463C",
+    "found": {
+      "class": "B",
+      "slots": "38+26"
+    },
+    "s_class": {
+      "name": "ψ-Crimson",
+      "damage": 390.9,
+      "shield": 198.7,
+      "hyperdrive": 647.0,
+      "manoeuvrability": 493.0
+    },
+    "colours": "Red hull, black/grey engine pods and underside, amber cockpit glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "thrusters",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Reforged-W69-5.",
+    "main_colour": "Red",
+    "structure": "horizontal",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 2],
+      [2, 7],
+      [2, 8],
+      [3, 6]
     ]
   }
 ]

@@ -5,13 +5,53 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-13T03:23:11+00:00</updated>
+  <updated>2026-12-13T10:06:07+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 128: Exleycia</title>
+    <link href="https://rimtocore.pelicanism.com/wp128/"/>
+    <id>https://rimtocore.pelicanism.com/wp128/</id>
+    <updated>2026-12-13T10:06:07+00:00</updated>
+    <summary>The ψ-Crimson at Exleycia, 901,337 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp128/wp128_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ψ-Crimson at Exleycia&quot;&gt;&lt;/p&gt;&lt;p&gt;901,337 LY from the core, 1,856 LY closer. Found B-class, 38+26 slots, upgraded to S-class as the ψ-Crimson.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 127: Dubovk IV</title>
+    <link href="https://rimtocore.pelicanism.com/wp127/"/>
+    <id>https://rimtocore.pelicanism.com/wp127/</id>
+    <updated>2026-12-13T10:06:07+00:00</updated>
+    <summary>The Blessed-δ at Dubovk IV, 903,193 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp127/wp127_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Blessed-δ at Dubovk IV&quot;&gt;&lt;/p&gt;&lt;p&gt;903,193 LY from the core, 2,056 LY closer. Found B-class, 36+25 slots, upgraded to S-class as the Blessed-δ.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 126: Omnariu</title>
+    <link href="https://rimtocore.pelicanism.com/wp126/"/>
+    <id>https://rimtocore.pelicanism.com/wp126/</id>
+    <updated>2026-12-13T10:06:07+00:00</updated>
+    <summary>The Crimson-GJ5/3 at Omnariu, 905,249 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp126/wp126_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Crimson-GJ5/3 at Omnariu&quot;&gt;&lt;/p&gt;&lt;p&gt;905,249 LY from the core, 1,839 LY closer. Found B-class, 38+26 slots, upgraded to S-class as the Crimson-GJ5/3.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 125: Ilyuch-Alyk</title>
+    <link href="https://rimtocore.pelicanism.com/wp125/"/>
+    <id>https://rimtocore.pelicanism.com/wp125/</id>
+    <updated>2026-12-13T10:06:07+00:00</updated>
+    <summary>The Blessed-κ at Ilyuch-Alyk, 907,088 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp125/wp125_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Blessed-κ at Ilyuch-Alyk&quot;&gt;&lt;/p&gt;&lt;p&gt;907,088 LY from the core, 2,002 LY closer. Found B-class, 39+27 slots, upgraded to S-class as the Blessed-κ.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 124: Koshyuanj XII</title>
+    <link href="https://rimtocore.pelicanism.com/wp124/"/>
+    <id>https://rimtocore.pelicanism.com/wp124/</id>
+    <updated>2026-12-13T10:06:07+00:00</updated>
+    <summary>The Fire-θψ at Koshyuanj XII, 909,090 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp124/wp124_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Fire-θψ at Koshyuanj XII&quot;&gt;&lt;/p&gt;&lt;p&gt;909,090 LY from the core, 2,034 LY closer. Found A-class, 40+28 slots, upgraded to S-class as the Fire-θψ.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 123: Itamil-Syv</title>
     <link href="https://rimtocore.pelicanism.com/wp123/"/>
     <id>https://rimtocore.pelicanism.com/wp123/</id>
-    <updated>2026-12-13T03:23:11+00:00</updated>
+    <updated>2026-12-13T14:23:20+11:00</updated>
     <summary>The Crimson-ψ at Itamil-Syv, 911,124 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp123/wp123_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Crimson-ψ at Itamil-Syv&quot;&gt;&lt;/p&gt;&lt;p&gt;911,124 LY from the core, 1,958 LY closer. Found B-class, 38+27 slots, upgraded to S-class as the Crimson-ψ.&lt;/p&gt;</content>
   </entry>
@@ -206,45 +246,5 @@
     <updated>2026-12-10T13:44:21+11:00</updated>
     <summary>The Hunter-vσ at Rogopotk, 958,610 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp99/wp99_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Hunter-vσ at Rogopotk&quot;&gt;&lt;/p&gt;&lt;p&gt;958,610 LY from the core, 1,976 LY closer. Found C-class, 32+22 slots, upgraded to S-class as the Hunter-vσ.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 98: Rubritu-Etch</title>
-    <link href="https://rimtocore.pelicanism.com/wp98/"/>
-    <id>https://rimtocore.pelicanism.com/wp98/</id>
-    <updated>2026-12-10T13:44:21+11:00</updated>
-    <summary>The β-Crimson at Rubritu-Etch, 960,586 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp98/wp98_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: β-Crimson at Rubritu-Etch&quot;&gt;&lt;/p&gt;&lt;p&gt;960,586 LY from the core, 1,807 LY closer. Found A-class, 39+27 slots, upgraded to S-class as the β-Crimson.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 97: Etwooler</title>
-    <link href="https://rimtocore.pelicanism.com/wp97/"/>
-    <id>https://rimtocore.pelicanism.com/wp97/</id>
-    <updated>2026-12-10T13:44:21+11:00</updated>
-    <summary>The Aeron-υ at Etwooler, 962,393 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp97/wp97_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Aeron-υ at Etwooler&quot;&gt;&lt;/p&gt;&lt;p&gt;962,393 LY from the core, 1,992 LY closer. Found C-class, 36+25 slots, upgraded to S-class as the Aeron-υ.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 96: Urgeli-Top</title>
-    <link href="https://rimtocore.pelicanism.com/wp96/"/>
-    <id>https://rimtocore.pelicanism.com/wp96/</id>
-    <updated>2026-12-10T13:44:21+11:00</updated>
-    <summary>The ι-Salvaged at Urgeli-Top, 964,385 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp96/wp96_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ι-Salvaged at Urgeli-Top&quot;&gt;&lt;/p&gt;&lt;p&gt;964,385 LY from the core, 2,070 LY closer. Found C-class, 35+24 slots, upgraded to S-class as the ι-Salvaged.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 95: Haxinleu</title>
-    <link href="https://rimtocore.pelicanism.com/wp95/"/>
-    <id>https://rimtocore.pelicanism.com/wp95/</id>
-    <updated>2026-12-10T07:28:24+11:00</updated>
-    <summary>The Recovered-εv at Haxinleu, 966,455 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp95/wp95_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Recovered-εv at Haxinleu&quot;&gt;&lt;/p&gt;&lt;p&gt;966,455 LY from the core, 2,032 LY closer. Found C-class, 33+22 slots, upgraded to S-class as the Recovered-εv.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 94: Duhshy-Rumaz</title>
-    <link href="https://rimtocore.pelicanism.com/wp94/"/>
-    <id>https://rimtocore.pelicanism.com/wp94/</id>
-    <updated>2026-12-10T07:28:24+11:00</updated>
-    <summary>The Hope-α at Duhshy-Rumaz, 968,487 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp94/wp94_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Hope-α at Duhshy-Rumaz&quot;&gt;&lt;/p&gt;&lt;p&gt;968,487 LY from the core, 1,768 LY closer. Found C-class, 36+25 slots, upgraded to S-class as the Hope-α.&lt;/p&gt;</content>
   </entry>
 </feed>
