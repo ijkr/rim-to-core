@@ -133,5 +133,8 @@ logged one waypoint at a time.
 | [126](wp126/) | Omnariu | 905,249 | 1,839 | B-class, 38+26 slots | Crimson-GJ5/3 |
 | [127](wp127/) | Dubovk IV | 903,193 | 2,056 | B-class, 36+25 slots | Blessed-δ |
 | [128](wp128/) | Exleycia | 901,337 | 1,856 | B-class, 38+26 slots | ψ-Crimson |
+| [129](wp129/) | Eungge | 899,417 | 1,920 | C-class, 35+25 slots | Flameborn-σλ |
+| [130](wp130/) | Ugarho XII | 897,408 | 2,009 | B-class, 37+26 slots | Crimson-DX8-V-Z |
+| [131](wp131/) | Irvatns-Orig | 895,390 | 2,018 | C-class, 34+24 slots | Burned-γ |
 
 Data lives in [`waypoints.json`](waypoints.json).

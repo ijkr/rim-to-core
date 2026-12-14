@@ -5178,5 +5178,131 @@
       [2, 8],
       [3, 6]
     ]
+  },
+  {
+    "wp": 129,
+    "system": "Eungge",
+    "galaxy": "Euclid",
+    "ly_from_core": 899417,
+    "planet_coords": "-58.03, +157.06",
+    "glyphs": "20C861630639",
+    "found": {
+      "class": "C",
+      "slots": "35+25"
+    },
+    "s_class": {
+      "name": "Flameborn-σλ",
+      "damage": 390.2,
+      "shield": 198.2,
+      "hyperdrive": 646.9,
+      "manoeuvrability": 463.5
+    },
+    "colours": "Orange and black hull, white wings, grey-white engine pods, red-orange glow triangle",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as λ-Salvaged.",
+    "main_colour": "Orange",
+    "structure": "folding",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 6],
+      [2, 5],
+      [2, 7],
+      [3, 3]
+    ]
+  },
+  {
+    "wp": 130,
+    "system": "Ugarho XII",
+    "galaxy": "Euclid",
+    "ly_from_core": 897408,
+    "planet_coords": "+49.72, +124.79",
+    "glyphs": "41056162D635",
+    "found": {
+      "class": "B",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "Crimson-DX8-V-Z",
+      "damage": 365.4,
+      "shield": 199.1,
+      "hyperdrive": 644.9,
+      "manoeuvrability": 466.8
+    },
+    "colours": "Black hull, red wings and top panel, red engine pods, red glow strip, yellow lights",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as υ-Reborn.",
+    "main_colour": "Black",
+    "structure": "folding",
+    "supercharged": "4 in a row",
+    "supercharged_slots": [
+      [2, 3],
+      [2, 4],
+      [2, 5],
+      [2, 6]
+    ]
+  },
+  {
+    "wp": 131,
+    "system": "Irvatns-Orig",
+    "galaxy": "Euclid",
+    "ly_from_core": 895390,
+    "planet_coords": "-1.63, -39.24",
+    "glyphs": "324161629631",
+    "found": {
+      "class": "C",
+      "slots": "34+24"
+    },
+    "s_class": {
+      "name": "Burned-γ",
+      "damage": 409.0,
+      "shield": 204.9,
+      "hyperdrive": 641.1,
+      "manoeuvrability": 505.0
+    },
+    "colours": "Blue and red hull, red wings, grey-black swept wings, black rear block with three orange glow lights, red glow strip",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ε-Salvaged.",
+    "main_colour": "Blue",
+    "structure": "horizontal",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [2, 3],
+      [3, 4],
+      [3, 9],
+      [3, 10]
+    ]
   }
 ]
