@@ -136,5 +136,8 @@ logged one waypoint at a time.
 | [129](wp129/) | Eungge | 899,417 | 1,920 | C-class, 35+25 slots | Flameborn-σλ |
 | [130](wp130/) | Ugarho XII | 897,408 | 2,009 | B-class, 37+26 slots | Crimson-DX8-V-Z |
 | [131](wp131/) | Irvatns-Orig | 895,390 | 2,018 | C-class, 34+24 slots | Burned-γ |
+| [132](wp132/) | Kopeka VI | 893,407 | 1,983 | B-class, 38+26 slots | Aeron-θ |
+| [133](wp133/) | Lubinz | 891,498 | 1,909 | B-class, 39+27 slots | ε-Remnant |
+| [134](wp134/) | Hofuna-Oalek | 889,493 | 2,005 | B-class, 39+27 slots | λ-Atlas-Fire |
 
 Data lives in [`waypoints.json`](waypoints.json).

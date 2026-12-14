@@ -5,13 +5,37 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-14T03:41:24+00:00</updated>
+  <updated>2026-12-14T22:45:28+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 134: Hofuna-Oalek</title>
+    <link href="https://rimtocore.pelicanism.com/wp134/"/>
+    <id>https://rimtocore.pelicanism.com/wp134/</id>
+    <updated>2026-12-14T22:45:28+00:00</updated>
+    <summary>The λ-Atlas-Fire at Hofuna-Oalek, 889,493 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp134/wp134_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: λ-Atlas-Fire at Hofuna-Oalek&quot;&gt;&lt;/p&gt;&lt;p&gt;889,493 LY from the core, 2,005 LY closer. Found B-class, 39+27 slots, upgraded to S-class as the λ-Atlas-Fire.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 133: Lubinz</title>
+    <link href="https://rimtocore.pelicanism.com/wp133/"/>
+    <id>https://rimtocore.pelicanism.com/wp133/</id>
+    <updated>2026-12-14T22:45:28+00:00</updated>
+    <summary>The ε-Remnant at Lubinz, 891,498 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp133/wp133_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ε-Remnant at Lubinz&quot;&gt;&lt;/p&gt;&lt;p&gt;891,498 LY from the core, 1,909 LY closer. Found B-class, 39+27 slots, upgraded to S-class as the ε-Remnant.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 132: Kopeka VI</title>
+    <link href="https://rimtocore.pelicanism.com/wp132/"/>
+    <id>https://rimtocore.pelicanism.com/wp132/</id>
+    <updated>2026-12-14T22:45:28+00:00</updated>
+    <summary>The Aeron-θ at Kopeka VI, 893,407 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp132/wp132_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Aeron-θ at Kopeka VI&quot;&gt;&lt;/p&gt;&lt;p&gt;893,407 LY from the core, 1,983 LY closer. Found B-class, 38+26 slots, upgraded to S-class as the Aeron-θ.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 131: Irvatns-Orig</title>
     <link href="https://rimtocore.pelicanism.com/wp131/"/>
     <id>https://rimtocore.pelicanism.com/wp131/</id>
-    <updated>2026-12-14T03:41:24+00:00</updated>
+    <updated>2026-12-14T14:41:45+11:00</updated>
     <summary>The Burned-γ at Irvatns-Orig, 895,390 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp131/wp131_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Burned-γ at Irvatns-Orig&quot;&gt;&lt;/p&gt;&lt;p&gt;895,390 LY from the core, 2,018 LY closer. Found C-class, 34+24 slots, upgraded to S-class as the Burned-γ.&lt;/p&gt;</content>
   </entry>
@@ -19,7 +43,7 @@
     <title>Waypoint 130: Ugarho XII</title>
     <link href="https://rimtocore.pelicanism.com/wp130/"/>
     <id>https://rimtocore.pelicanism.com/wp130/</id>
-    <updated>2026-12-14T03:41:24+00:00</updated>
+    <updated>2026-12-14T14:41:45+11:00</updated>
     <summary>The Crimson-DX8-V-Z at Ugarho XII, 897,408 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp130/wp130_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Crimson-DX8-V-Z at Ugarho XII&quot;&gt;&lt;/p&gt;&lt;p&gt;897,408 LY from the core, 2,009 LY closer. Found B-class, 37+26 slots, upgraded to S-class as the Crimson-DX8-V-Z.&lt;/p&gt;</content>
   </entry>
@@ -27,7 +51,7 @@
     <title>Waypoint 129: Eungge</title>
     <link href="https://rimtocore.pelicanism.com/wp129/"/>
     <id>https://rimtocore.pelicanism.com/wp129/</id>
-    <updated>2026-12-14T03:41:24+00:00</updated>
+    <updated>2026-12-14T14:41:45+11:00</updated>
     <summary>The Flameborn-σλ at Eungge, 899,417 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp129/wp129_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Flameborn-σλ at Eungge&quot;&gt;&lt;/p&gt;&lt;p&gt;899,417 LY from the core, 1,920 LY closer. Found C-class, 35+25 slots, upgraded to S-class as the Flameborn-σλ.&lt;/p&gt;</content>
   </entry>
@@ -222,29 +246,5 @@
     <updated>2026-12-11T16:25:57+11:00</updated>
     <summary>The α-Fire at Himbaye-Abaet, 946,835 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp105/wp105_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: α-Fire at Himbaye-Abaet&quot;&gt;&lt;/p&gt;&lt;p&gt;946,835 LY from the core, 1,825 LY closer. Found C-class, 35+24 slots, upgraded to S-class as the α-Fire.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 104: Eweste-Asga VIII</title>
-    <link href="https://rimtocore.pelicanism.com/wp104/"/>
-    <id>https://rimtocore.pelicanism.com/wp104/</id>
-    <updated>2026-12-11T16:25:57+11:00</updated>
-    <summary>The Reforged-σο at Eweste-Asga VIII, 948,660 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp104/wp104_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Reforged-σο at Eweste-Asga VIII&quot;&gt;&lt;/p&gt;&lt;p&gt;948,660 LY from the core, 1,975 LY closer. Found C-class, 33+23 slots, upgraded to S-class as the Reforged-σο.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 103: Avitsii X</title>
-    <link href="https://rimtocore.pelicanism.com/wp103/"/>
-    <id>https://rimtocore.pelicanism.com/wp103/</id>
-    <updated>2026-12-10T17:45:15+11:00</updated>
-    <summary>The Flame-οψ at Avitsii X, 950,635 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp103/wp103_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Flame-οψ at Avitsii X&quot;&gt;&lt;/p&gt;&lt;p&gt;950,635 LY from the core, 1,966 LY closer. Found B-class, 37+26 slots, upgraded to S-class as the Flame-οψ.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 102: Lilyonk-Yelen VI</title>
-    <link href="https://rimtocore.pelicanism.com/wp102/"/>
-    <id>https://rimtocore.pelicanism.com/wp102/</id>
-    <updated>2026-12-10T17:45:15+11:00</updated>
-    <summary>The Crimson-κσ at Lilyonk-Yelen VI, 952,601 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp102/wp102_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Crimson-κσ at Lilyonk-Yelen VI&quot;&gt;&lt;/p&gt;&lt;p&gt;952,601 LY from the core, 2,018 LY closer. Found C-class, 37+26 slots, upgraded to S-class as the Crimson-κσ.&lt;/p&gt;</content>
   </entry>
 </feed>

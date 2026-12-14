@@ -5304,5 +5304,131 @@
       [3, 9],
       [3, 10]
     ]
+  },
+  {
+    "wp": 132,
+    "system": "Kopeka VI",
+    "galaxy": "Euclid",
+    "ly_from_core": 893407,
+    "planet_coords": "+23.75, +72.49",
+    "glyphs": "20976162662E",
+    "found": {
+      "class": "B",
+      "slots": "38+26"
+    },
+    "s_class": {
+      "name": "Aeron-θ",
+      "damage": 395.7,
+      "shield": 198.2,
+      "hyperdrive": 644.0,
+      "manoeuvrability": 479.9
+    },
+    "colours": "Black and grey hull, light-blue underside block, grey swept wings, red glow strip",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Blessing-ξ.",
+    "main_colour": "Black",
+    "structure": "horizontal",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [2, 5],
+      [2, 7],
+      [2, 8],
+      [3, 2]
+    ]
+  },
+  {
+    "wp": 133,
+    "system": "Lubinz",
+    "galaxy": "Euclid",
+    "ly_from_core": 891498,
+    "planet_coords": "+31.60, +163.66",
+    "glyphs": "51106162362A",
+    "found": {
+      "class": "B",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "ε-Remnant",
+      "damage": 355.8,
+      "shield": 195.6,
+      "hyperdrive": 660.2,
+      "manoeuvrability": 461.6
+    },
+    "colours": "All-black hull with blue accents and a blue-grey central spine, yellow lights",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Blessing-S-8.",
+    "main_colour": "Black",
+    "structure": "x-type",
+    "supercharged": "3 in an L plus 1 apart",
+    "supercharged_slots": [
+      [2, 3],
+      [2, 9],
+      [2, 10],
+      [3, 9]
+    ]
+  },
+  {
+    "wp": 134,
+    "system": "Hofuna-Oalek",
+    "galaxy": "Euclid",
+    "ly_from_core": 889493,
+    "planet_coords": "+31.98, -35.51",
+    "glyphs": "300561620626",
+    "found": {
+      "class": "B",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "λ-Atlas-Fire",
+      "damage": 408.0,
+      "shield": 194.8,
+      "hyperdrive": 632.8,
+      "manoeuvrability": 475.7
+    },
+    "colours": "Tan hull, black wings, white-silver spine with yellow lights, blue accents, red glow strip, purple engine glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Blessed-7/LM8/4.",
+    "main_colour": "White",
+    "structure": "x-type",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 8],
+      [2, 9],
+      [3, 2]
+    ]
   }
 ]
