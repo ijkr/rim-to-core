@@ -145,5 +145,9 @@ logged one waypoint at a time.
 | [138](wp138/) | Adraga XII | 881,711 | 1,758 | B-class, 39+27 slots | Crimson-1/WO8/81T |
 | [139](wp139/) | Obrevers | 879,659 | 2,052 | C-class, 34+23 slots | Remnant-ξ |
 | [140](wp140/) | Smhoverol | 877,709 | 1,950 | A-class, 39+28 slots | o-Crimson |
+| [141](wp141/) | Yihweyf | 875,703 | 2,006 | C-class, 33+23 slots | Blessed-β |
+| [142](wp142/) | Owbrig-Omo | 873,836 | 1,867 | B-class, 39+27 slots | Reborn-υμ |
+| [143](wp143/) | Uminogsp IV | 872,019 | 1,817 | C-class, 34+24 slots | Shard-ωυ |
+| [144](wp144/) | Rashim-Kuyt XVIII | 870,043 | 1,976 | C-class, 35+24 slots | Crimson-α |
 
 Data lives in [`waypoints.json`](waypoints.json).

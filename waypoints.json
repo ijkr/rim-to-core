@@ -5681,5 +5681,173 @@
       [2, 9],
       [3, 7]
     ]
+  },
+  {
+    "wp": 141,
+    "system": "Yihweyf",
+    "galaxy": "Euclid",
+    "ly_from_core": 875703,
+    "planet_coords": "+1.64, -102.80",
+    "glyphs": "50DB6260660F",
+    "found": {
+      "class": "C",
+      "slots": "33+23"
+    },
+    "s_class": {
+      "name": "Blessed-β",
+      "damage": 391.4,
+      "shield": 190.5,
+      "hyperdrive": 646.2,
+      "manoeuvrability": 476.3
+    },
+    "colours": "Green hull, black wings, white-silver spine, red glow strip",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Flameborn-vτ.",
+    "main_colour": "Green",
+    "structure": "x-type",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 8],
+      [2, 2],
+      [2, 9],
+      [3, 6]
+    ]
+  },
+  {
+    "wp": 142,
+    "system": "Owbrig-Omo",
+    "galaxy": "Euclid",
+    "ly_from_core": 873836,
+    "planet_coords": "+6.23, +124.64",
+    "glyphs": "11546260260C",
+    "found": {
+      "class": "B",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "Reborn-υμ",
+      "damage": 353.6,
+      "shield": 189.8,
+      "hyperdrive": 660.4,
+      "manoeuvrability": 439.4
+    },
+    "colours": "Green hull, black wings and sides, white-silver spine, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Aeron-υε.",
+    "main_colour": "Green",
+    "structure": "boxed",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 2],
+      [1, 3],
+      [1, 10],
+      [2, 9]
+    ]
+  },
+  {
+    "wp": 143,
+    "system": "Uminogsp IV",
+    "galaxy": "Euclid",
+    "ly_from_core": 872019,
+    "planet_coords": "-15.41, +111.77",
+    "glyphs": "2002615FE60A",
+    "found": {
+      "class": "C",
+      "slots": "34+24"
+    },
+    "s_class": {
+      "name": "Shard-ωυ",
+      "damage": 386.8,
+      "shield": 194.3,
+      "hyperdrive": 639.2,
+      "manoeuvrability": 465.1
+    },
+    "colours": "White-grey hull, black wings, red eye glow and trim",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Aeron-1-E2-X.",
+    "main_colour": "White",
+    "structure": "x-type",
+    "supercharged": "2 side-by-side pairs",
+    "supercharged_slots": [
+      [1, 6],
+      [1, 7],
+      [2, 3],
+      [2, 4]
+    ]
+  },
+  {
+    "wp": 144,
+    "system": "Rashim-Kuyt XVIII",
+    "galaxy": "Euclid",
+    "ly_from_core": 870043,
+    "planet_coords": "+14.41, +87.07",
+    "glyphs": "20F2615FA607",
+    "found": {
+      "class": "C",
+      "slots": "35+24"
+    },
+    "s_class": {
+      "name": "Crimson-α",
+      "damage": 374.1,
+      "shield": 189.4,
+      "hyperdrive": 631.8,
+      "manoeuvrability": 457.2
+    },
+    "colours": "Red hull, black wings, white-silver spine and cockpit",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Reborn-θ.",
+    "main_colour": "Red",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 1],
+      [2, 4],
+      [2, 9]
+    ]
   }
 ]
