@@ -139,5 +139,11 @@ logged one waypoint at a time.
 | [132](wp132/) | Kopeka VI | 893,407 | 1,983 | B-class, 38+26 slots | Aeron-θ |
 | [133](wp133/) | Lubinz | 891,498 | 1,909 | B-class, 39+27 slots | ε-Remnant |
 | [134](wp134/) | Hofuna-Oalek | 889,493 | 2,005 | B-class, 39+27 slots | λ-Atlas-Fire |
+| [135](wp135/) | Sesensh XIV | 887,500 | 1,993 | B-class, 34+24 slots | φ-Hunter |
+| [136](wp136/) | Sagawa-Obq | 885,493 | 2,007 | C-class, 34+23 slots | Aeron-ωζ |
+| [137](wp137/) | Motomak | 883,469 | 2,024 | C-class, 37+26 slots | Atlas-Fire-αθ |
+| [138](wp138/) | Adraga XII | 881,711 | 1,758 | B-class, 39+27 slots | Crimson-1/WO8/81T |
+| [139](wp139/) | Obrevers | 879,659 | 2,052 | C-class, 34+23 slots | Remnant-ξ |
+| [140](wp140/) | Smhoverol | 877,709 | 1,950 | A-class, 39+28 slots | o-Crimson |
 
 Data lives in [`waypoints.json`](waypoints.json).

@@ -5430,5 +5430,256 @@
       [2, 9],
       [3, 2]
     ]
+  },
+  {
+    "wp": 135,
+    "system": "Sesensh XIV",
+    "galaxy": "Euclid",
+    "ly_from_core": 887500,
+    "planet_coords": "+3.85, -60.00",
+    "glyphs": "50616161C623",
+    "found": {
+      "class": "B",
+      "slots": "34+24"
+    },
+    "s_class": {
+      "name": "φ-Hunter",
+      "damage": 354.1,
+      "shield": 190.3,
+      "hyperdrive": 645.0,
+      "manoeuvrability": 462.3
+    },
+    "colours": "Blue and black hull, black wings, white and teal trim, red glow strip, red antenna tips",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Hunter-αω.",
+    "main_colour": "Blue",
+    "structure": "horizontal",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 3],
+      [2, 4],
+      [3, 5],
+      [3, 6]
+    ]
+  },
+  {
+    "wp": 136,
+    "system": "Sagawa-Obq",
+    "galaxy": "Euclid",
+    "ly_from_core": 885493,
+    "planet_coords": "+6.30, +2.52",
+    "glyphs": "408061618620",
+    "found": {
+      "class": "C",
+      "slots": "34+23"
+    },
+    "s_class": {
+      "name": "Aeron-ωζ",
+      "damage": 344.3,
+      "shield": 199.6,
+      "hyperdrive": 648.3,
+      "manoeuvrability": 451.9
+    },
+    "colours": "Red and black hull, black wings, red glow strip (orange as found)",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Blessing-κυ.",
+    "main_colour": "Red",
+    "structure": "horizontal",
+    "supercharged": "3 in an L plus 1 apart",
+    "supercharged_slots": [
+      [2, 2],
+      [2, 3],
+      [2, 6],
+      [3, 3]
+    ]
+  },
+  {
+    "wp": 137,
+    "system": "Motomak",
+    "galaxy": "Euclid",
+    "ly_from_core": 883469,
+    "planet_coords": "+45.30, +12.18",
+    "glyphs": "212C6161461C",
+    "found": {
+      "class": "C",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "Atlas-Fire-αθ",
+      "damage": 401.9,
+      "shield": 204.7,
+      "hyperdrive": 656.5,
+      "manoeuvrability": 471.1
+    },
+    "colours": "Red hull, black wings and body, white-silver spine, blue accents, red glow strip (orange as found)",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Blessing-x.",
+    "main_colour": "Red",
+    "structure": "folding",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 9],
+      [2, 7],
+      [3, 8],
+      [3, 9]
+    ]
+  },
+  {
+    "wp": 138,
+    "system": "Adraga XII",
+    "galaxy": "Euclid",
+    "ly_from_core": 881711,
+    "planet_coords": "+16.01, -109.37",
+    "glyphs": "409B61612619",
+    "found": {
+      "class": "B",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "Crimson-1/WO8/81T",
+      "damage": 365.3,
+      "shield": 191.5,
+      "hyperdrive": 642.6,
+      "manoeuvrability": 470.2
+    },
+    "colours": "Crimson-red wings, black body, white-silver spine, red glow strip, purple engine glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as η-Flameborn.",
+    "main_colour": "White",
+    "structure": "x-type",
+    "supercharged": "3 in a column plus 1 apart",
+    "supercharged_slots": [
+      [1, 4],
+      [2, 4],
+      [3, 4],
+      [2, 8]
+    ]
+  },
+  {
+    "wp": 139,
+    "system": "Obrevers",
+    "galaxy": "Euclid",
+    "ly_from_core": 879659,
+    "planet_coords": "-68.38, +122.56",
+    "glyphs": "30916160E615",
+    "found": {
+      "class": "C",
+      "slots": "34+23"
+    },
+    "s_class": {
+      "name": "Remnant-ξ",
+      "damage": 395.2,
+      "shield": 199.9,
+      "hyperdrive": 655.9,
+      "manoeuvrability": 486.8
+    },
+    "colours": "Yellow wings and trim, black body, red glow strip and chevron",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Remnant-G-70K.",
+    "main_colour": "Yellow",
+    "structure": "x-type",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 4],
+      [2, 3],
+      [2, 8],
+      [3, 9]
+    ]
+  },
+  {
+    "wp": 140,
+    "system": "Smhoverol",
+    "galaxy": "Euclid",
+    "ly_from_core": 877709,
+    "planet_coords": "-13.93, +126.95",
+    "glyphs": "11036260A612",
+    "found": {
+      "class": "A",
+      "slots": "39+28"
+    },
+    "s_class": {
+      "name": "o-Crimson",
+      "damage": 418.0,
+      "shield": 193.2,
+      "hyperdrive": 633.5,
+      "manoeuvrability": 463.2
+    },
+    "colours": "Orange hull, black wings, red glow ring and strip",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Remnant-vπ.",
+    "main_colour": "Orange",
+    "structure": "horizontal",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 4],
+      [1, 9],
+      [2, 9],
+      [3, 7]
+    ]
   }
 ]
