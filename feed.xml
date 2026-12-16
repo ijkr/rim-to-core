@@ -5,13 +5,37 @@
   <link href="https://rimtocore.pelicanism.com/"/>
   <link rel="self" href="https://rimtocore.pelicanism.com/feed.xml"/>
   <id>https://rimtocore.pelicanism.com/</id>
-  <updated>2026-12-16T00:01:08+00:00</updated>
+  <updated>2026-12-16T03:52:13+00:00</updated>
   <author><name>Rim to Core</name></author>
+  <entry>
+    <title>Waypoint 150: Hegosian</title>
+    <link href="https://rimtocore.pelicanism.com/wp150/"/>
+    <id>https://rimtocore.pelicanism.com/wp150/</id>
+    <updated>2026-12-16T03:52:13+00:00</updated>
+    <summary>The Burned-βκ at Hegosian, 858,001 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp150/wp150_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Burned-βκ at Hegosian&quot;&gt;&lt;/p&gt;&lt;p&gt;858,001 LY from the core, 2,020 LY closer. Found A-class, 38+27 slots, upgraded to S-class as the Burned-βκ.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 149: Opaski-Aegl</title>
+    <link href="https://rimtocore.pelicanism.com/wp149/"/>
+    <id>https://rimtocore.pelicanism.com/wp149/</id>
+    <updated>2026-12-16T03:52:13+00:00</updated>
+    <summary>The Atlas-Fire-σω at Opaski-Aegl, 860,021 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp149/wp149_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Atlas-Fire-σω at Opaski-Aegl&quot;&gt;&lt;/p&gt;&lt;p&gt;860,021 LY from the core, 2,048 LY closer. Found C-class, 36+25 slots, upgraded to S-class as the Atlas-Fire-σω.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Waypoint 148: Leborothb</title>
+    <link href="https://rimtocore.pelicanism.com/wp148/"/>
+    <id>https://rimtocore.pelicanism.com/wp148/</id>
+    <updated>2026-12-16T03:52:13+00:00</updated>
+    <summary>The Remnant-μ at Leborothb, 862,069 LY from the core.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp148/wp148_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Remnant-μ at Leborothb&quot;&gt;&lt;/p&gt;&lt;p&gt;862,069 LY from the core, 1,866 LY closer. Found B-class, 38+27 slots, upgraded to S-class as the Remnant-μ.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Waypoint 147: Nennon</title>
     <link href="https://rimtocore.pelicanism.com/wp147/"/>
     <id>https://rimtocore.pelicanism.com/wp147/</id>
-    <updated>2026-12-16T00:01:08+00:00</updated>
+    <updated>2026-12-16T11:01:19+11:00</updated>
     <summary>The x-Flame at Nennon, 863,935 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp147/wp147_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: x-Flame at Nennon&quot;&gt;&lt;/p&gt;&lt;p&gt;863,935 LY from the core, 2,027 LY closer. Found C-class, 33+23 slots, upgraded to S-class as the x-Flame.&lt;/p&gt;</content>
   </entry>
@@ -19,7 +43,7 @@
     <title>Waypoint 146: Aaskjal-Ungat</title>
     <link href="https://rimtocore.pelicanism.com/wp146/"/>
     <id>https://rimtocore.pelicanism.com/wp146/</id>
-    <updated>2026-12-16T00:01:08+00:00</updated>
+    <updated>2026-12-16T11:01:19+11:00</updated>
     <summary>The Hunter-oλ at Aaskjal-Ungat, 865,962 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp146/wp146_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Hunter-oλ at Aaskjal-Ungat&quot;&gt;&lt;/p&gt;&lt;p&gt;865,962 LY from the core, 2,048 LY closer. Found B-class, 37+26 slots, upgraded to S-class as the Hunter-oλ.&lt;/p&gt;</content>
   </entry>
@@ -27,7 +51,7 @@
     <title>Waypoint 145: Esauri</title>
     <link href="https://rimtocore.pelicanism.com/wp145/"/>
     <id>https://rimtocore.pelicanism.com/wp145/</id>
-    <updated>2026-12-16T00:01:08+00:00</updated>
+    <updated>2026-12-16T11:01:19+11:00</updated>
     <summary>The Blessing-7Y/W34-11F at Esauri, 868,010 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp145/wp145_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Blessing-7Y/W34-11F at Esauri&quot;&gt;&lt;/p&gt;&lt;p&gt;868,010 LY from the core, 2,033 LY closer. Found C-class, 35+24 slots, upgraded to S-class as the Blessing-7Y/W34-11F.&lt;/p&gt;</content>
   </entry>
@@ -222,29 +246,5 @@
     <updated>2026-12-13T13:55:39+11:00</updated>
     <summary>The Blessing-9/K/43W at Rixoisa-Ogan I, 915,113 LY from the core.</summary>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp121/wp121_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Blessing-9/K/43W at Rixoisa-Ogan I&quot;&gt;&lt;/p&gt;&lt;p&gt;915,113 LY from the core, 1,910 LY closer. Found A-class, 40+28 slots, upgraded to S-class as the Blessing-9/K/43W.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 120: Suqiao</title>
-    <link href="https://rimtocore.pelicanism.com/wp120/"/>
-    <id>https://rimtocore.pelicanism.com/wp120/</id>
-    <updated>2026-12-13T13:55:39+11:00</updated>
-    <summary>The Hunter-xι at Suqiao, 917,023 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp120/wp120_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: Hunter-xι at Suqiao&quot;&gt;&lt;/p&gt;&lt;p&gt;917,023 LY from the core, 2,051 LY closer. Found A-class, 40+28 slots, upgraded to S-class as the Hunter-xι.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 119: Semdonq-Afs</title>
-    <link href="https://rimtocore.pelicanism.com/wp119/"/>
-    <id>https://rimtocore.pelicanism.com/wp119/</id>
-    <updated>2026-12-13T13:55:39+11:00</updated>
-    <summary>The ε-Shard at Semdonq-Afs, 919,074 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp119/wp119_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: ε-Shard at Semdonq-Afs&quot;&gt;&lt;/p&gt;&lt;p&gt;919,074 LY from the core, 2,030 LY closer. Found C-class, 33+22 slots, upgraded to S-class as the ε-Shard.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Waypoint 118: Yugninga I</title>
-    <link href="https://rimtocore.pelicanism.com/wp118/"/>
-    <id>https://rimtocore.pelicanism.com/wp118/</id>
-    <updated>2026-12-12T16:13:28+11:00</updated>
-    <summary>The γ-Salvaged at Yugninga I, 921,104 LY from the core.</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://rimtocore.pelicanism.com/wp118/wp118_ground.jpg&quot; width=&quot;1600&quot; height=&quot;900&quot; alt=&quot;On the ground: γ-Salvaged at Yugninga I&quot;&gt;&lt;/p&gt;&lt;p&gt;921,104 LY from the core, 2,036 LY closer. Found A-class, 40+28 slots, upgraded to S-class as the γ-Salvaged.&lt;/p&gt;</content>
   </entry>
 </feed>

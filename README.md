@@ -152,5 +152,8 @@ logged one waypoint at a time.
 | [145](wp145/) | Esauri | 868,010 | 2,033 | C-class, 35+24 slots | Blessing-7Y/W34-11F |
 | [146](wp146/) | Aaskjal-Ungat | 865,962 | 2,048 | B-class, 37+26 slots | Hunter-oλ |
 | [147](wp147/) | Nennon | 863,935 | 2,027 | C-class, 33+23 slots | x-Flame |
+| [148](wp148/) | Leborothb | 862,069 | 1,866 | B-class, 38+27 slots | Remnant-μ |
+| [149](wp149/) | Opaski-Aegl | 860,021 | 2,048 | C-class, 36+25 slots | Atlas-Fire-σω |
+| [150](wp150/) | Hegosian | 858,001 | 2,020 | A-class, 38+27 slots | Burned-βκ |
 
 Data lives in [`waypoints.json`](waypoints.json).

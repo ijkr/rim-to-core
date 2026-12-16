@@ -5975,5 +5975,131 @@
       [3, 7],
       [3, 8]
     ]
+  },
+  {
+    "wp": 148,
+    "system": "Leborothb",
+    "galaxy": "Euclid",
+    "ly_from_core": 862069,
+    "planet_coords": "+7.92, -157.70",
+    "glyphs": "30A0605EB5FA",
+    "found": {
+      "class": "B",
+      "slots": "38+27"
+    },
+    "s_class": {
+      "name": "Remnant-μ",
+      "damage": 402.9,
+      "shield": 190.7,
+      "hyperdrive": 643.4,
+      "manoeuvrability": 461.0
+    },
+    "colours": "Orange hull, black wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Glass Soul-θρ.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 5],
+      [1, 9],
+      [2, 5],
+      [2, 8]
+    ]
+  },
+  {
+    "wp": 149,
+    "system": "Opaski-Aegl",
+    "galaxy": "Euclid",
+    "ly_from_core": 860021,
+    "planet_coords": "+48.70, -46.49",
+    "glyphs": "220D605E75F6",
+    "found": {
+      "class": "C",
+      "slots": "36+25"
+    },
+    "s_class": {
+      "name": "Atlas-Fire-σω",
+      "damage": 345.7,
+      "shield": 194.4,
+      "hyperdrive": 634.5,
+      "manoeuvrability": 444.6
+    },
+    "colours": "Blue hull, black wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Purged-α.",
+    "main_colour": "Blue",
+    "structure": "folding",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 1],
+      [1, 2],
+      [2, 5],
+      [3, 3]
+    ]
+  },
+  {
+    "wp": 150,
+    "system": "Hegosian",
+    "galaxy": "Euclid",
+    "ly_from_core": 858001,
+    "planet_coords": "-15.76, +68.24",
+    "glyphs": "2153605E35F3",
+    "found": {
+      "class": "A",
+      "slots": "38+27"
+    },
+    "s_class": {
+      "name": "Burned-βκ",
+      "damage": 389.5,
+      "shield": 192.9,
+      "hyperdrive": 660.7,
+      "manoeuvrability": 452.9
+    },
+    "colours": "yellow hull, black wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Crimson-εο.",
+    "main_colour": "Yellow",
+    "structure": "boxed",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 1],
+      [1, 4],
+      [2, 8],
+      [2, 10]
+    ]
   }
 ]
