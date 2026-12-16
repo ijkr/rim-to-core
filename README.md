@@ -149,5 +149,8 @@ logged one waypoint at a time.
 | [142](wp142/) | Owbrig-Omo | 873,836 | 1,867 | B-class, 39+27 slots | Reborn-υμ |
 | [143](wp143/) | Uminogsp IV | 872,019 | 1,817 | C-class, 34+24 slots | Shard-ωυ |
 | [144](wp144/) | Rashim-Kuyt XVIII | 870,043 | 1,976 | C-class, 35+24 slots | Crimson-α |
+| [145](wp145/) | Esauri | 868,010 | 2,033 | C-class, 35+24 slots | Blessing-7Y/W34-11F |
+| [146](wp146/) | Aaskjal-Ungat | 865,962 | 2,048 | B-class, 37+26 slots | Hunter-oλ |
+| [147](wp147/) | Nennon | 863,935 | 2,027 | C-class, 33+23 slots | x-Flame |
 
 Data lives in [`waypoints.json`](waypoints.json).

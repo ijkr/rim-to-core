@@ -5849,5 +5849,131 @@
       [2, 4],
       [2, 9]
     ]
+  },
+  {
+    "wp": 145,
+    "system": "Esauri",
+    "galaxy": "Euclid",
+    "ly_from_core": 868010,
+    "planet_coords": "+54.69, -148.99",
+    "glyphs": "2125615F6604",
+    "found": {
+      "class": "C",
+      "slots": "35+24"
+    },
+    "s_class": {
+      "name": "Blessing-7Y/W34-11F",
+      "damage": 350.3,
+      "shield": 206.1,
+      "hyperdrive": 632.9,
+      "manoeuvrability": 474.8
+    },
+    "colours": "Black hull, red/pink trim and red engine pods",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as σ-Blessing.",
+    "main_colour": "Black",
+    "structure": "folding",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 5],
+      [2, 4],
+      [3, 1],
+      [3, 2]
+    ]
+  },
+  {
+    "wp": 146,
+    "system": "Aaskjal-Ungat",
+    "galaxy": "Euclid",
+    "ly_from_core": 865962,
+    "planet_coords": "+39.45, -104.38",
+    "glyphs": "5058615F2600",
+    "found": {
+      "class": "B",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "Hunter-oλ",
+      "damage": 404.3,
+      "shield": 191.7,
+      "hyperdrive": 655.7,
+      "manoeuvrability": 469.0
+    },
+    "colours": "Orange hull, black wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ω-Shard.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "A side-by-side pair and a stacked pair",
+    "supercharged_slots": [
+      [1, 9],
+      [2, 5],
+      [2, 6],
+      [2, 9]
+    ]
+  },
+  {
+    "wp": 147,
+    "system": "Nennon",
+    "galaxy": "Euclid",
+    "ly_from_core": 863935,
+    "planet_coords": "+11.33, -61.46",
+    "glyphs": "20FE605EF5FD",
+    "found": {
+      "class": "C",
+      "slots": "33+23"
+    },
+    "s_class": {
+      "name": "x-Flame",
+      "damage": 380.1,
+      "shield": 204.1,
+      "hyperdrive": 654.8,
+      "manoeuvrability": 487.2
+    },
+    "colours": "Black hull, red glow and trim",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Reborn-ZW8/G.",
+    "main_colour": "Black",
+    "structure": "x-type",
+    "supercharged": "3 in a row plus 1 apart",
+    "supercharged_slots": [
+      [2, 3],
+      [3, 6],
+      [3, 7],
+      [3, 8]
+    ]
   }
 ]
