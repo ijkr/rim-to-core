@@ -6101,5 +6101,424 @@
       [2, 8],
       [2, 10]
     ]
+  },
+  {
+    "wp": 151,
+    "system": "Anoare-Eibia II",
+    "galaxy": "Euclid",
+    "ly_from_core": 856017,
+    "planet_coords": "+9.81, +11.24",
+    "glyphs": "3108605E05F0",
+    "found": {
+      "class": "B",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "ω-Atlas-Fire",
+      "damage": 413.0,
+      "shield": 191.3,
+      "hyperdrive": 653.7,
+      "manoeuvrability": 480.9
+    },
+    "colours": "Black hull and wings, teal roof panels, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as x-Remnant.",
+    "main_colour": "Black",
+    "structure": "x-type",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 3],
+      [1, 10],
+      [2, 7],
+      [2, 8]
+    ]
+  },
+  {
+    "wp": 152,
+    "system": "Reshira-Fang",
+    "galaxy": "Euclid",
+    "ly_from_core": 854100,
+    "planet_coords": "+14.58, +120.06",
+    "glyphs": "41BA5F5DC5EC",
+    "found": {
+      "class": "A",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "Purged-5-Z8-Z43",
+      "damage": 398.6,
+      "shield": 202.7,
+      "hyperdrive": 641.6,
+      "manoeuvrability": 496.6
+    },
+    "colours": "Red hull, grey wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Remnant-D/Y99.",
+    "main_colour": "Red",
+    "structure": "x-type",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 5],
+      [1, 8],
+      [2, 9],
+      [3, 9]
+    ]
+  },
+  {
+    "wp": 153,
+    "system": "Ragyamc",
+    "galaxy": "Euclid",
+    "ly_from_core": 852183,
+    "planet_coords": "-14.02, +171.25",
+    "glyphs": "30BB5F5D95E9",
+    "found": {
+      "class": "C",
+      "slots": "33+22"
+    },
+    "s_class": {
+      "name": "Hope-σ",
+      "damage": 364.8,
+      "shield": 195.7,
+      "hyperdrive": 638.9,
+      "manoeuvrability": 455.9
+    },
+    "colours": "Yellow hull, black body, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as o-Flame.",
+    "main_colour": "Yellow",
+    "structure": "boxed",
+    "supercharged": "3 in a row plus 1 apart",
+    "supercharged_slots": [
+      [2, 2],
+      [2, 3],
+      [2, 4],
+      [2, 6]
+    ]
+  },
+  {
+    "wp": 154,
+    "system": "Daqiny",
+    "galaxy": "Euclid",
+    "ly_from_core": 850226,
+    "planet_coords": null,
+    "glyphs": "40125F5D55E5",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Fragment-φδ",
+      "damage": 338.1,
+      "shield": 200.4,
+      "hyperdrive": 650.2,
+      "manoeuvrability": 457.9
+    },
+    "colours": "Black hull, orange roof panels, red glow",
+    "images": [
+      "ground",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "No scan shot: coordinates and the name as found weren't recorded, and the slots were counted from the inventory screen.",
+    "main_colour": "Black",
+    "structure": "boxed",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [2, 1],
+      [2, 3],
+      [2, 7],
+      [3, 1]
+    ]
+  },
+  {
+    "wp": 155,
+    "system": "Eyagame",
+    "galaxy": "Euclid",
+    "ly_from_core": 848306,
+    "planet_coords": "-37.80, +46.93",
+    "glyphs": "30C35F5D25E2",
+    "found": {
+      "class": "C",
+      "slots": "35+25"
+    },
+    "s_class": {
+      "name": "Remnant-ω",
+      "damage": 361.3,
+      "shield": 205.1,
+      "hyperdrive": 651.8,
+      "manoeuvrability": 464.6
+    },
+    "colours": "Red and black, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as υ-Shard.",
+    "main_colour": "Red",
+    "structure": "folding",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 7],
+      [2, 5],
+      [3, 3],
+      [3, 4]
+    ]
+  },
+  {
+    "wp": 156,
+    "system": "Nasrektsy",
+    "galaxy": "Euclid",
+    "ly_from_core": 846377,
+    "planet_coords": "-11.80, +169.41",
+    "glyphs": "60165F5CE5DF",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "Crimson-γυ",
+      "damage": 427.9,
+      "shield": 193.4,
+      "hyperdrive": 645.2,
+      "manoeuvrability": 462.3
+    },
+    "colours": "White hull, black wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Atlas Fire-x.",
+    "main_colour": "White",
+    "structure": "horizontal",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 3],
+      [1, 6],
+      [2, 10],
+      [3, 1]
+    ]
+  },
+  {
+    "wp": 157,
+    "system": "Jayueqingt",
+    "galaxy": "Euclid",
+    "ly_from_core": 844346,
+    "planet_coords": "+2.66, -131.56",
+    "glyphs": "41835F5CA5DC",
+    "found": {
+      "class": "B",
+      "slots": "35+24"
+    },
+    "s_class": {
+      "name": "Flame-δ",
+      "damage": 375.0,
+      "shield": 203.3,
+      "hyperdrive": 650.1,
+      "manoeuvrability": 465.6
+    },
+    "colours": "Orange hull, white wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as λ-Flameborn.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 7],
+      [1, 9],
+      [2, 5],
+      [3, 6]
+    ]
+  },
+  {
+    "wp": 158,
+    "system": "Etchagf",
+    "galaxy": "Euclid",
+    "ly_from_core": 842335,
+    "planet_coords": "-19.34, +76.75",
+    "glyphs": "614D5F5C75D8",
+    "found": {
+      "class": "C",
+      "slots": "34+24"
+    },
+    "s_class": {
+      "name": "δ-Hunter",
+      "damage": 397.7,
+      "shield": 193.0,
+      "hyperdrive": 650.0,
+      "manoeuvrability": 465.3
+    },
+    "colours": "Green hull, black body, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Blessed-RP4-55N.",
+    "main_colour": "Green",
+    "structure": "boxed",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 7],
+      [1, 8],
+      [2, 4],
+      [3, 5]
+    ]
+  },
+  {
+    "wp": 159,
+    "system": "Gucangko",
+    "galaxy": "Euclid",
+    "ly_from_core": 840376,
+    "planet_coords": "+5.43, -168.22",
+    "glyphs": "30915F5C35D5",
+    "found": {
+      "class": "C",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "μ-Fragment",
+      "damage": 417.8,
+      "shield": 198.4,
+      "hyperdrive": 658.6,
+      "manoeuvrability": 467.6
+    },
+    "colours": "Orange hull, white wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Reforged-η.",
+    "main_colour": "Orange",
+    "structure": "horizontal",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 10],
+      [2, 3],
+      [2, 4],
+      [2, 9]
+    ]
+  },
+  {
+    "wp": 160,
+    "system": "Wanisa-Oudao",
+    "galaxy": "Euclid",
+    "ly_from_core": 838409,
+    "planet_coords": "+19.01, -117.89",
+    "glyphs": "61795F5C05D1",
+    "found": {
+      "class": "B",
+      "slots": "38+27"
+    },
+    "s_class": {
+      "name": "Fragment-βφ",
+      "damage": 359.6,
+      "shield": 204.8,
+      "hyperdrive": 641.7,
+      "manoeuvrability": 453.0
+    },
+    "colours": "Orange hull, black body, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Reborn-ρ.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 4],
+      [2, 8],
+      [3, 4],
+      [3, 6]
+    ]
   }
 ]

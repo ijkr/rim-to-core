@@ -155,5 +155,15 @@ logged one waypoint at a time.
 | [148](wp148/) | Leborothb | 862,069 | 1,866 | B-class, 38+27 slots | Remnant-μ |
 | [149](wp149/) | Opaski-Aegl | 860,021 | 2,048 | C-class, 36+25 slots | Atlas-Fire-σω |
 | [150](wp150/) | Hegosian | 858,001 | 2,020 | A-class, 38+27 slots | Burned-βκ |
+| [151](wp151/) | Anoare-Eibia II | 856,017 | 1,984 | B-class, 37+26 slots | ω-Atlas-Fire |
+| [152](wp152/) | Reshira-Fang | 854,100 | 1,917 | A-class, 39+27 slots | Purged-5-Z8-Z43 |
+| [153](wp153/) | Ragyamc | 852,183 | 1,917 | C-class, 33+22 slots | Hope-σ |
+| [154](wp154/) | Daqiny | 850,226 | 1,957 | C-class, 32+22 slots | Fragment-φδ |
+| [155](wp155/) | Eyagame | 848,306 | 1,920 | C-class, 35+25 slots | Remnant-ω |
+| [156](wp156/) | Nasrektsy | 846,377 | 1,929 | A-class, 40+28 slots | Crimson-γυ |
+| [157](wp157/) | Jayueqingt | 844,346 | 2,031 | B-class, 35+24 slots | Flame-δ |
+| [158](wp158/) | Etchagf | 842,335 | 2,011 | C-class, 34+24 slots | δ-Hunter |
+| [159](wp159/) | Gucangko | 840,376 | 1,959 | C-class, 39+27 slots | μ-Fragment |
+| [160](wp160/) | Wanisa-Oudao | 838,409 | 1,967 | B-class, 38+27 slots | Fragment-βφ |
 
 Data lives in [`waypoints.json`](waypoints.json).
