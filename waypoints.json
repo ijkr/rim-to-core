@@ -6688,5 +6688,215 @@
       [3, 6],
       [3, 10]
     ]
+  },
+  {
+    "wp": 165,
+    "system": "Fesalls-Aoede VI",
+    "galaxy": "Euclid",
+    "ly_from_core": 828598,
+    "planet_coords": "-1.79, +39.12",
+    "glyphs": "319B5F5AE5C0",
+    "found": {
+      "class": "B",
+      "slots": "38+26"
+    },
+    "s_class": {
+      "name": "Fire-A-5-5",
+      "damage": 360.7,
+      "shield": 188.7,
+      "hyperdrive": 659.4,
+      "manoeuvrability": 459.2
+    },
+    "colours": "Black hull, blue accents, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as ε-Recovered.",
+    "main_colour": "Black",
+    "structure": "folding",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 4],
+      [2, 7],
+      [3, 2],
+      [3, 10]
+    ]
+  },
+  {
+    "wp": 166,
+    "system": "Airaka II",
+    "galaxy": "Euclid",
+    "ly_from_core": 826583,
+    "planet_coords": "+85.17, -174.99",
+    "glyphs": "40855F5AA5BD",
+    "found": {
+      "class": "B",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "ο-Crimson",
+      "damage": 332.5,
+      "shield": 202.1,
+      "hyperdrive": 637.9,
+      "manoeuvrability": 467.4
+    },
+    "colours": "Green hull, black rear, grey wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Burned-βν.",
+    "main_colour": "Green",
+    "structure": "x-type",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 3],
+      [2, 7],
+      [3, 6],
+      [3, 8]
+    ]
+  },
+  {
+    "wp": 167,
+    "system": "Iungpo-Dejibo II",
+    "galaxy": "Euclid",
+    "ly_from_core": 824805,
+    "planet_coords": "-76.53, +100.67",
+    "glyphs": "40B25F5A75BA",
+    "found": {
+      "class": "C",
+      "slots": "33+23"
+    },
+    "s_class": {
+      "name": "β-Salvaged",
+      "damage": 343.9,
+      "shield": 204.3,
+      "hyperdrive": 640.9,
+      "manoeuvrability": 475.0
+    },
+    "colours": "Blue hull, black rear, grey wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Flameborn-C/1-O65.",
+    "main_colour": "Blue",
+    "structure": "folding",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [2, 2],
+      [2, 8],
+      [3, 2],
+      [3, 4]
+    ]
+  },
+  {
+    "wp": 168,
+    "system": "Tashiba",
+    "galaxy": "Euclid",
+    "ly_from_core": 820696,
+    "planet_coords": "-28.33, +165.05",
+    "glyphs": "506B5F5A05B2",
+    "found": {
+      "class": "A",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "γ-Reforged",
+      "damage": 412.6,
+      "shield": 189.7,
+      "hyperdrive": 656.3,
+      "manoeuvrability": 472.6
+    },
+    "colours": "Black hull, blue accents, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Aeron-ωχ.",
+    "main_colour": "Black",
+    "structure": "x-type",
+    "supercharged": "3 in an L plus 1 apart",
+    "supercharged_slots": [
+      [1, 8],
+      [1, 9],
+      [2, 4],
+      [2, 9]
+    ]
+  },
+  {
+    "wp": 169,
+    "system": "Netamyzyl XVIII",
+    "galaxy": "Euclid",
+    "ly_from_core": 818701,
+    "planet_coords": "-32.78, +166.74",
+    "glyphs": "31A25F59C5AF",
+    "found": {
+      "class": "C",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Aeron-οψ",
+      "damage": 412.9,
+      "shield": 194.4,
+      "hyperdrive": 639.9,
+      "manoeuvrability": 470.4
+    },
+    "colours": "Orange hull, black body, grey wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Hunter-γτ.",
+    "main_colour": "Orange",
+    "structure": "upright",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 3],
+      [2, 1],
+      [2, 8],
+      [2, 10]
+    ]
   }
 ]

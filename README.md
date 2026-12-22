@@ -169,5 +169,10 @@ logged one waypoint at a time.
 | [162](wp162/) | Eifale | 834,488 | 1,938 | C-class, 34+24 slots | Shard-1-7M |
 | [163](wp163/) | Tessofn-Uksk | 832,564 | 1,924 | B-class, 32+22 slots | Blessing-EI8/37R-T42 |
 | [164](wp164/) | Daudio V | 830,577 | 1,987 | B-class, 37+26 slots | Recovered-ξ |
+| [165](wp165/) | Fesalls-Aoede VI | 828,598 | 1,979 | B-class, 38+26 slots | Fire-A-5-5 |
+| [166](wp166/) | Airaka II | 826,583 | 2,015 | B-class, 37+26 slots | ο-Crimson |
+| [167](wp167/) | Iungpo-Dejibo II | 824,805 | 1,778 | C-class, 33+23 slots | β-Salvaged |
+| [168](wp168/) | Tashiba | 820,696 | 4,109 | A-class, 39+27 slots | γ-Reforged |
+| [169](wp169/) | Netamyzyl XVIII | 818,701 | 1,995 | C-class, 32+22 slots | Aeron-οψ |
 
 Data lives in [`waypoints.json`](waypoints.json).
