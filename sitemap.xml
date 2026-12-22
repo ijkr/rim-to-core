@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rimtocore.pelicanism.com/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://rimtocore.pelicanism.com/ships/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://rimtocore.pelicanism.com/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://rimtocore.pelicanism.com/ships/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://rimtocore.pelicanism.com/wp01/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://rimtocore.pelicanism.com/wp02/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://rimtocore.pelicanism.com/wp03/</loc><lastmod>2026-11-09</lastmod></url>
@@ -162,4 +162,8 @@
   <url><loc>https://rimtocore.pelicanism.com/wp158/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://rimtocore.pelicanism.com/wp159/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://rimtocore.pelicanism.com/wp160/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://rimtocore.pelicanism.com/wp161/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://rimtocore.pelicanism.com/wp162/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://rimtocore.pelicanism.com/wp163/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://rimtocore.pelicanism.com/wp164/</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>

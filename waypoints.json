@@ -6520,5 +6520,173 @@
       [3, 4],
       [3, 6]
     ]
+  },
+  {
+    "wp": 161,
+    "system": "Rillluro",
+    "galaxy": "Euclid",
+    "ly_from_core": 836426,
+    "planet_coords": "+6.90, -114.16",
+    "glyphs": "30DA5F5BC5CE",
+    "found": {
+      "class": "A",
+      "slots": "40+28"
+    },
+    "s_class": {
+      "name": "Recovered-μπ",
+      "damage": 393.5,
+      "shield": 194.1,
+      "hyperdrive": 657.1,
+      "manoeuvrability": 469.0
+    },
+    "colours": "Green hull, black wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Fire-δ.",
+    "main_colour": "Green",
+    "structure": "boxed",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 2],
+      [1, 5],
+      [2, 10],
+      [3, 3]
+    ]
+  },
+  {
+    "wp": 162,
+    "system": "Eifale",
+    "galaxy": "Euclid",
+    "ly_from_core": 834488,
+    "planet_coords": "-51.55, -72.25",
+    "glyphs": "60195F5B95CA",
+    "found": {
+      "class": "C",
+      "slots": "34+24"
+    },
+    "s_class": {
+      "name": "Shard-1-7M",
+      "damage": 383.5,
+      "shield": 198.2,
+      "hyperdrive": 639.8,
+      "manoeuvrability": 461.2
+    },
+    "colours": "Orange hull, black body, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Glass Soul-ηδ.",
+    "main_colour": "Orange",
+    "structure": "x-type",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 3],
+      [1, 9],
+      [2, 3],
+      [2, 7]
+    ]
+  },
+  {
+    "wp": 163,
+    "system": "Tessofn-Uksk",
+    "galaxy": "Euclid",
+    "ly_from_core": 832564,
+    "planet_coords": "+21.95, +171.16",
+    "glyphs": "11C25F5B55C7",
+    "found": {
+      "class": "B",
+      "slots": "32+22"
+    },
+    "s_class": {
+      "name": "Blessing-EI8/37R-T42",
+      "damage": 361.9,
+      "shield": 205.7,
+      "hyperdrive": 632.8,
+      "manoeuvrability": 459.3
+    },
+    "colours": "Orange hull, black body, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Remnant-γψ.",
+    "main_colour": "Orange",
+    "structure": "boxed",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 1],
+      [1, 3],
+      [2, 1],
+      [3, 4]
+    ]
+  },
+  {
+    "wp": 164,
+    "system": "Daudio V",
+    "galaxy": "Euclid",
+    "ly_from_core": 830577,
+    "planet_coords": "+13.05, +49.70",
+    "glyphs": "30965F5B25C4",
+    "found": {
+      "class": "B",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "Recovered-ξ",
+      "damage": 413.4,
+      "shield": 203.2,
+      "hyperdrive": 653.4,
+      "manoeuvrability": 491.1
+    },
+    "colours": "Grey hull, black wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as κ-Reforged.",
+    "main_colour": "Gray",
+    "structure": "horizontal",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [2, 7],
+      [2, 8],
+      [3, 6],
+      [3, 10]
+    ]
   }
 ]

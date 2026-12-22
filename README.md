@@ -165,5 +165,9 @@ logged one waypoint at a time.
 | [158](wp158/) | Etchagf | 842,335 | 2,011 | C-class, 34+24 slots | δ-Hunter |
 | [159](wp159/) | Gucangko | 840,376 | 1,959 | C-class, 39+27 slots | μ-Fragment |
 | [160](wp160/) | Wanisa-Oudao | 838,409 | 1,967 | B-class, 38+27 slots | Fragment-βφ |
+| [161](wp161/) | Rillluro | 836,426 | 1,983 | A-class, 40+28 slots | Recovered-μπ |
+| [162](wp162/) | Eifale | 834,488 | 1,938 | C-class, 34+24 slots | Shard-1-7M |
+| [163](wp163/) | Tessofn-Uksk | 832,564 | 1,924 | B-class, 32+22 slots | Blessing-EI8/37R-T42 |
+| [164](wp164/) | Daudio V | 830,577 | 1,987 | B-class, 37+26 slots | Recovered-ξ |
 
 Data lives in [`waypoints.json`](waypoints.json).
