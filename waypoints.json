@@ -6898,5 +6898,130 @@
       [2, 8],
       [2, 10]
     ]
+  },
+  {
+    "wp": 170,
+    "system": "Denumm XVIII",
+    "galaxy": "Euclid",
+    "ly_from_core": 816962,
+    "planet_coords": "+8.30, -40.21",
+    "glyphs": "31985F5995AC",
+    "found": {
+      "class": "B",
+      "slots": "37+26"
+    },
+    "s_class": {
+      "name": "Recovered-ψε",
+      "damage": 371.7,
+      "shield": 192.4,
+      "hyperdrive": 660.0,
+      "manoeuvrability": 452.3
+    },
+    "colours": "Salmon-pink hull, black body and wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as η-Reborn.",
+    "main_colour": "Pink",
+    "structure": "x-type",
+    "supercharged": "Scattered",
+    "supercharged_slots": [
+      [1, 5],
+      [1, 10],
+      [2, 7],
+      [3, 10]
+    ]
+  },
+  {
+    "wp": 171,
+    "system": "Tivofalyki XII",
+    "galaxy": "Euclid",
+    "ly_from_core": 815146,
+    "planet_coords": "+13.00, -172.00",
+    "glyphs": "21125F5965A9",
+    "found": {
+      "class": "A",
+      "slots": "39+27"
+    },
+    "s_class": {
+      "name": "Salvaged-οη",
+      "damage": 414.1,
+      "shield": 192.9,
+      "hyperdrive": 656.0,
+      "manoeuvrability": 487.6
+    },
+    "colours": "Teal hull, black body and wings, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as Shard-κο.",
+    "main_colour": "Green",
+    "structure": "x-type",
+    "supercharged": "3 in an L plus 1 apart",
+    "supercharged_slots": [
+      [1, 9],
+      [2, 9],
+      [2, 10],
+      [3, 1]
+    ]
+  },
+  {
+    "wp": 172,
+    "system": "Tutflut-Olu",
+    "galaxy": "Euclid",
+    "ly_from_core": 813135,
+    "planet_coords": "+15.75, -39.63",
+    "glyphs": "20175F5925A5",
+    "found": {
+      "class": "C",
+      "slots": "35+24"
+    },
+    "s_class": {
+      "name": "Crimson-5-H/3",
+      "damage": 337.9,
+      "shield": 201.9,
+      "hyperdrive": 647.9,
+      "manoeuvrability": 450.9
+    },
+    "colours": "Red hull, black wings and underside, red glow",
+    "images": [
+      "ground",
+      "scan",
+      "flight",
+      "hangar",
+      "front",
+      "overhead",
+      "upgrade",
+      "map"
+    ],
+    "caption": null,
+    "posted": false,
+    "notes": "Found as φ-Salvaged.",
+    "main_colour": "Red",
+    "structure": "x-type",
+    "supercharged": "2 together, 2 apart",
+    "supercharged_slots": [
+      [1, 6],
+      [2, 4],
+      [2, 5],
+      [3, 1]
+    ]
   }
 ]

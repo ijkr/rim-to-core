@@ -174,5 +174,8 @@ logged one waypoint at a time.
 | [167](wp167/) | Iungpo-Dejibo II | 824,805 | 1,778 | C-class, 33+23 slots | β-Salvaged |
 | [168](wp168/) | Tashiba | 820,696 | 4,109 | A-class, 39+27 slots | γ-Reforged |
 | [169](wp169/) | Netamyzyl XVIII | 818,701 | 1,995 | C-class, 32+22 slots | Aeron-οψ |
+| [170](wp170/) | Denumm XVIII | 816,962 | 1,739 | B-class, 37+26 slots | Recovered-ψε |
+| [171](wp171/) | Tivofalyki XII | 815,146 | 1,816 | A-class, 39+27 slots | Salvaged-οη |
+| [172](wp172/) | Tutflut-Olu | 813,135 | 2,011 | C-class, 35+24 slots | Crimson-5-H/3 |
 
 Data lives in [`waypoints.json`](waypoints.json).
