@@ -177,5 +177,10 @@ logged one waypoint at a time.
 | [170](wp170/) | Denumm XVIII | 816,962 | 1,739 | B-class, 37+26 slots | Recovered-ψε |
 | [171](wp171/) | Tivofalyki XII | 815,146 | 1,816 | A-class, 39+27 slots | Salvaged-οη |
 | [172](wp172/) | Tutflut-Olu | 813,135 | 2,011 | C-class, 35+24 slots | Crimson-5-H/3 |
+| [173](wp173/) | Sandika | 811,183 | 1,952 | C-class, 35+24 slots | Blessed-φγ |
+| [174](wp174/) | Lianzad | 809,152 | 2,031 | C-class, 35+24 slots | Recovered-α |
+| [175](wp175/) | Koyerdeng | 807,120 | 2,032 | B-class, 38+27 slots | Shard-δυ |
+| [176](wp176/) | Izukaiw | 805,133 | 1,987 | C-class, 32+22 slots | σ-Recovered |
+| [177](wp177/) | Zehchas | 803,096 | 2,037 | C-class, 35+24 slots | Reborn-χι |
 
 Data lives in [`waypoints.json`](waypoints.json).
